@@ -8357,5 +8357,10 @@
       "CVE-2026-120705"
     ],
     "seen_at": "2026-11-28T19:48:30.559983"
+  },
+  "7081d7e18fc862ff21b708d1e4960291df8832b69f3596563c1dfcf4ae363d7b": {
+    "title": "AI Is Exposing Problems Security Has Lived With for Years",
+    "cves": [],
+    "seen_at": "2026-11-28T20:43:25.987745"
   }
 }
