@@ -8350,5 +8350,12 @@
     "title": "College Board confirms data breach after unauthorized password changes",
     "cves": [],
     "seen_at": "2026-11-28T18:43:26.718602"
+  },
+  "3aedd793cc9b7e460fdd96ef1bb111e2cf21caf68bc7fa375591700a833977f7": {
+    "title": "U.S. CISA adds Drupal Core and GeoServer\u00a0flaws to its Known Exploited Vulnerabilities catalog",
+    "cves": [
+      "CVE-2026-120705"
+    ],
+    "seen_at": "2026-11-28T19:48:30.559983"
   }
 }
