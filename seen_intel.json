@@ -8340,5 +8340,10 @@
     "title": "Booba Ransomware Attack on Water Plant Reveals Monitoring Blind Spot",
     "cves": [],
     "seen_at": "2026-11-28T11:45:18.931794"
+  },
+  "9ff07e4a3882dea98299a887d072f36dcb8e628515a6c85ec7f49d6d9f37bf1d": {
+    "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+    "cves": [],
+    "seen_at": "2026-11-28T15:42:08.021299"
   }
 }
