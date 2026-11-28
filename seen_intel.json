@@ -8345,5 +8345,10 @@
     "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
     "cves": [],
     "seen_at": "2026-11-28T15:42:08.021299"
+  },
+  "0e88c68b4a9a925265d2e0c32101698c2f75ccdf2b810dfb1022dfcd6142d990": {
+    "title": "College Board confirms data breach after unauthorized password changes",
+    "cves": [],
+    "seen_at": "2026-11-28T18:43:26.718602"
   }
 }
