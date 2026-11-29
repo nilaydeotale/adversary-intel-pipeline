@@ -8429,5 +8429,10 @@
     "title": "Defending against ARTEX with Microsoft Perception",
     "cves": [],
     "seen_at": "2026-11-29T20:45:49.916155"
+  },
+  "9a76aa4f5fa1a099c2c2a5e43387d7b3451506e9d8e7d95fd8dcb59e5d675540": {
+    "title": "Backdoored PHP Obfuscator, (Sun, Nov 29th)",
+    "cves": [],
+    "seen_at": "2026-11-29T21:43:11.244787"
   }
 }
