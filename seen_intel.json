@@ -8387,5 +8387,12 @@
     "title": "Wireshark 4.6.10 Released, (Sun, Nov 29th)",
     "cves": [],
     "seen_at": "2026-11-29T09:50:20.650584"
+  },
+  "5c09d53f6381b5af27f27efeb1164be6665c52dd13612b8154aea7b31a0e23b8": {
+    "title": "NFS2ROOT: 12-Year-Old Linux NFS Flaw Gives Attackers Root",
+    "cves": [
+      "CVE-2026-99362"
+    ],
+    "seen_at": "2026-11-29T10:50:03.406516"
   }
 }
