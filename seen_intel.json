@@ -8404,5 +8404,15 @@
     "title": "Security Affairs newsletter Round 606 by Pierluigi Paganini \u2013 INTERNATIONAL EDITION",
     "cves": [],
     "seen_at": "2026-11-29T14:00:18.139699"
+  },
+  "8ba823473679d7f46b21bb82db42abe2f6271c8724c9575de3ed746cd51cda9b": {
+    "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+    "cves": [],
+    "seen_at": "2026-11-29T15:40:34.730218"
+  },
+  "07f867f0e50275c1cd6f1b5d2035e12aa77dca8a9747e8a571ba955d847a94d7": {
+    "title": "Webz.io launches self-service dark web APIs with free monthly credits",
+    "cves": [],
+    "seen_at": "2026-11-29T15:40:34.734600"
   }
 }
