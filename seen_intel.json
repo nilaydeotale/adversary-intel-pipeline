@@ -8424,5 +8424,10 @@
     "title": "SECURITY AFFAIRS MALWARE NEWSLETTER ROUND 124",
     "cves": [],
     "seen_at": "2026-11-29T16:42:55.379259"
+  },
+  "f75bce32cd3d39c6f90f406e431b5015294b546b858e05af8c0afec5cd1b14d9": {
+    "title": "Defending against ARTEX with Microsoft Perception",
+    "cves": [],
+    "seen_at": "2026-11-29T20:45:49.916155"
   }
 }
