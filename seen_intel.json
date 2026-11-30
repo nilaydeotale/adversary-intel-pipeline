@@ -8601,5 +8601,25 @@
     "title": "Closing the Cloud Security Loop: From Detection to Prevention",
     "cves": [],
     "seen_at": "2026-11-30T16:58:19.965645"
+  },
+  "93110d7bb00a8664058bd1f05743a90674fae8766fa5f1d0ef39496f0b924759": {
+    "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
+    "cves": [],
+    "seen_at": "2026-11-30T18:04:01.186872"
+  },
+  "c7587659f83fdb36175d53fd7b16560bb5bd17cd91920330d6b3255278c8059c": {
+    "title": "Will AI Break Cryptography This Week?",
+    "cves": [],
+    "seen_at": "2026-11-30T18:04:02.659727"
+  },
+  "ba50c031ba43353d430ca531c0c86d1db5c514ebfa9c3d4b47143b45beae88c5": {
+    "title": "Preinstalled but Not Safe. OnePlus OEM App Session Takeover Vulnerability",
+    "cves": [],
+    "seen_at": "2026-11-30T18:04:06.641851"
+  },
+  "53109579919e7cc4f5e8f4d140b7460dbc0cfd7c0eaa641dbdfe094d8fe92046": {
+    "title": "Securing the Agentic Endpoint: Wiz Workstation Sensor Enters Public Preview",
+    "cves": [],
+    "seen_at": "2026-11-30T18:04:14.136104"
   }
 }
