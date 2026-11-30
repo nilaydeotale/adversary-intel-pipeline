@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-11-30 21:53 UTC",
+  "updated_utc": "2026-11-30 23:05 UTC",
   "items": [
     {
       "source": "Rapid7 Blog",
@@ -1199,6 +1199,22 @@
       "max_epss": 0.00353,
       "mitre": [],
       "detected_utc": "2026-11-02T15:52:37.623396"
+    },
+    {
+      "source": "CISA Cyber Alerts",
+      "title": "Defending Against Malicious Use of Agentic Offensive Frameworks",
+      "link": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
+      "score": 35,
+      "severity": "MEDIUM",
+      "stack_hits": [
+        "mfa"
+      ],
+      "exploit_hits": [],
+      "cves": [],
+      "in_kev": [],
+      "max_epss": 0.0,
+      "mitre": [],
+      "detected_utc": "2026-11-30T23:04:56.225247"
     },
     {
       "source": "The Hacker News",
@@ -3547,22 +3563,6 @@
       "max_epss": 0.0,
       "mitre": [],
       "detected_utc": "2026-11-02T15:52:39.326045"
-    },
-    {
-      "source": "Cisco Talos",
-      "title": "NIK C2: The new AI-enabled command-and-control framework",
-      "link": "https://blog.talosintelligence.com/nik-c2-new-ai-enabled-framework/",
-      "score": 25,
-      "severity": "LOW",
-      "stack_hits": [],
-      "exploit_hits": [
-        "in the wild"
-      ],
-      "cves": [],
-      "in_kev": [],
-      "max_epss": 0.0,
-      "mitre": [],
-      "detected_utc": "2026-11-02T15:52:39.327057"
     }
   ]
 }

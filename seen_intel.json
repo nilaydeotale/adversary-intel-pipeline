@@ -8679,5 +8679,30 @@
       "CVE-2026-61500"
     ],
     "seen_at": "2026-11-30T21:53:09.150158"
+  },
+  "8150e7b347bf1f07992613d92f981ee66b756c1d05622e2b527919cc9972fa4e": {
+    "title": "Android Fraud Toolkit Puts 182 Banks in Crosshairs",
+    "cves": [],
+    "seen_at": "2026-11-30T23:04:47.530331"
+  },
+  "4329577b2fbf717eb1339435779b0b6d8226ee4bd5618184f06a637505118f4e": {
+    "title": "The CISO's Evolving Role: From Risk to Resilience",
+    "cves": [],
+    "seen_at": "2026-11-30T23:04:47.536191"
+  },
+  "243d3d93e4e4a07254a6446c35d1b8d40cc0baf6b3986acc42e7c89dee5b44d3": {
+    "title": "Germany\u2019s BSI Reviews Unproven RSA-2048 Cracking Claim",
+    "cves": [],
+    "seen_at": "2026-11-30T23:04:48.866476"
+  },
+  "276f07530baf26a1890ae56a26af588e34dd71a4bbc325f63900a5e84816ac21": {
+    "title": "Defending Against Malicious Use of Agentic Offensive Frameworks",
+    "cves": [],
+    "seen_at": "2026-11-30T23:04:56.225255"
+  },
+  "4886725044260013a6ec1e57d7826906af545d11258b55ad1d832c0463334ccc": {
+    "title": "The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting",
+    "cves": [],
+    "seen_at": "2026-11-30T23:04:59.339179"
   }
 }
