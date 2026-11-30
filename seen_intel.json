@@ -8621,5 +8621,40 @@
     "title": "Securing the Agentic Endpoint: Wiz Workstation Sensor Enters Public Preview",
     "cves": [],
     "seen_at": "2026-11-30T18:04:14.136104"
+  },
+  "ab78812ae78a260ea33f0088db092c8293b386d0e076bd79d1ecde230e029789": {
+    "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
+    "cves": [],
+    "seen_at": "2026-11-30T20:00:38.398466"
+  },
+  "85d0bc6a92fce4614d2c0335ac1f1a2aa0db4c4a556e856c369e22c517ada522": {
+    "title": "Relax, Anthropic Probably Didn\u2019t Break Encryption. But It Could Pose a Post-Quantum Threat",
+    "cves": [],
+    "seen_at": "2026-11-30T20:00:38.974721"
+  },
+  "fef7f48b2776b20e8a0ee930c65b231c08f4fefcffa55b053446d94d649eaba5": {
+    "title": "The Importance of Open Source for Securing AI Workloads: KubeCon 2026 Highlights",
+    "cves": [],
+    "seen_at": "2026-11-30T20:00:40.454415"
+  },
+  "8c456166b24b9cb7c51bd908f9e4d0b38709df982e90da2cef946995b1f531ab": {
+    "title": "Matters.AI Lands India's Largest Cybersecurity Pre-Series A Round to Fight AI Data Risks",
+    "cves": [],
+    "seen_at": "2026-11-30T20:00:40.459921"
+  },
+  "649669b9fc01e84d6c061c9c5691a9cde060555e3522b5fda995dde4ee135bca": {
+    "title": "pCloud Says Hackers Accessed Encrypted Password Manager Data",
+    "cves": [],
+    "seen_at": "2026-11-30T20:00:40.564268"
+  },
+  "938230dc932315c50df18c228827cc2662f8f51367517e0318a72f2d8b605a08": {
+    "title": "\u20184HTTP2SHELL\u2019 Cacti Vulnerability Exploited in Attacks",
+    "cves": [],
+    "seen_at": "2026-11-30T20:00:40.570065"
+  },
+  "1e98fdd46dad54e9799b75afa263353fd4a65d92b049b0af858fdce6cb1a5688": {
+    "title": "SAT Administrator College Board Breached in AI-Assisted Attack",
+    "cves": [],
+    "seen_at": "2026-11-30T20:00:40.575868"
   }
 }
