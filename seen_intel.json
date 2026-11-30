@@ -8434,5 +8434,10 @@
     "title": "Backdoored PHP Obfuscator, (Sun, Nov 29th)",
     "cves": [],
     "seen_at": "2026-11-29T21:43:11.244787"
+  },
+  "90cb1f022a64f1510df2acebf8c222268c7053afca97d97e90163867b6c72475": {
+    "title": "ISC Stormcast For Monday, November 30th, 2026 https://isc.sans.edu/podcastdetail/10196, (Mon, Nov 30th)",
+    "cves": [],
+    "seen_at": "2026-11-30T02:56:59.269428"
   }
 }
