@@ -8496,5 +8496,35 @@
     "title": "Com group leader gets 14.5 years for blackmailing young girls",
     "cves": [],
     "seen_at": "2026-11-30T11:57:27.406530"
+  },
+  "f18be4220906a433fa061f70054f0d5fc8a64bdc8b2337ddd5f9197c035bcb47": {
+    "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
+    "cves": [],
+    "seen_at": "2026-11-30T13:14:48.351577"
+  },
+  "70c0a87eded781f1a75f329df945e7a32803a0f8f41243c461b549da36488ffc": {
+    "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
+    "cves": [],
+    "seen_at": "2026-11-30T13:14:48.357290"
+  },
+  "ba89f41df5515479771be3e754c7a2aa3b4f2df723e1ac5030645d67b4096c83": {
+    "title": "Quantum and Cybersecurity \u2013 Everything You Wanted to Know, but Were Afraid to Ask",
+    "cves": [],
+    "seen_at": "2026-11-30T13:14:49.368792"
+  },
+  "23ce9b567cfceb53592220ca549fbea70bf3ad66369dcda7e73e48afb5f5de88": {
+    "title": "Reclaiming AI for the Public Good",
+    "cves": [],
+    "seen_at": "2026-11-30T13:14:49.613000"
+  },
+  "f074229dcbce2bf0e99730454ddb28f4edb6268c6d90cdabc6c1c26fe98afbdf": {
+    "title": "Insurance provider Pacific Blue Cross investigates cyberattack",
+    "cves": [],
+    "seen_at": "2026-11-30T13:14:49.700729"
+  },
+  "6ad244e7cbbd8d388d9d9c869c43cd03447c7949e11c5850da2801be3a3ef231": {
+    "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
+    "cves": [],
+    "seen_at": "2026-11-30T13:14:49.706140"
   }
 }
