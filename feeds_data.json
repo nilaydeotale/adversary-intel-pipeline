@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-11-30 15:00 UTC",
+  "updated_utc": "2026-11-30 16:58 UTC",
   "items": [
     {
       "source": "Rapid7 Blog",
@@ -1201,6 +1201,22 @@
       "detected_utc": "2026-11-02T15:52:37.623396"
     },
     {
+      "source": "The Hacker News",
+      "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
+      "link": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+      "score": 35,
+      "severity": "MEDIUM",
+      "stack_hits": [
+        "aws"
+      ],
+      "exploit_hits": [],
+      "cves": [],
+      "in_kev": [],
+      "max_epss": 0.0,
+      "mitre": [],
+      "detected_utc": "2026-11-30T16:58:06.897119"
+    },
+    {
       "source": "BleepingComputer",
       "title": "easyDNS data breach exposes customer personal info, AWS keys",
       "link": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
@@ -1871,6 +1887,22 @@
       "max_epss": 0.0,
       "mitre": [],
       "detected_utc": "2026-11-02T15:52:46.553531"
+    },
+    {
+      "source": "Recorded Future",
+      "title": "When Digital Risk Becomes Organizational Risk: Connecting Brand and Network Intelligence",
+      "link": "https://www.recordedfuture.com/blog/digital-organizational-risk",
+      "score": 25,
+      "severity": "LOW",
+      "stack_hits": [],
+      "exploit_hits": [
+        "ransomware"
+      ],
+      "cves": [],
+      "in_kev": [],
+      "max_epss": 0.0,
+      "mitre": [],
+      "detected_utc": "2026-11-30T16:58:15.731629"
     },
     {
       "source": "Security Affairs",
@@ -3531,38 +3563,6 @@
       "max_epss": 0.0,
       "mitre": [],
       "detected_utc": "2026-11-02T15:52:39.327057"
-    },
-    {
-      "source": "Unit 42 (Palo Alto)",
-      "title": "Unwrapping Retail Peak Season Cyber Threats",
-      "link": "https://unit42.paloaltonetworks.com/unwrapping-retail-cyber-threats/",
-      "score": 25,
-      "severity": "LOW",
-      "stack_hits": [],
-      "exploit_hits": [
-        "ransomware"
-      ],
-      "cves": [],
-      "in_kev": [],
-      "max_epss": 0.0,
-      "mitre": [],
-      "detected_utc": "2026-11-02T15:52:41.393200"
-    },
-    {
-      "source": "Wiz Blog",
-      "title": "PHP2Shell: AI uncovers critical RCE vulnerabilities affecting 70% of the Internet",
-      "link": "https://www.wiz.io/blog/php2shell-php-rce",
-      "score": 25,
-      "severity": "LOW",
-      "stack_hits": [],
-      "exploit_hits": [
-        "rce"
-      ],
-      "cves": [],
-      "in_kev": [],
-      "max_epss": 0.0,
-      "mitre": [],
-      "detected_utc": "2026-11-02T15:52:45.592676"
     }
   ]
 }
