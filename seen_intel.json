@@ -8656,5 +8656,28 @@
     "title": "SAT Administrator College Board Breached in AI-Assisted Attack",
     "cves": [],
     "seen_at": "2026-11-30T20:00:40.575868"
+  },
+  "6a587bb0ea2ed76101cc4588e2c94d8c7364190ccb0745bb22412ecea672789c": {
+    "title": "'React2Keys' Campaign Plunders Org Credentials via React2Shell",
+    "cves": [],
+    "seen_at": "2026-11-30T21:53:00.512005"
+  },
+  "957a631cf64035c7d53936128828866016c6acb1e9a95942a7f13de01c992bb3": {
+    "title": "Turnitin confirms student data exposed in education platform breach",
+    "cves": [],
+    "seen_at": "2026-11-30T21:53:01.240047"
+  },
+  "d4970ec21da085e9a02dfe0e36a78c63222c63ceb4f51d8a1e3db73c117c6854": {
+    "title": "German drugstore dm discloses Bazaarvoice customer data breach",
+    "cves": [],
+    "seen_at": "2026-11-30T21:53:01.245436"
+  },
+  "c9089e9f72395d105d0f196169097c4529dac507ff37503f247b3f72fcbc00a9": {
+    "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+    "cves": [
+      "CVE-2026-125160",
+      "CVE-2026-61500"
+    ],
+    "seen_at": "2026-11-30T21:53:09.150158"
   }
 }
