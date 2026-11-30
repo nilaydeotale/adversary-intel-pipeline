@@ -8446,5 +8446,25 @@
       "CVE-2026-124286"
     ],
     "seen_at": "2026-11-30T06:10:38.490439"
+  },
+  "5987c4bca7a5aed9e67f44a9c45e6b6c66543a38509f67b2dcf1bb01faa9c250": {
+    "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived\u2014Sort Of",
+    "cves": [],
+    "seen_at": "2026-11-30T08:41:23.983586"
+  },
+  "2ef8552f5414aff55df8d442fbc367b3287dd4805eb0b31e8cdcae78d2f86801": {
+    "title": "UK\u2019s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack",
+    "cves": [],
+    "seen_at": "2026-11-30T08:41:24.652138"
+  },
+  "9f53ba71c44cc48fd89481c7df1aa49eee673fd83aee75d96254e79c4e242655": {
+    "title": "Open Directories Expose a Crew Targeting US Hospitals and Law Firms",
+    "cves": [],
+    "seen_at": "2026-11-30T08:41:25.672678"
+  },
+  "046eba007aa370a729d912cac2f12484020e2c1eddc07dadb7e5b946404dbe13": {
+    "title": "Hex.pm Attack Exposes a Flaw Dating Back to 2016",
+    "cves": [],
+    "seen_at": "2026-11-30T08:41:25.675778"
   }
 }
