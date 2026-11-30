@@ -8466,5 +8466,25 @@
     "title": "Hex.pm Attack Exposes a Flaw Dating Back to 2016",
     "cves": [],
     "seen_at": "2026-11-30T08:41:25.675778"
+  },
+  "355ad5dd73c7483f4eefc646f0a027792ef722bf1f83495a9e6c101e2045bb3e": {
+    "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
+    "cves": [],
+    "seen_at": "2026-11-30T10:16:57.545842"
+  },
+  "e81cb468d927504836467e43f059e4ad386864126e4794c078e80ac53134edd1": {
+    "title": "Boston Scientific Data Breach Exposes 177,000 People",
+    "cves": [],
+    "seen_at": "2026-11-30T10:16:59.047983"
+  },
+  "b48ba84b9e0624a4c2cd2468a698e98bbb18a518cb60a5fcf56889f281272af8": {
+    "title": "RuneScape dev discloses breach, warns players to change passwords",
+    "cves": [],
+    "seen_at": "2026-11-30T10:16:59.480524"
+  },
+  "41bce231423e33ab892812dbf9e27f7e596c7088ef4d82972c631673684f7a1a": {
+    "title": "easyDNS data breach exposes customer personal info, AWS keys",
+    "cves": [],
+    "seen_at": "2026-11-30T10:16:59.486250"
   }
 }
