@@ -8526,5 +8526,28 @@
     "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
     "cves": [],
     "seen_at": "2026-11-30T13:14:49.706140"
+  },
+  "5a7dee79f718376cd5799f003fd9a5c6e64faea01ef784ca99d565ede88af191": {
+    "title": "Blinding LLM Agents | Open-Source Tool Aims to Defeat AI-Assisted Reverse Engineering",
+    "cves": [],
+    "seen_at": "2026-11-30T15:00:47.398130"
+  },
+  "9002b15318092ff1241db1493b435caf40d397bf3806045a02f1fb5849e83afe": {
+    "title": "Wiz at Re:Invent: Secure AI with the breadth, depth, and speed it demands",
+    "cves": [],
+    "seen_at": "2026-11-30T15:00:47.916254"
+  },
+  "6f0402d17a046d56a3ff5aeca72e06964d75fd6e13cd0c31492dba5be1e49596": {
+    "title": "CVE-2026-125958: N-able N-central Privilege Escalation via Unsigned Upgrade Packages",
+    "cves": [
+      "CVE-2026-125958",
+      "CVE-2026-129271",
+      "CVE-2026-86206",
+      "CVE-2026-86207",
+      "CVE-2026-125958",
+      "CVE-2026-86206",
+      "CVE-2026-86207"
+    ],
+    "seen_at": "2026-11-30T15:00:49.284951"
   }
 }
