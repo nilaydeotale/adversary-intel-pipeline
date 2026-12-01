@@ -8778,5 +8778,70 @@
     "title": "When a \"significant\" cryptographic weakness is not a critical cyber security issue, (Tue, Dec 1st)",
     "cves": [],
     "seen_at": "2026-12-01T09:33:06.632090"
+  },
+  "e4807da058603d98dff926f49ca8ef441f987c0d7a071a8e8b00fb6322a6903b": {
+    "title": "3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control",
+    "cves": [],
+    "seen_at": "2026-12-01T12:05:23.930688"
+  },
+  "8a02074fe2c5f0e97e43557510dfb8ddc9d2756155371c09b1a278209a1523a0": {
+    "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
+    "cves": [],
+    "seen_at": "2026-12-01T12:05:23.932192"
+  },
+  "f053bae0230d31006b2c8967268f0b7ddf47611641f814e7e3e10bffa2879813": {
+    "title": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
+    "cves": [],
+    "seen_at": "2026-12-01T12:05:23.938294"
+  },
+  "b490302ae9e0535dd638478a8fd54a56e7a8638f2a2e2835921278969ccbe032": {
+    "title": "React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation",
+    "cves": [],
+    "seen_at": "2026-12-01T12:05:26.452869"
+  },
+  "42f5c9cd1b4572e05de433eefc49f1dc39f9446146812b12b983229a9c2ad36c": {
+    "title": "Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline",
+    "cves": [],
+    "seen_at": "2026-12-01T12:05:26.459081"
+  },
+  "87a9c3e2457c729e024eb918710b362fe5d719923a375388c51c9e961207f2e8": {
+    "title": "Critical WordPress WP Rocket Vulnerability Exploited Days After Patching",
+    "cves": [],
+    "seen_at": "2026-12-01T12:05:26.465078"
+  },
+  "b9852e1a0e9b846ff3933763bb5a212149b6051efee64b86c92d3feda66f9f54": {
+    "title": "A Three-Point Plan for AI Regulation",
+    "cves": [],
+    "seen_at": "2026-12-01T12:05:26.806042"
+  },
+  "83e708516cf6d66a2ccaf3592201a5f87cf0cfa83300b084eb7d7a899bae4ae4": {
+    "title": "Microsoft rolls out Entra ID MFA checks to block automated fraud",
+    "cves": [],
+    "seen_at": "2026-12-01T12:05:26.906780"
+  },
+  "61080917b899077278a41da7821a0f9bd1724f298322596746b17422ffec974a": {
+    "title": "CISA warns of hackers using AI tools to target federal agencies",
+    "cves": [],
+    "seen_at": "2026-12-01T12:05:26.912604"
+  },
+  "f9e507d205e7c5ad6659b1c204866c17a0de190609d9e7eb449c5103288de177": {
+    "title": "UltraMob: Italian Spyware That Got Onto Apple\u2019s App Store",
+    "cves": [],
+    "seen_at": "2026-12-01T12:05:27.557147"
+  },
+  "5f2020ebe7d8df994ca079a1df01af0e5e2c37e0047a0f80258c3a09be14c303": {
+    "title": "737,793 Payment Cards Found on Server Linked to AI-Assisted Attacks",
+    "cves": [],
+    "seen_at": "2026-12-01T12:05:27.562791"
+  },
+  "b3234e6223e0f40884489e311c82b49e27a08ae60dadd22d1edf7868afc09877": {
+    "title": "Major Cyber Attacks in November 2026:  5 Threats That Put US Businesses at Financial and Operational Risk",
+    "cves": [],
+    "seen_at": "2026-12-01T12:05:34.448093"
+  },
+  "52da639ce367a0566055853100e3244de2dcfb6189d586942b0cd5a3d3e0ff58": {
+    "title": "The times, they are a-changing: A look at evolving third-party testing in the agentic AI era",
+    "cves": [],
+    "seen_at": "2026-12-01T12:05:37.684872"
   }
 }

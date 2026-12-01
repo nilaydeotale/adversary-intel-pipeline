@@ -1,6 +1,6 @@
 # 🗞️ Daily Adversary Intelligence Briefing
-*Last Updated: 2026-11-30 23:05 UTC | TLP:AMBER*
+*Last Updated: 2026-12-01 12:05 UTC | TLP:AMBER*
 
 | Severity | Score | Source | Headline | CVEs / KEV | Stack Tags |
 |---|---|---|---|---|---|
-| **MEDIUM** | `35` | CISA Cyber Alerts | [Defending Against Malicious Use of Agentic Offensive Fr...](https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks) | - | `MFA` |
+| **MEDIUM** | `35` | BleepingComputer | [Microsoft rolls out Entra ID MFA checks to block automa...](https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/) | - | `ENTRA, MFA` |

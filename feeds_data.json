@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-01 09:33 UTC",
+  "updated_utc": "2026-12-01 12:05 UTC",
   "items": [
     {
       "source": "Rapid7 Blog",
@@ -1199,6 +1199,23 @@
       "max_epss": 0.00353,
       "mitre": [],
       "detected_utc": "2026-11-02T15:52:37.623396"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Microsoft rolls out Entra ID MFA checks to block automated fraud",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
+      "score": 35,
+      "severity": "MEDIUM",
+      "stack_hits": [
+        "entra",
+        "mfa"
+      ],
+      "exploit_hits": [],
+      "cves": [],
+      "in_kev": [],
+      "max_epss": 0.0,
+      "mitre": [],
+      "detected_utc": "2026-12-01T12:05:26.906774"
     },
     {
       "source": "CISA Cyber Alerts",
@@ -3547,22 +3564,6 @@
       "max_epss": 0.0,
       "mitre": [],
       "detected_utc": "2026-11-02T15:52:29.820177"
-    },
-    {
-      "source": "Cisco Talos",
-      "title": "IR trends Q3 2026: Actors impersonate IT help desks in vishing attacks as ransomware activity increases",
-      "link": "https://blog.talosintelligence.com/ir-trends-q3-2026/",
-      "score": 25,
-      "severity": "LOW",
-      "stack_hits": [],
-      "exploit_hits": [
-        "ransomware"
-      ],
-      "cves": [],
-      "in_kev": [],
-      "max_epss": 0.0,
-      "mitre": [],
-      "detected_utc": "2026-11-02T15:52:39.326045"
     }
   ]
 }
