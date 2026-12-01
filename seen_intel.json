@@ -8895,5 +8895,77 @@
     "title": "A few words about Johannes and the Internet Storm Center, (Tue, Dec 1st)",
     "cves": [],
     "seen_at": "2026-12-01T15:03:30.832810"
+  },
+  "f65d6993a31ac5ca5d83a17aca7d30ef0e40a9fbdbf847f89b8f3badde7ef728": {
+    "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
+    "cves": [],
+    "seen_at": "2026-12-01T17:51:21.001364"
+  },
+  "ecad9b1fbedd83a79fff75cebf7b1e9968442d2f9eba745361622b4d08c2f844": {
+    "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+    "cves": [
+      "CVE-2026-97631"
+    ],
+    "seen_at": "2026-12-01T17:51:21.002339"
+  },
+  "c4ca3777d04f320de8219865f345bbd3a9ea400719f7a149cb3333d7ebe690fa": {
+    "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
+    "cves": [],
+    "seen_at": "2026-12-01T17:51:21.006807"
+  },
+  "dce43b6fc8d03ee638abfa3d37ed6795fefca077d9cd2ccd6d11bdebea495704": {
+    "title": "Pro-Iran Adversary Builds Attack Platform to Target US Water Systems",
+    "cves": [],
+    "seen_at": "2026-12-01T17:51:23.186222"
+  },
+  "aa9d3a9f7b08d8a8ad3bbe5a6e2e26cf77cfb3d9ffd2e18416faffedbf5dcadd": {
+    "title": "Anthropic cryptography disclosure draws backlash after RSA panic",
+    "cves": [],
+    "seen_at": "2026-12-01T17:51:23.617766"
+  },
+  "e9219b06311a79dd449309ec4c1d58cb22edf98680fc37ec22329dc980202226": {
+    "title": "Google lets users opt out of AI training on Search activity without disabling Search history",
+    "cves": [],
+    "seen_at": "2026-12-01T17:51:23.622025"
+  },
+  "7175324df206900ff43559f3699759a6ee9901c597632cf2d0be2055c0c43e54": {
+    "title": "Why the Service Desk Must Rethink Identity Verification",
+    "cves": [],
+    "seen_at": "2026-12-01T17:51:23.623338"
+  },
+  "3f7b0a236edfb47e8955c19064324253abae9999d64fa817db35b0a77a26c50c": {
+    "title": "Anthropic Claude Discovers New Weaknesses in Lattice Cryptography",
+    "cves": [],
+    "seen_at": "2026-12-01T17:51:24.489694"
+  },
+  "e0ce333369deb07ff76ef5bc226b8f57c6370065ed33eeef04e8bdad9d1a0e90": {
+    "title": "Nextgen Healthcare Mirth Connect",
+    "cves": [
+      "CVE-2026-128050",
+      "CVE-2026-128061",
+      "CVE-2026-128062"
+    ],
+    "seen_at": "2026-12-01T17:51:30.593340"
+  },
+  "b3a393f01e9d4886b4da6f90d2c77e4e5e25ef42095beaa87a22c83091bccf85": {
+    "title": "OFFIS DCMTK (DICOM Toolkit)",
+    "cves": [
+      "CVE-2026-125130",
+      "CVE-2026-126500"
+    ],
+    "seen_at": "2026-12-01T17:51:30.875826"
+  },
+  "410aadfbfee3460887e9139030da9270b811c48d507a09653061d2d80e17c5e1": {
+    "title": "WAGO OS Linux",
+    "cves": [
+      "CVE-2026-80466",
+      "CVE-2026-88850"
+    ],
+    "seen_at": "2026-12-01T17:51:31.158766"
+  },
+  "38f47b5effc29b4ab79f6428b6cd6e099d31dc1395d8e570a59063f698b56daf": {
+    "title": "Microsoft named a Leader in the first-ever Gartner\u00ae Magic Quadrant\u2122 for Integrated Security Operations Center Systems",
+    "cves": [],
+    "seen_at": "2026-12-01T17:51:33.619941"
   }
 }
