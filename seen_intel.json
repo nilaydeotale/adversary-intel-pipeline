@@ -9037,5 +9037,15 @@
     "title": "Black October and This Moment in Cybersecurity",
     "cves": [],
     "seen_at": "2026-12-01T21:52:42.742166"
+  },
+  "9bd07cf7c38af1d2996efb996fe78e0cf40653e1d4c9b023460b3fe4aec256a8": {
+    "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
+    "cves": [],
+    "seen_at": "2026-12-01T23:39:42.625582"
+  },
+  "2e02274b7e53f4f7d5390672ec9ac6cab741cb15933a256b8e21fdc429690b3c": {
+    "title": "Pushing the Boundaries of PPL: EDR Tampering via PPLhost",
+    "cves": [],
+    "seen_at": "2026-12-01T23:39:54.082803"
   }
 }
