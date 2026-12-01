@@ -9007,5 +9007,35 @@
     "title": "Tracking the Evolving Infrastructure Behind AI-Assisted Attacks",
     "cves": [],
     "seen_at": "2026-12-01T19:53:11.449058"
+  },
+  "b1556c00a0dab9df4167ce98367b46a276e69fac28629bfb04610a1270aff73b": {
+    "title": "Canada Spots AI Threats to Government Networks",
+    "cves": [],
+    "seen_at": "2026-12-01T21:52:31.933748"
+  },
+  "22729882f31c2f0f742f2882a662d4d0d2dcae7e69a5ba04ff1508c3ed31f561": {
+    "title": "ArtexPot Looks to Turn Tables on AI Pen Testing Tool",
+    "cves": [],
+    "seen_at": "2026-12-01T21:52:31.938276"
+  },
+  "00548d6642022e1a149b4d8bd27ef0df63277999482ae1797cd4b9bf7c2b3cfb": {
+    "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
+    "cves": [],
+    "seen_at": "2026-12-01T21:52:32.421174"
+  },
+  "6e24fabc578f6b06e14cfe3b6e040b40e902ec53234fe8c579ebb95fddc6b3e1": {
+    "title": "UK probes suspected AI-powered cyberattack on pensions department",
+    "cves": [],
+    "seen_at": "2026-12-01T21:52:32.425847"
+  },
+  "03a8c14afa9ccf55677c7d7525caf13fe44c99bd03da2e159b37bad1b24b77a5": {
+    "title": "Japan\u2019s Energy Firm JERA Reports Data Breach, Investigates Exposure of Business Information",
+    "cves": [],
+    "seen_at": "2026-12-01T21:52:33.270120"
+  },
+  "e3f2f5115e5deaf8955dba166178054236029e51c18bf14b62dd622bc197272e": {
+    "title": "Black October and This Moment in Cybersecurity",
+    "cves": [],
+    "seen_at": "2026-12-01T21:52:42.742166"
   }
 }
