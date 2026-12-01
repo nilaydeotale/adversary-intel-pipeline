@@ -8714,5 +8714,15 @@
     "title": "737,793 Payment Cards Found on Server Linked to AI-Assisted Attacks",
     "cves": [],
     "seen_at": "2026-12-01T01:28:50.939002"
+  },
+  "7e819d4e464fc88d83b1c84146df707f2447a9e951da511ec56c11bf65f305eb": {
+    "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
+    "cves": [],
+    "seen_at": "2026-12-01T03:54:07.223034"
+  },
+  "fabdb935a6c25caaf89e25ae684899ca6e91c9ffaa93958fcf8bdf9b8f888a15": {
+    "title": "ISC Stormcast For Tuesday, December 1st, 2026 https://isc.sans.edu/podcastdetail/10198, (Tue, Dec 1st)",
+    "cves": [],
+    "seen_at": "2026-12-01T03:54:19.021398"
   }
 }
