@@ -8967,5 +8967,45 @@
     "title": "Microsoft named a Leader in the first-ever Gartner\u00ae Magic Quadrant\u2122 for Integrated Security Operations Center Systems",
     "cves": [],
     "seen_at": "2026-12-01T17:51:33.619941"
+  },
+  "9dd7600adf3ddd956218d5289de3f2994bb33ae35ba0e99384440c925f98a22e": {
+    "title": "Canada says AI-driven attack breached its export permit system",
+    "cves": [],
+    "seen_at": "2026-12-01T19:53:03.901884"
+  },
+  "f13073181cd841f1644f8dad62775f6c41701108ce805d24d5606f4c882a6aec": {
+    "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+    "cves": [],
+    "seen_at": "2026-12-01T19:53:05.625816"
+  },
+  "54c6608185762f11f0a8138d3724499ac525ed8d653c78c3bfdefdd73eefa812": {
+    "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+    "cves": [],
+    "seen_at": "2026-12-01T19:53:05.627479"
+  },
+  "8dbf02fae857b8da863d6646d90fab4d38c6835e5ef9577bc70f94772110a7f4": {
+    "title": "Art of play in the age of AI",
+    "cves": [],
+    "seen_at": "2026-12-01T19:53:05.631460"
+  },
+  "1841f6d87c2fd86794d42bcdb2a3a8617b9452940e7c2a73d1333d2a9367cbb6": {
+    "title": "How to choose the next safe step in application modernization",
+    "cves": [],
+    "seen_at": "2026-12-01T19:53:05.635487"
+  },
+  "7bc8b2e3cdd86058194a81408ccd085606f4aca3d66d03cfd691e661588cc532": {
+    "title": "These are the gifts developers will actually want",
+    "cves": [],
+    "seen_at": "2026-12-01T19:53:05.639526"
+  },
+  "f046b296bcdaa97fb9a9750b5133e919b308a0ea70cd2acd2153335c676e5c63": {
+    "title": "The best things in open source are built together",
+    "cves": [],
+    "seen_at": "2026-12-01T19:53:05.643521"
+  },
+  "f47b2ffec8eacc1fdcb0e34a68893ae25d9a6ae48a8e9c63d63a1e22d3e2ff6c": {
+    "title": "Tracking the Evolving Infrastructure Behind AI-Assisted Attacks",
+    "cves": [],
+    "seen_at": "2026-12-01T19:53:11.449058"
   }
 }
