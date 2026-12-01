@@ -8704,5 +8704,15 @@
     "title": "The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting",
     "cves": [],
     "seen_at": "2026-11-30T23:04:59.339179"
+  },
+  "afa9b0c33d7ae123663b211bb142d4a38ea8a71cc461f90976e26ba3f9835ab0": {
+    "title": "New Google Authenticator update locks iOS 27 users out of accounts",
+    "cves": [],
+    "seen_at": "2026-12-01T01:28:50.234512"
+  },
+  "1813bfec4e540c02635101c5c80366c770d3e8ac47c81d4cab7fa28432be3534": {
+    "title": "737,793 Payment Cards Found on Server Linked to AI-Assisted Attacks",
+    "cves": [],
+    "seen_at": "2026-12-01T01:28:50.939002"
   }
 }
