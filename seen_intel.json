@@ -8731,5 +8731,52 @@
       "CVE-2026-61500"
     ],
     "seen_at": "2026-12-01T06:10:05.738534"
+  },
+  "11c352ac93a303beb90ace95ae9e65bdc759705aba6c015a6c11fa16002007cc": {
+    "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
+    "cves": [],
+    "seen_at": "2026-12-01T09:32:53.681700"
+  },
+  "fb41138eed33a286aecdb7dc15003b626267a9ef8b38f82b4026baf2575916d8": {
+    "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
+    "cves": [],
+    "seen_at": "2026-12-01T09:32:53.687231"
+  },
+  "7aaa52e4f9f07b60a8c81a490b7578e34d03dcfa2a15a678d22e7f1c723e947b": {
+    "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
+    "cves": [
+      "CVE-2026-125812"
+    ],
+    "seen_at": "2026-12-01T09:32:53.692620"
+  },
+  "2092251c5cba59375e552613fe74898034117e78d29f85f1e0b2c305bfc36caf": {
+    "title": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
+    "cves": [],
+    "seen_at": "2026-12-01T09:32:53.698112"
+  },
+  "51ba4a2c60492ed20a230f7e21f645dc80c37e525f7f7211015ed934dcd622b8": {
+    "title": "Proofpoint's Varonis Bet Hinges on Taming AI Agents",
+    "cves": [],
+    "seen_at": "2026-12-01T09:32:54.663109"
+  },
+  "386ee0767c117e1ae06f683026a01f41dab29f272e4ba7d9e7248a945da98841": {
+    "title": "Hackers Exfiltrate Data From Japanese Power Giant JERA",
+    "cves": [],
+    "seen_at": "2026-12-01T09:32:54.764594"
+  },
+  "024538149b891f6ddc38f12404ca676455ed1aaa3b9a72c38df8c2c70de70f8d": {
+    "title": "Anthropic Delays the Training of Its Latest AI Model Over Safety Concerns",
+    "cves": [],
+    "seen_at": "2026-12-01T09:32:54.770126"
+  },
+  "f4571cabbef50d3542e6fecc1726f077b60e248dc7de333886667ca0acf03851": {
+    "title": "Xerox replacing UK printer QR labels after old domain serves porn",
+    "cves": [],
+    "seen_at": "2026-12-01T09:32:55.020430"
+  },
+  "517a247f4d88cde044c1220976765500ed5de2f2eb2b6a4dd5d583dc15753442": {
+    "title": "When a \"significant\" cryptographic weakness is not a critical cyber security issue, (Tue, Dec 1st)",
+    "cves": [],
+    "seen_at": "2026-12-01T09:33:06.632090"
   }
 }
