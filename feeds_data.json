@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-01 12:05 UTC",
+  "updated_utc": "2026-12-01 15:03 UTC",
   "items": [
     {
       "source": "Rapid7 Blog",
@@ -1922,6 +1922,22 @@
       "detected_utc": "2026-11-02T15:52:46.553531"
     },
     {
+      "source": "BleepingComputer",
+      "title": "CISA orders federal agencies to patch HFS servers by Thursday",
+      "link": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
+      "score": 25,
+      "severity": "LOW",
+      "stack_hits": [],
+      "exploit_hits": [
+        "in the wild"
+      ],
+      "cves": [],
+      "in_kev": [],
+      "max_epss": 0.0,
+      "mitre": [],
+      "detected_utc": "2026-12-01T15:03:20.332557"
+    },
+    {
       "source": "Recorded Future",
       "title": "When Digital Risk Becomes Organizational Risk: Connecting Brand and Network Intelligence",
       "link": "https://www.recordedfuture.com/blog/digital-organizational-risk",
@@ -3548,22 +3564,6 @@
       "max_epss": 0.0,
       "mitre": [],
       "detected_utc": "2026-11-02T15:52:28.164259"
-    },
-    {
-      "source": "Recorded Future",
-      "title": "Using Threat Intelligence to Stop Ransomware Attacks",
-      "link": "https://www.recordedfuture.com/blog/ransomware-threat-intelligence",
-      "score": 25,
-      "severity": "LOW",
-      "stack_hits": [],
-      "exploit_hits": [
-        "ransomware"
-      ],
-      "cves": [],
-      "in_kev": [],
-      "max_epss": 0.0,
-      "mitre": [],
-      "detected_utc": "2026-11-02T15:52:29.820177"
     }
   ]
 }

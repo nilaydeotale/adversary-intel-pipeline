@@ -8843,5 +8843,57 @@
     "title": "The times, they are a-changing: A look at evolving third-party testing in the agentic AI era",
     "cves": [],
     "seen_at": "2026-12-01T12:05:37.684872"
+  },
+  "a95be04366ee70b30a032205d0a27207a61196fc8ff8d9284074c8d9165640bc": {
+    "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
+    "cves": [],
+    "seen_at": "2026-12-01T15:03:18.164150"
+  },
+  "fe469d5231098a4cd1b8a6f7fd8e01a4f5d36b4ba9820484d49ecaf18244b266": {
+    "title": "easyDNS Data Breach Impacts Customer Information",
+    "cves": [],
+    "seen_at": "2026-12-01T15:03:20.014517"
+  },
+  "832ff68a3123e9783be70c10873a4b6d8d267b4cb15bca3b75322fe10590e897": {
+    "title": "Typo3 CMS Vulnerability Exploited in Attacks",
+    "cves": [],
+    "seen_at": "2026-12-01T15:03:20.016950"
+  },
+  "dcfdb23bfeeccf78f5f96bcb19a991811888314e1a4517a74af44858fc01e13b": {
+    "title": "Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC",
+    "cves": [],
+    "seen_at": "2026-12-01T15:03:20.021168"
+  },
+  "13171537ae8fe6296d33325c28dc967566c842719511d54dc1ce0caae26586a9": {
+    "title": "Japan's largest power company JERA hacked, operations unaffected",
+    "cves": [],
+    "seen_at": "2026-12-01T15:03:20.328313"
+  },
+  "8840b40b399282b1afa8bb62a6eaabcdfe7df9724962efeacd0d58b707964086": {
+    "title": "CISA orders federal agencies to patch HFS servers by Thursday",
+    "cves": [],
+    "seen_at": "2026-12-01T15:03:20.332562"
+  },
+  "60167d52270841e391cef828fcf851ba135c3cf9b29cd6ef30c0f8310545c8ca": {
+    "title": "U.S. CISA adds Rejetto HTTP File Server and TYPO3 CMS flaws to its Known Exploited Vulnerabilities catalog",
+    "cves": [
+      "CVE-2026-61500"
+    ],
+    "seen_at": "2026-12-01T15:03:21.530796"
+  },
+  "f8f8eed6906001bde3808ef9786ce8cbf2aa78ad7220c203e9598ed7759d12db": {
+    "title": "Canada Detects Intrusions Likely Driven by AI Tools",
+    "cves": [],
+    "seen_at": "2026-12-01T15:03:21.535083"
+  },
+  "84d20f8e6821f85cfb5b021393ba437137a28deac5ccbf80a5cb7809504d3a77": {
+    "title": "Wiz Green Agent is now generally available: Remediate risks at AI speed",
+    "cves": [],
+    "seen_at": "2026-12-01T15:03:30.582302"
+  },
+  "fe90d2e4cbd129e1530292f843eddb7dfaae3034f00b8802293b44bc00072f1a": {
+    "title": "A few words about Johannes and the Internet Storm Center, (Tue, Dec 1st)",
+    "cves": [],
+    "seen_at": "2026-12-01T15:03:30.832810"
   }
 }
