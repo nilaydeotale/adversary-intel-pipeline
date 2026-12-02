@@ -9313,5 +9313,30 @@
     "title": "SSH Bots Are Guessing Passwords for AI Agents' Accounts, (Wed, Dec 2nd)",
     "cves": [],
     "seen_at": "2026-12-02T20:58:58.655855"
+  },
+  "d6da187edd75d67ce4061323a7dd5492b895980806369995b392843c4b893e78": {
+    "title": "The US Government Waged a \u2018Campaign of Terror\u2019 in Minnesota",
+    "cves": [],
+    "seen_at": "2026-12-02T22:50:31.677261"
+  },
+  "647dfe73167e8d18f18351f216db6ec1859a50e6907fc6d9691f65abeb2e9e16": {
+    "title": "Hugging Face Kills 3,500 Pages Pushing Fake Game Cheats",
+    "cves": [],
+    "seen_at": "2026-12-02T22:50:31.881192"
+  },
+  "73f98582d14925b0023dc7ef8fa52c3de14608309713be10fd005fb172ed31ab": {
+    "title": "Fast But Noisy CyberStrikeAI-Assisted Attack Hits ISP",
+    "cves": [],
+    "seen_at": "2026-12-02T22:50:31.885954"
+  },
+  "d645d330c9c977e29635aada561b8db06310960c482d25ebe168178c73dedd27": {
+    "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
+    "cves": [],
+    "seen_at": "2026-12-02T22:50:32.236906"
+  },
+  "7974db6dffbb308cbc3d396280c75ba1676e9146fabf030a2ccf7293079b2f4b": {
+    "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
+    "cves": [],
+    "seen_at": "2026-12-02T22:50:32.241943"
   }
 }
