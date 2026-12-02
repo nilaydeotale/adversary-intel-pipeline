@@ -9052,5 +9052,10 @@
     "title": "Threat actors use AI-assisted framework to target Linux systems",
     "cves": [],
     "seen_at": "2026-12-02T01:50:44.791813"
+  },
+  "654717f170542579f5dc4129fad11d97db704bc1f449794f3c2fe58d80a3ff2a": {
+    "title": "ISC Stormcast For Wednesday, December 2nd, 2026 https://isc.sans.edu/podcastdetail/10200, (Wed, Dec 2nd)",
+    "cves": [],
+    "seen_at": "2026-12-02T04:13:12.085367"
   }
 }
