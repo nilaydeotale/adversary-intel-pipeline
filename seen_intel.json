@@ -9228,5 +9228,55 @@
     "title": "Introducing Wiz for SaaS: Protect Critical Business Platforms with the Security Graph",
     "cves": [],
     "seen_at": "2026-12-02T16:13:59.195417"
+  },
+  "57179f2b76d346164711171ac3624008abbe6db523f6eca201f19d66f45010a6": {
+    "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
+    "cves": [],
+    "seen_at": "2026-12-02T18:52:13.092669"
+  },
+  "d4c4bd114b5428760e6b30f71a90cc37945bdf1ad52ad90266020a78cb293565": {
+    "title": "They Fatally Shot People. One Killed a Dog. DHS Hired Them Anyway",
+    "cves": [],
+    "seen_at": "2026-12-02T18:52:13.996281"
+  },
+  "56783e7b2ba235c1fa17ba77846ebd05da4c2247657a944c0582afb0c12a73f9": {
+    "title": "AI Agents Are Turning the Open Web Into a Checkpoint Web",
+    "cves": [],
+    "seen_at": "2026-12-02T18:52:14.982094"
+  },
+  "2e6b444ff79e5aa38462d93195696e8362c074b06ac6cb0de7f615cfa65efcef": {
+    "title": "Sekoia in the 2026 Gartner\u00ae Magic Quadrant\u2122 for Integrated Security Operations Center Systems",
+    "cves": [],
+    "seen_at": "2026-12-02T18:52:23.602323"
+  },
+  "1453a9b049d28813df57978c7a7a7b280151cc551c2ff88d9b14fa04e66d0d3c": {
+    "title": "Defense Critical Infrastructure Community Coordination Guide",
+    "cves": [],
+    "seen_at": "2026-12-02T18:52:25.916617"
+  },
+  "b087201a71583c11b52a868b6e12a47bf357ab4934133c182c87b5277f0a8057": {
+    "title": "A Tipping Point: Incident Response and  This Moment in Cybersecurity",
+    "cves": [],
+    "seen_at": "2026-12-02T18:52:28.553043"
+  },
+  "9863c6450a7c110f3ced64729c4f03e83980a212b06a94d8b87808dd09d38219": {
+    "title": "Untrusted Email to Browser Authority: Calendar Forgery and Stored XSS in Zimbra (Part 2)",
+    "cves": [
+      "CVE-2026-137843",
+      "CVE-2026-50054",
+      "CVE-2026-50055",
+      "CVE-2026-73571",
+      "CVE-2026-93627",
+      "CVE-2026-93628",
+      "CVE-2026-93629",
+      "CVE-2026-93641",
+      "CVE-2026-93642",
+      "CVE-2026-93647",
+      "CVE-2026-93648",
+      "CVE-2026-50054",
+      "CVE-2026-50055",
+      "CVE-2026-73571"
+    ],
+    "seen_at": "2026-12-02T18:52:29.802861"
   }
 }

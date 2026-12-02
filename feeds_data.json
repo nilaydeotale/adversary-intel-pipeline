@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-02 16:14 UTC",
+  "updated_utc": "2026-12-02 18:52 UTC",
   "items": [
     {
       "source": "Rapid7 Blog",
@@ -1940,6 +1940,22 @@
       "detected_utc": "2026-11-02T15:52:46.553531"
     },
     {
+      "source": "The Hacker News",
+      "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
+      "link": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
+      "score": 25,
+      "severity": "LOW",
+      "stack_hits": [],
+      "exploit_hits": [
+        "rce"
+      ],
+      "cves": [],
+      "in_kev": [],
+      "max_epss": 0.0,
+      "mitre": [],
+      "detected_utc": "2026-12-02T18:52:13.092660"
+    },
+    {
       "source": "Unit 42 (Palo Alto)",
       "title": "Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems",
       "link": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/",
@@ -3550,22 +3566,6 @@
       "max_epss": 0.0,
       "mitre": [],
       "detected_utc": "2026-11-02T15:52:27.251349"
-    },
-    {
-      "source": "The DFIR Report",
-      "title": "Blurring the Lines: Intrusion Shows Connection With Three Major Ransomware Gangs",
-      "link": "https://thedfirreport.com/2025/09/08/blurring-the-lines-intrusion-shows-connection-with-three-major-ransomware-gangs/",
-      "score": 25,
-      "severity": "LOW",
-      "stack_hits": [],
-      "exploit_hits": [
-        "ransomware"
-      ],
-      "cves": [],
-      "in_kev": [],
-      "max_epss": 0.0,
-      "mitre": [],
-      "detected_utc": "2026-11-02T15:52:27.253404"
     }
   ]
 }
