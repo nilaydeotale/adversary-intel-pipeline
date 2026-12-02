@@ -9097,5 +9097,50 @@
     "title": "Release Notes: Making Every SOC Investigation Count with ANY.RUN Teamspace and 1,590+ Threat Coverage Updates",
     "cves": [],
     "seen_at": "2026-12-02T10:27:53.825830"
+  },
+  "72ab063df6f79219daee196580697c3075619d75f21c348e52c50bccaaee34d0": {
+    "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
+    "cves": [],
+    "seen_at": "2026-12-02T13:01:44.732834"
+  },
+  "0dabf3df58b79d54ed6dfe63054f42d180fc254fb0e1946ae18c63a27bbb6c23": {
+    "title": "Telegram, WhatsApp Urge Users to Immediately Update Older iPhones",
+    "cves": [],
+    "seen_at": "2026-12-02T13:01:45.875931"
+  },
+  "a44120f9970d9551133abb42cca3d06b3a2efeb971184e828c2dfe80602f52d3": {
+    "title": "Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat",
+    "cves": [],
+    "seen_at": "2026-12-02T13:01:45.882239"
+  },
+  "ce7c3fca98aca3b8ce8e50f54b279999f67bea6d8a0d0921cda1e93a5ef6d697": {
+    "title": "Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance",
+    "cves": [],
+    "seen_at": "2026-12-02T13:01:45.888496"
+  },
+  "41a9a2f17155b32697dd5e72266735f6f4a518d52119dd53d80d0dbf5721c4cb": {
+    "title": "UK\u2019s Hardest AI Hacking Test Doesn\u2019t Survive Its First Round",
+    "cves": [],
+    "seen_at": "2026-12-02T13:01:45.889943"
+  },
+  "b53bb6f3683114610acab221f100bb2a346fd0b32766728a692bbbd22c21d0ff": {
+    "title": "Location Detection Using Quantum Mechanics",
+    "cves": [],
+    "seen_at": "2026-12-02T13:01:46.098737"
+  },
+  "629a3cf47544a67cf09cb5c48b593ccecb688b966a8eef456b7fc07948d6744b": {
+    "title": "HPE warns of hardcoded credentials in Networking COP platform",
+    "cves": [],
+    "seen_at": "2026-12-02T13:01:46.178452"
+  },
+  "ae282e5e4de45c3faffd13f670061d549b5cc6785ebe156e15218a9c6e66ee6a": {
+    "title": "TZRat Bypasses Android Protections to Spy on Users",
+    "cves": [],
+    "seen_at": "2026-12-02T13:01:46.764906"
+  },
+  "a9c417a4bf8083304104afb19888759cb20f0704be1448596a55546e1efadb71": {
+    "title": "Ghana \u2018s Central Bank Rations Cash as \u201cAgent Swarm\u201d Attacks Hit Banks",
+    "cves": [],
+    "seen_at": "2026-12-02T13:01:46.771265"
   }
 }
