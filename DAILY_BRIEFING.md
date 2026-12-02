@@ -1,6 +1,7 @@
 # 🗞️ Daily Adversary Intelligence Briefing
-*Last Updated: 2026-12-01 15:03 UTC | TLP:AMBER*
+*Last Updated: 2026-12-02 16:14 UTC | TLP:AMBER*
 
 | Severity | Score | Source | Headline | CVEs / KEV | Stack Tags |
 |---|---|---|---|---|---|
-| **LOW** | `25` | BleepingComputer | [CISA orders federal agencies to patch HFS servers by Th...](https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/) | - | `Threat` |
+| **MEDIUM** | `40` | The Hacker News | [New Django4Shell Vulnerability Enables Django RCE via G...](https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html) | CVE-2026-124827 | `Threat` |
+| **LOW** | `25` | Unit 42 (Palo Alto) | [Neural Override: The Evolution of a Python RAT That Use...](https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/) | - | `Threat` |

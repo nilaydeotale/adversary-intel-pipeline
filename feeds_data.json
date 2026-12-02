@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-02 13:01 UTC",
+  "updated_utc": "2026-12-02 16:14 UTC",
   "items": [
     {
       "source": "Rapid7 Blog",
@@ -894,6 +894,24 @@
         "T1621"
       ],
       "detected_utc": "2026-11-17T16:57:33.471615"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
+      "link": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
+      "score": 40,
+      "severity": "MEDIUM",
+      "stack_hits": [],
+      "exploit_hits": [
+        "rce"
+      ],
+      "cves": [
+        "CVE-2026-124827"
+      ],
+      "in_kev": [],
+      "max_epss": 0.0,
+      "mitre": [],
+      "detected_utc": "2026-12-02T16:13:44.933849"
     },
     {
       "source": "Rapid7 Blog",
@@ -1920,6 +1938,22 @@
       "max_epss": 0.0,
       "mitre": [],
       "detected_utc": "2026-11-02T15:52:46.553531"
+    },
+    {
+      "source": "Unit 42 (Palo Alto)",
+      "title": "Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems",
+      "link": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/",
+      "score": 25,
+      "severity": "LOW",
+      "stack_hits": [],
+      "exploit_hits": [
+        "ransomware"
+      ],
+      "cves": [],
+      "in_kev": [],
+      "max_epss": 0.0,
+      "mitre": [],
+      "detected_utc": "2026-12-02T16:13:58.522477"
     },
     {
       "source": "BleepingComputer",
@@ -3532,38 +3566,6 @@
       "max_epss": 0.0,
       "mitre": [],
       "detected_utc": "2026-11-02T15:52:27.253404"
-    },
-    {
-      "source": "The DFIR Report",
-      "title": "KongTuke FileFix Leads to New Interlock RAT Variant",
-      "link": "https://thedfirreport.com/2025/07/14/kongtuke-filefix-leads-to-new-interlock-rat-variant/",
-      "score": 25,
-      "severity": "LOW",
-      "stack_hits": [],
-      "exploit_hits": [
-        "ransomware"
-      ],
-      "cves": [],
-      "in_kev": [],
-      "max_epss": 0.0,
-      "mitre": [],
-      "detected_utc": "2026-11-02T15:52:27.255055"
-    },
-    {
-      "source": "Sekoia.io Blog",
-      "title": "Gotta Breach 'Em All! The Journey Of ShinyHunters",
-      "link": "https://www.sekoia.com/blog/gotta-breach-em-all-the-journey-of-shinyhunters",
-      "score": 25,
-      "severity": "LOW",
-      "stack_hits": [],
-      "exploit_hits": [
-        "zero-day"
-      ],
-      "cves": [],
-      "in_kev": [],
-      "max_epss": 0.0,
-      "mitre": [],
-      "detected_utc": "2026-11-02T15:52:28.164259"
     }
   ]
 }

@@ -9142,5 +9142,91 @@
     "title": "Ghana \u2018s Central Bank Rations Cash as \u201cAgent Swarm\u201d Attacks Hit Banks",
     "cves": [],
     "seen_at": "2026-12-02T13:01:46.771265"
+  },
+  "2bfe93635e28f566ff3336783ec06be56047c0836850f1c9f93ea70e025e126f": {
+    "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
+    "cves": [
+      "CVE-2026-137285"
+    ],
+    "seen_at": "2026-12-02T16:13:44.882312"
+  },
+  "56645ed1e32d13359b9648db498bc2e3e3a283094ad2714b205d750d870b8f45": {
+    "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
+    "cves": [
+      "CVE-2026-124827"
+    ],
+    "seen_at": "2026-12-02T16:13:44.933858"
+  },
+  "763a63713f1d9f0ff8946de8085a6ea599e6af2aed63a9ebbcbc44976124078a": {
+    "title": "Artex Flaw Turns Websites into Platforms for Attacker Commands",
+    "cves": [],
+    "seen_at": "2026-12-02T16:13:46.528204"
+  },
+  "1ee824b6de94424a9dbece222e7622ccb776fb8373fefc9e17523118486c857b": {
+    "title": "Rival Security Launches With $10 Million and a Pay-for-Results Pricing Model",
+    "cves": [],
+    "seen_at": "2026-12-02T16:13:46.672528"
+  },
+  "752a74e934ad04648d1fdcba483a35cf974deae8e3b53b9e46bb92189e5f2dd7": {
+    "title": "Mint Security Emerges From Stealth With $35 Million in Funding",
+    "cves": [],
+    "seen_at": "2026-12-02T16:13:46.674262"
+  },
+  "15a2070cd5abeb405a46ecd1e1f6a0f6de7875b729e4e129856d606658f64811": {
+    "title": "2026 CISO Salary Report: Company Size Matters More Than AI",
+    "cves": [],
+    "seen_at": "2026-12-02T16:13:46.679094"
+  },
+  "1d39e88af3cd62768c784d43838ac5d7a57f66df6a7d79c16110784bb4817b69": {
+    "title": "Chrome 158 Update Patches 229 Vulnerabilities",
+    "cves": [],
+    "seen_at": "2026-12-02T16:13:46.680848"
+  },
+  "dc45026760ba216012fafed7f7495a5c1dc937cdacf968f5b507436b14f31df0": {
+    "title": "Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million",
+    "cves": [],
+    "seen_at": "2026-12-02T16:13:46.685644"
+  },
+  "dcb3cf2ed74ee59675230d0e7f09d903d4d40ca99fe18c3adc6f693aae336875": {
+    "title": "Lawmakers Probe Data Security at ID Verification Firms",
+    "cves": [],
+    "seen_at": "2026-12-02T16:13:46.983822"
+  },
+  "1544c540bc89439f8359e23b3c3cee36dbc933ef52ea0ec658c85560114f6de2": {
+    "title": "pCloud confirms hackers accessed encrypted password vaults",
+    "cves": [],
+    "seen_at": "2026-12-02T16:13:47.282304"
+  },
+  "cd37965c9f0888b25be936cee0fa64dd6a07a8a3c83bf20303f78e46cc272aae": {
+    "title": "WhatsApp blocks logins on iPhones running older iOS versions",
+    "cves": [],
+    "seen_at": "2026-12-02T16:13:47.287009"
+  },
+  "f10aa825341e6882acbc4e41b6d68764f20ad9ef1fe9ae36382843ba8a945228": {
+    "title": "Java4Shell (CVE-2026-114938): what security teams need to check right now",
+    "cves": [
+      "CVE-2026-114938"
+    ],
+    "seen_at": "2026-12-02T16:13:48.628140"
+  },
+  "13993d3896615cfdd8a100255529ce218ab95df28e65214c96af0434c1f9e1ea": {
+    "title": "HyperText Mischief Language",
+    "cves": [],
+    "seen_at": "2026-12-02T16:13:49.091900"
+  },
+  "ff256869431725789099d0902f649010c0360cb6f8c71134081f9e17de455373": {
+    "title": "Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems",
+    "cves": [],
+    "seen_at": "2026-12-02T16:13:58.522485"
+  },
+  "2889883d21cd2b440409adf75025a4d18508aec40ec16c4d245f0ea066d684fd": {
+    "title": "LABScon26 Replay | Chips on the Move: Export Controls, Evasion, and the Race for Compute",
+    "cves": [],
+    "seen_at": "2026-12-02T16:13:58.738441"
+  },
+  "76c4f060f84076c22740252dccf76f93ab8fd89f7368f6a342a374af5fe8f50b": {
+    "title": "Introducing Wiz for SaaS: Protect Critical Business Platforms with the Security Graph",
+    "cves": [],
+    "seen_at": "2026-12-02T16:13:59.195417"
   }
 }
