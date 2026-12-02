@@ -9067,5 +9067,35 @@
     "title": "API Security Weaknesses Trigger Massive Welfare Fraud in South Africa",
     "cves": [],
     "seen_at": "2026-12-02T07:10:54.983784"
+  },
+  "b4ca0be3a63aa49427a79bcbe74c91f490c9e933d7f51835d9dabcf0e5060cba": {
+    "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
+    "cves": [],
+    "seen_at": "2026-12-02T10:27:41.498448"
+  },
+  "6186bc223796e7f809a1c9b62b3fb4617b86274285b9babcc0fd2aa03d136521": {
+    "title": "Osaic Wealth Data Breach Affects 3.3 Million Individuals",
+    "cves": [],
+    "seen_at": "2026-12-02T10:27:45.866507"
+  },
+  "01d2666397998d28ab281859b8c886c0a2a27b1ab47775ac0749516eb378f13c": {
+    "title": "FBI warns of scammers impersonating European venture capitalists",
+    "cves": [],
+    "seen_at": "2026-12-02T10:27:46.242724"
+  },
+  "cc403d3c8d087d1a91bd2f71e00e381672dec59f06442da3b576bf25e4cb28cc": {
+    "title": "Google upgrades Android security and scam protection features",
+    "cves": [],
+    "seen_at": "2026-12-02T10:27:46.245126"
+  },
+  "f0516e4a7ecc2e49743961e95f2cd05c79d23b57d5dce7c8bf9f365ccd027ea5": {
+    "title": "GreedyRat Malware Uses Android TV Boxes for Proxy Fraud and Cloud Phone Farms",
+    "cves": [],
+    "seen_at": "2026-12-02T10:27:47.112376"
+  },
+  "a5a7540c7b0da3c5f7ffac4b27ebf1c60d6d450af6547f03dfcaed3a9c05535b": {
+    "title": "Release Notes: Making Every SOC Investigation Count with ANY.RUN Teamspace and 1,590+ Threat Coverage Updates",
+    "cves": [],
+    "seen_at": "2026-12-02T10:27:53.825830"
   }
 }
