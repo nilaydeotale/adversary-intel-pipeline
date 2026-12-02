@@ -9278,5 +9278,40 @@
       "CVE-2026-73571"
     ],
     "seen_at": "2026-12-02T18:52:29.802861"
+  },
+  "70063f2207ce8541ba68d0c348d0312a3a2249637809b21119e5dcaea3c66d92": {
+    "title": "Flock Cuts Hundreds of Jobs as Cities Abandon Its License Plate Readers",
+    "cves": [],
+    "seen_at": "2026-12-02T20:58:48.724714"
+  },
+  "d4ee077eeacff3faea447ef4bccaf5da67b1f14081cc96ad749f6cf154fc02e3": {
+    "title": "New TZRat Android malware silently livestreams victims\u2019 screens",
+    "cves": [],
+    "seen_at": "2026-12-02T20:58:49.555947"
+  },
+  "6ce77d7c4a1750ee0194543e27bbe9384de45b8738f2c3fdcff19efc83600374": {
+    "title": "AI pentest tool used to breach ISP\u2019s Linux servers, steal customer data",
+    "cves": [],
+    "seen_at": "2026-12-02T20:58:49.559417"
+  },
+  "7940060e6fd55fe0610fdb753ee0fd16b16217a86e4de8ff5a503e4f434ab37a": {
+    "title": "Foxconn confirms security breach after hackers demand $15 million",
+    "cves": [],
+    "seen_at": "2026-12-02T20:58:49.560719"
+  },
+  "3a8111cd877a49f6f436c2d985efc060631c4f2a728189482ebb2c9f8adcc49e": {
+    "title": "How do you build securely when AI is writing more of the code?",
+    "cves": [],
+    "seen_at": "2026-12-02T20:58:50.416006"
+  },
+  "9241824ca18af5db71043fc505e814b348058b9cfd5746097981014585191fa2": {
+    "title": "Threat Intelligence Lifecycle: 6 Phases",
+    "cves": [],
+    "seen_at": "2026-12-02T20:58:55.189092"
+  },
+  "f9aad4879426862aac595b46991443df3be33f67914387b2065761eadedca850": {
+    "title": "SSH Bots Are Guessing Passwords for AI Agents' Accounts, (Wed, Dec 2nd)",
+    "cves": [],
+    "seen_at": "2026-12-02T20:58:58.655855"
   }
 }
