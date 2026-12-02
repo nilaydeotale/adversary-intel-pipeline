@@ -9047,5 +9047,10 @@
     "title": "Pushing the Boundaries of PPL: EDR Tampering via PPLhost",
     "cves": [],
     "seen_at": "2026-12-01T23:39:54.082803"
+  },
+  "48184b7af2781737300e4c7918b7d09d9c7d5ec4154133d358653025ed3dec09": {
+    "title": "Threat actors use AI-assisted framework to target Linux systems",
+    "cves": [],
+    "seen_at": "2026-12-02T01:50:44.791813"
   }
 }
