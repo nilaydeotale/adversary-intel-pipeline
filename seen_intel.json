@@ -9348,5 +9348,20 @@
     "title": "Perspectives on the Cryptographic Threat Horizon",
     "cves": [],
     "seen_at": "2026-12-03T00:54:54.131503"
+  },
+  "87ca0d7e72eb32261828e48735829c6db6b4dbaee5e7c11d46de4fdf095aadd7": {
+    "title": "Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor",
+    "cves": [],
+    "seen_at": "2026-12-03T03:32:32.582067"
+  },
+  "15289f311fd30c1c8b38f47c8355df4cc5d6505558d7e3f28ce3665546cd7089": {
+    "title": "&#x5b;Guest Diary&#x5d; Shell probes exposed a potential honeypot fingerprint, (Thu, Dec 3rd)",
+    "cves": [],
+    "seen_at": "2026-12-03T03:32:33.462464"
+  },
+  "9ecfd42751756cdf1d3acb3df55cff66ca2a3f66c3074b0aedec99a5f2af3852": {
+    "title": "ISC Stormcast For Thursday, December 3rd, 2026 https://isc.sans.edu/podcastdetail/10202, (Thu, Dec 3rd)",
+    "cves": [],
+    "seen_at": "2026-12-03T03:32:33.463200"
   }
 }
