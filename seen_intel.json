@@ -9417,5 +9417,65 @@
     "title": "Where Industry Meets Academia: Sharing Our Expertise to Empower Future Defenders",
     "cves": [],
     "seen_at": "2026-12-03T09:40:02.225942"
+  },
+  "58185861a9c784cd05854b604ea378843fc6452bdf8654f76c5a4f8f744d2213": {
+    "title": "OpenAI and Anthropic Among Those To Sound Big Alarm Over Global Cyber-Security",
+    "cves": [],
+    "seen_at": "2026-12-03T12:16:01.051535"
+  },
+  "07780fbb6aa7a5d08e7d504b4ba32ad0703d67e532104eacdc5251086a28f877": {
+    "title": "Django Patches \u2018Django4Shell\u2019 Flaw Leading to RCE",
+    "cves": [],
+    "seen_at": "2026-12-03T12:16:01.736975"
+  },
+  "cfe01ac436fd52079fc4187dab322051ac5619414b145a8ac1a4c2b58c9729fc": {
+    "title": "Accenture Responds to INC Ransomware Group\u2019s Data Theft Claims",
+    "cves": [],
+    "seen_at": "2026-12-03T12:16:01.741940"
+  },
+  "3039ccb9ee48c7047156fa5fa373b5697fe9f8764e13d930ccbafa58250f8987": {
+    "title": "HPE Patches Critical Flaws in Central On-Premises Platform",
+    "cves": [],
+    "seen_at": "2026-12-03T12:16:01.746944"
+  },
+  "9967f266b66ef37ea929155ac71cec591760b35cdda22f551d113fb484afe3c8": {
+    "title": "Android\u2019s December 2026 Updates Patch Vulnerabilities, Improve Protections",
+    "cves": [],
+    "seen_at": "2026-12-03T12:16:01.752001"
+  },
+  "ec0b804376c17c875149f50ed0c4fc330dc0995c8f56eb33b87888358986c602": {
+    "title": "UK Forced to Admit it Served Apple with a Secret Decryption Order",
+    "cves": [],
+    "seen_at": "2026-12-03T12:16:02.136682"
+  },
+  "c945c02b78b47dcbe0d3b823f88924a6a2be5d0cd393d6cf6d328d346ae1130e": {
+    "title": "UK announces ransomware payment ban for public sector orgs",
+    "cves": [],
+    "seen_at": "2026-12-03T12:16:02.247654"
+  },
+  "c7249636e3e3d1ede2454c7d8a54aecb4602f0aa5c712c63f1fbf81a50959898": {
+    "title": "Microsoft: November Windows updates break Autodesk cloud sync",
+    "cves": [],
+    "seen_at": "2026-12-03T12:16:02.252763"
+  },
+  "45c7d52cfa44c0b3f5408e618376f5cfb03290457e4e103d5a749c50f82fbb41": {
+    "title": "NSA Urges Immediate Move to Post-Quantum Cryptography",
+    "cves": [],
+    "seen_at": "2026-12-03T12:16:02.835550"
+  },
+  "1f7861686bae3781c6d5f42a4bbf8972457a67505a0dc8578463bf191abe77be": {
+    "title": "Android 17 Update Fixes RCE Flaws That Require No User Interaction",
+    "cves": [],
+    "seen_at": "2026-12-03T12:16:02.840303"
+  },
+  "e6bac4bf62086640e2eb2d6b7299c63ee3299b5db30ccc3ee0b7bae99349cbf2": {
+    "title": "Update Your iPhone Now: WhatsApp Will Log Out Vulnerable Users",
+    "cves": [],
+    "seen_at": "2026-12-03T12:16:02.845174"
+  },
+  "c90eeeff45ab534bb4e985a62a1d545009735c4d43ee1984a9dffabcac7fe277": {
+    "title": "Countering AI with AI: Reconstructing UAT-10147\u2019s observed operational attack chain",
+    "cves": [],
+    "seen_at": "2026-12-03T12:16:11.718259"
   }
 }

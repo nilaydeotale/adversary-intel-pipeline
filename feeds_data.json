@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-03 09:40 UTC",
+  "updated_utc": "2026-12-03 12:16 UTC",
   "items": [
     {
       "source": "Rapid7 Blog",
@@ -1940,6 +1940,54 @@
       "detected_utc": "2026-11-02T15:52:46.553531"
     },
     {
+      "source": "SecurityWeek",
+      "title": "Django Patches \u2018Django4Shell\u2019 Flaw Leading to RCE",
+      "link": "https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/",
+      "score": 25,
+      "severity": "LOW",
+      "stack_hits": [],
+      "exploit_hits": [
+        "rce"
+      ],
+      "cves": [],
+      "in_kev": [],
+      "max_epss": 0.0,
+      "mitre": [],
+      "detected_utc": "2026-12-03T12:16:01.736967"
+    },
+    {
+      "source": "SecurityWeek",
+      "title": "Accenture Responds to INC Ransomware Group\u2019s Data Theft Claims",
+      "link": "https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/",
+      "score": 25,
+      "severity": "LOW",
+      "stack_hits": [],
+      "exploit_hits": [
+        "ransomware"
+      ],
+      "cves": [],
+      "in_kev": [],
+      "max_epss": 0.0,
+      "mitre": [],
+      "detected_utc": "2026-12-03T12:16:01.741938"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "UK announces ransomware payment ban for public sector orgs",
+      "link": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
+      "score": 25,
+      "severity": "LOW",
+      "stack_hits": [],
+      "exploit_hits": [
+        "ransomware"
+      ],
+      "cves": [],
+      "in_kev": [],
+      "max_epss": 0.0,
+      "mitre": [],
+      "detected_utc": "2026-12-03T12:16:02.247649"
+    },
+    {
       "source": "The Hacker News",
       "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
       "link": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
@@ -3517,55 +3565,6 @@
       "max_epss": 0.0,
       "mitre": [],
       "detected_utc": "2026-11-02T15:52:14.823276"
-    },
-    {
-      "source": "Rhino Security Labs",
-      "title": "Multiple CVEs in Infoblox NetMRI: RCE, Auth Bypass, SQLi, and File Read Vulnerabilities",
-      "link": "https://rhinosecuritylabs.com/research/infoblox-multiple-cves/",
-      "score": 25,
-      "severity": "LOW",
-      "stack_hits": [],
-      "exploit_hits": [
-        "rce"
-      ],
-      "cves": [],
-      "in_kev": [],
-      "max_epss": 0.0,
-      "mitre": [],
-      "detected_utc": "2026-11-02T15:52:22.736613"
-    },
-    {
-      "source": "The DFIR Report",
-      "title": "From Bing Search to Ransomware: Bumblebee and AdaptixC2 Deliver Akira",
-      "link": "https://thedfirreport.com/2026/06/29/from-bing-search-to-ransomware-bumblebee-and-adaptixc2-deliver-akira-3/",
-      "score": 25,
-      "severity": "LOW",
-      "stack_hits": [],
-      "exploit_hits": [
-        "ransomware"
-      ],
-      "cves": [],
-      "in_kev": [],
-      "max_epss": 0.0,
-      "mitre": [],
-      "detected_utc": "2026-11-02T15:52:25.561042"
-    },
-    {
-      "source": "The DFIR Report",
-      "title": "Cat\u2019s Got Your Files: Lynx Ransomware",
-      "link": "https://thedfirreport.com/2025/12/17/cats-got-your-files-lynx-ransomware/",
-      "score": 25,
-      "severity": "LOW",
-      "stack_hits": [],
-      "exploit_hits": [
-        "credential stuffing",
-        "ransomware"
-      ],
-      "cves": [],
-      "in_kev": [],
-      "max_epss": 0.0,
-      "mitre": [],
-      "detected_utc": "2026-11-02T15:52:27.251349"
     }
   ]
 }
