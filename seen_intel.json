@@ -9338,5 +9338,15 @@
     "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
     "cves": [],
     "seen_at": "2026-12-02T22:50:32.241943"
+  },
+  "8ddaebdcd4825f6e158881ee92b31e74f49cf163e42c99c9221e96119ea83725": {
+    "title": "Overview of Content Published in November",
+    "cves": [],
+    "seen_at": "2026-12-03T00:54:42.978339"
+  },
+  "29241c5b0af37aae893509d7b088bc281481372f8ad6517aff725cc19348e5c5": {
+    "title": "Perspectives on the Cryptographic Threat Horizon",
+    "cves": [],
+    "seen_at": "2026-12-03T00:54:54.131503"
   }
 }
