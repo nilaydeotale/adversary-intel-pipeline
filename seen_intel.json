@@ -9368,5 +9368,54 @@
     "title": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
     "cves": [],
     "seen_at": "2026-12-03T06:15:53.972199"
+  },
+  "de036cfa8f3f997ae568ed0ba02df61dbde0f0e7ef9c02a7c5b5c58d0e1f7e72": {
+    "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+    "cves": [
+      "CVE-2026-137330"
+    ],
+    "seen_at": "2026-12-03T09:39:53.684634"
+  },
+  "a478d021c8f277b6eacea890763ba650e6567322182f04cd572af50b6e6bd39c": {
+    "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+    "cves": [],
+    "seen_at": "2026-12-03T09:39:53.689469"
+  },
+  "7ac4160ab3bbb05db80dbc54d80ab018d29d3a7ea219bb766a02378145e05bfd": {
+    "title": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
+    "cves": [],
+    "seen_at": "2026-12-03T09:39:53.694154"
+  },
+  "d63d310da65f186cc28c0110d47c2083064171ec270c55826eebccc757c238be": {
+    "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
+    "cves": [
+      "CVE-2026-136858"
+    ],
+    "seen_at": "2026-12-03T09:39:53.728866"
+  },
+  "eca035ef74558b68bc1d2d7c2cd85d0eac07ee72f54be6f1454fc314395cd6a5": {
+    "title": "Cyberattacks on Ghanaian Banks Spark Fears of 'AI Swarms'",
+    "cves": [],
+    "seen_at": "2026-12-03T09:39:56.298531"
+  },
+  "316a3b090decd9a14cefcc43991b05f0b192be9f0d192e57292a1e63c8b19036": {
+    "title": "Aikido Security\u2019s Valuation Climbs to $4B With $370M Funding Round",
+    "cves": [],
+    "seen_at": "2026-12-03T09:39:56.370532"
+  },
+  "0cd7aca620ed3afb63a72aed3a4ce8218eca801ca8ab72a1fb590eadf9576e0e": {
+    "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
+    "cves": [],
+    "seen_at": "2026-12-03T09:39:56.642920"
+  },
+  "f126499c80c1107972d4866e03421def0b62ea77960a7dcd204516874e01f90a": {
+    "title": "Microsoft: Recent Windows updates cause boot issues on some PCs",
+    "cves": [],
+    "seen_at": "2026-12-03T09:39:56.645083"
+  },
+  "3128c15105401dd531fa931bd7e34df00fbd6282ae0e78f81e459d9126336682": {
+    "title": "Where Industry Meets Academia: Sharing Our Expertise to Empower Future Defenders",
+    "cves": [],
+    "seen_at": "2026-12-03T09:40:02.225942"
   }
 }
