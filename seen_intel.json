@@ -9477,5 +9477,62 @@
     "title": "Countering AI with AI: Reconstructing UAT-10147\u2019s observed operational attack chain",
     "cves": [],
     "seen_at": "2026-12-03T12:16:11.718259"
+  },
+  "d4dd0ce7ca221c1e1a8d3fc77504082417a97bef2c8a2ec3ef67f3775d9eb18b": {
+    "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
+    "cves": [],
+    "seen_at": "2026-12-03T15:21:38.498778"
+  },
+  "f2568658c1bc332901fcb4c39beb6ff0fcbd020e1030984343a872e4365ecf80": {
+    "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
+    "cves": [],
+    "seen_at": "2026-12-03T15:21:38.502561"
+  },
+  "7058194141eac15852b4c57ade38b86dc9049b6a406add8a097afaec922fe308": {
+    "title": "Patches Take Weeks, Here's What to Do Until Then",
+    "cves": [],
+    "seen_at": "2026-12-03T15:21:38.506223"
+  },
+  "0c4b9d9184a67f1bac177c954c6de1658b6e680b95d516665a71ae918021ad9a": {
+    "title": "\u2018Do Not Ignore This\u2019: Tech Giants Sound Urgent Alarm on New Threats to Encryption",
+    "cves": [],
+    "seen_at": "2026-12-03T15:21:39.403237"
+  },
+  "5d019d873a3e0a993fef83ead7a7b5e16bba4f16a4b629c00e184c477ec9eb7b": {
+    "title": "Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography",
+    "cves": [],
+    "seen_at": "2026-12-03T15:21:40.887581"
+  },
+  "3feec4099cb941f7eccc37a2e037b7ed82d36c4d7168c1a8c5246c4b38afcfcd": {
+    "title": "CISO Conversations: Pascal Andrei \u2013 Why Airbus Has a CSO and Not a CISO",
+    "cves": [],
+    "seen_at": "2026-12-03T15:21:40.891339"
+  },
+  "3d0d1fa28b8db54872cfb017e74eb6b607b47ea392394cfde485950f28282fc4": {
+    "title": "NSA Urging Transition to Post-Quantum Cryptography",
+    "cves": [],
+    "seen_at": "2026-12-03T15:21:41.238001"
+  },
+  "a6e0ea0aa7d3bc9330af4ad4139ccd7984ab3fcdaf7010d8f48240e667fc1daf": {
+    "title": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
+    "cves": [],
+    "seen_at": "2026-12-03T15:21:41.395258"
+  },
+  "70aa079849044221c533111450bcc2b103b4ea2980c01e93b36e45aa779d79ee": {
+    "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
+    "cves": [],
+    "seen_at": "2026-12-03T15:21:41.399401"
+  },
+  "9d2dde5d211114336d828bdbd80a9cf73fb6d028bf84c56d078ff094d1ab6d1a": {
+    "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
+    "cves": [],
+    "seen_at": "2026-12-03T15:21:41.403271"
+  },
+  "16dfeaf249a7fbd51f6bd56c4736529d2f1788c0623853b99ce5edf713105079": {
+    "title": "Critical vBulletin Flaw Allows Remote Code Execution Without Login",
+    "cves": [
+      "CVE-2026-137330"
+    ],
+    "seen_at": "2026-12-03T15:21:42.135100"
   }
 }

@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-03 12:16 UTC",
+  "updated_utc": "2026-12-03 15:21 UTC",
   "items": [
     {
       "source": "Rapid7 Blog",
@@ -1217,6 +1217,38 @@
       "max_epss": 0.00353,
       "mitre": [],
       "detected_utc": "2026-11-02T15:52:37.623396"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
+      "link": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
+      "score": 35,
+      "severity": "MEDIUM",
+      "stack_hits": [
+        "mfa"
+      ],
+      "exploit_hits": [],
+      "cves": [],
+      "in_kev": [],
+      "max_epss": 0.0,
+      "mitre": [],
+      "detected_utc": "2026-12-03T15:21:38.502559"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
+      "link": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
+      "score": 35,
+      "severity": "MEDIUM",
+      "stack_hits": [
+        "entra"
+      ],
+      "exploit_hits": [],
+      "cves": [],
+      "in_kev": [],
+      "max_epss": 0.0,
+      "mitre": [],
+      "detected_utc": "2026-12-03T15:21:41.399396"
     },
     {
       "source": "BleepingComputer",
@@ -3532,39 +3564,6 @@
       "max_epss": 0.0,
       "mitre": [],
       "detected_utc": "2026-11-02T15:52:13.516033"
-    },
-    {
-      "source": "DoublePulsar",
-      "title": "FortiBleed\u200a\u2014\u200a75k Fortinet firewalls have admin passwords cracked",
-      "link": "https://doublepulsar.com/fortibleed-75k-fortinet-firewalls-have-admin-passwords-cracked-60299faa65f8?source=rss----8343faddf0ec---4",
-      "score": 25,
-      "severity": "LOW",
-      "stack_hits": [],
-      "exploit_hits": [
-        "in the wild",
-        "zero-day"
-      ],
-      "cves": [],
-      "in_kev": [],
-      "max_epss": 0.0,
-      "mitre": [],
-      "detected_utc": "2026-11-02T15:52:14.820730"
-    },
-    {
-      "source": "DoublePulsar",
-      "title": "Microsoft\u2019s stance on zero day exploits is a dumpster fire of their own making",
-      "link": "https://doublepulsar.com/microsofts-stance-on-zero-day-exploits-is-a-dumpster-fire-of-their-own-making-0946117940a4?source=rss----8343faddf0ec---4",
-      "score": 25,
-      "severity": "LOW",
-      "stack_hits": [],
-      "exploit_hits": [
-        "zero-day"
-      ],
-      "cves": [],
-      "in_kev": [],
-      "max_epss": 0.0,
-      "mitre": [],
-      "detected_utc": "2026-11-02T15:52:14.823276"
     }
   ]
 }
