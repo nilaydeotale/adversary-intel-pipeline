@@ -9720,5 +9720,164 @@
     "title": "AI, Attacker Behavior, And Cyber Risk: A Look Ahead To Our 2027 Predictions Webinar",
     "cves": [],
     "seen_at": "2026-12-04T08:54:28.850091"
+  },
+  "40b2a2acbe20b168529f38bf14c71230e8bd2fd38f65a971302530ed7e30981d": {
+    "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+    "cves": [],
+    "seen_at": "2026-12-04T17:48:55.364335"
+  },
+  "3263fbcffc0ac93fca106422e40566dd990881defe5734031f383a27e2ed1626": {
+    "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+    "cves": [],
+    "seen_at": "2026-12-04T17:48:55.370926"
+  },
+  "d519e7198e8d2ed675b866ccf051f0b79029353d0d10ff66fe3c97e9441307c3": {
+    "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+    "cves": [],
+    "seen_at": "2026-12-04T17:48:55.377453"
+  },
+  "6603b572f1db8cd1f0787fbc9adba944233613bfb2286bc4b2c11e7e13b81279": {
+    "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+    "cves": [],
+    "seen_at": "2026-12-04T17:48:55.383795"
+  },
+  "458459702061fdb2dc48d31c2342ae14f1c7bb93f9ab599a5b7be6ae9d08be3d": {
+    "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+    "cves": [],
+    "seen_at": "2026-12-04T17:48:55.390408"
+  },
+  "7dba7511a7994ddd2d7cd361b71f0ad6ecb5dcbb83548abb3968db825f40beb9": {
+    "title": "November's Outages Are a Resilience Wake-up Call",
+    "cves": [],
+    "seen_at": "2026-12-04T17:48:55.992717"
+  },
+  "b706e9d7f66a1b3e32a7efb3144af40f30a46daa32242ad154b4e7724d2275f1": {
+    "title": "Who's Responsible for the AI Agents Running in Your Network?",
+    "cves": [],
+    "seen_at": "2026-12-04T17:48:55.999212"
+  },
+  "81cdd3447c8ae270c91ff4018fb0f28e146d6dca39e6619f8fb1748da55a319f": {
+    "title": "Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor",
+    "cves": [],
+    "seen_at": "2026-12-04T17:48:56.005774"
+  },
+  "fed34cf790ee75207b9de002989d7fbf04776d760a21617f37bd4aa4338149f9": {
+    "title": "AWS Announces New Continuum Capabilities to Boost AI Security",
+    "cves": [],
+    "seen_at": "2026-12-04T17:48:56.008112"
+  },
+  "a8a36d9279ad3915d62807923cf08bc007671047dea2fca101c3ac9c9e4198b5": {
+    "title": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
+    "cves": [],
+    "seen_at": "2026-12-04T17:48:56.112979"
+  },
+  "49314ded8cbfd609dcd363e5fac125d5c61ce87c80a96fe9ac3c94f9fbf27c44": {
+    "title": "Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday",
+    "cves": [],
+    "seen_at": "2026-12-04T17:48:56.119843"
+  },
+  "df11e4fb60e9fe6a72ba9bf928bf93a29870be6e33e940789788feb613e1e834": {
+    "title": "DoorDash User Information Compromised in AI-Assisted Attack",
+    "cves": [],
+    "seen_at": "2026-12-04T17:48:56.126575"
+  },
+  "16b289a173c3b1a59759a9a125d4191674b3ec393851b545b8f7c7532eaa22e0": {
+    "title": "Acquia Data Breach Puts Customer Credentials at Risk",
+    "cves": [],
+    "seen_at": "2026-12-04T17:48:56.133323"
+  },
+  "5a238b9757db0038d786c3d28167da238caaeedb9f77bf1fa5fba24e9b8a7031": {
+    "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
+    "cves": [
+      "CVE-2026-136858"
+    ],
+    "seen_at": "2026-12-04T17:48:56.139693"
+  },
+  "37efbc57972da75c132860f26f11c11fc4ef9b48f815d50843da1160267f216f": {
+    "title": "UK Advances Targeted Ransomware Payment Ban",
+    "cves": [],
+    "seen_at": "2026-12-04T17:48:56.146282"
+  },
+  "b2a43cd382abd9264c477b0fd3f1937f0af7865995409fe4ad366fde0d2b3a40": {
+    "title": "F5 Bets $700 Million on AI Agent Security With Zenity Deal",
+    "cves": [],
+    "seen_at": "2026-12-04T17:48:56.148783"
+  },
+  "d9ba6b765bb4fda425eee20e548ec34409a10884e7684c0fce66c01b8ae7d9d1": {
+    "title": "Detecting Police Cars Using Wi-Fi and Bluetooth",
+    "cves": [],
+    "seen_at": "2026-12-04T17:48:56.421882"
+  },
+  "ba4478c18c4bc1fc327e6ac2759dee7d82b8293505535228d08fe65a9f6b8f0b": {
+    "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+    "cves": [],
+    "seen_at": "2026-12-04T17:48:56.485326"
+  },
+  "cde3585933d2f4dd86c5da75a72467daed4d2ebdb69e2db13be0218313598463": {
+    "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
+    "cves": [],
+    "seen_at": "2026-12-04T17:48:56.491963"
+  },
+  "41e81ea7f109ae44d9170d3f429f2422f9d9422f8d3c5366cd35bc58984c06f9": {
+    "title": "OpenEMR healthcare software bugs exploited for credential theft",
+    "cves": [],
+    "seen_at": "2026-12-04T17:48:56.498494"
+  },
+  "7e0c2186f7c2e4315cbba4da085da7cfe08d98936b105c847e3ef033b8151e78": {
+    "title": "Hackers now exploiting critical Veeam flaws patched in August",
+    "cves": [],
+    "seen_at": "2026-12-04T17:48:56.505120"
+  },
+  "1576e48b12cc435b33483ae57bc52d5504c7af25e224a486a51e8542151be555": {
+    "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
+    "cves": [],
+    "seen_at": "2026-12-04T17:48:56.511693"
+  },
+  "5ad8ae9f5e35c9b180c9072f969b28adf1c7a57ea284a7496d83b2723647109b": {
+    "title": "Woolworths discloses data breach affecting up to 14 million Australians",
+    "cves": [],
+    "seen_at": "2026-12-04T17:48:56.518020"
+  },
+  "9300817eda73ed312d824cf9ff7fa3011488bc522941fdeda82c63fb06a82f74": {
+    "title": "Operation Silent Payout: hackers steal $265,000 through legitimate payment systems",
+    "cves": [],
+    "seen_at": "2026-12-04T17:48:57.088995"
+  },
+  "15f302344232a2e5f80d5206a772fd35be458a8f9ac97ed9866f0408eea5189e": {
+    "title": "Zimbra Flaws Let Attackers Hijack Mailboxes and Bypass Password Resets",
+    "cves": [],
+    "seen_at": "2026-12-04T17:48:57.095858"
+  },
+  "649241cf399e2c9fcc1e4d3e7f956f0c1adb1cd796d4d1e0151c69094973e6a4": {
+    "title": "Hidden Infostealers in Browser Extensions: A YouTube Campaign Targeting Roblox Players",
+    "cves": [],
+    "seen_at": "2026-12-04T17:48:57.461883"
+  },
+  "3287a0d1647d765ae1f6c75d5a231c321970715566c84d64d2234f26a178bbde": {
+    "title": "Privacy",
+    "cves": [],
+    "seen_at": "2026-12-04T17:48:57.462248"
+  },
+  "4c84d5aaf47ed27bc463771804d3bc88dd9cbacc8a768fc4430aec5d7bf896ef": {
+    "title": "Update: search-for-compression.py Version 0.0.9",
+    "cves": [],
+    "seen_at": "2026-12-04T17:48:57.604304"
+  },
+  "cc9a25d2aa2dac97941bc44248393a32dcd741abc4a96b339ddf20b1c3eb8b7b": {
+    "title": "Fast, Governed Cloud Response: Wiz Cloud Remediation and Response Is Now Generally Available",
+    "cves": [],
+    "seen_at": "2026-12-04T17:49:07.349658"
+  },
+  "999564b4ad83c97f0002778ae436db24f12596fcd1c564e155324623bce08b2f": {
+    "title": "Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)",
+    "cves": [
+      "CVE-2026-114938"
+    ],
+    "seen_at": "2026-12-04T17:49:07.687176"
+  },
+  "e409f57f17aa58cb59919ed582db006e4016c2b64952703fec2e480df35f5e1a": {
+    "title": "Cisco, Atlassian, and Zimbra ETR coverage in a 15-module release",
+    "cves": [],
+    "seen_at": "2026-12-04T17:49:08.180179"
   }
 }

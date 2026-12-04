@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-04 08:54 UTC",
+  "updated_utc": "2026-12-04 17:49 UTC",
   "items": [
     {
       "source": "Rapid7 Blog",
@@ -1991,6 +1991,38 @@
     },
     {
       "source": "SecurityWeek",
+      "title": "UK Advances Targeted Ransomware Payment Ban",
+      "link": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/",
+      "score": 25,
+      "severity": "LOW",
+      "stack_hits": [],
+      "exploit_hits": [
+        "ransomware"
+      ],
+      "cves": [],
+      "in_kev": [],
+      "max_epss": 0.0,
+      "mitre": [],
+      "detected_utc": "2026-12-04T17:48:56.146279"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Hackers now exploiting critical Veeam flaws patched in August",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+      "score": 25,
+      "severity": "LOW",
+      "stack_hits": [],
+      "exploit_hits": [
+        "actively exploited"
+      ],
+      "cves": [],
+      "in_kev": [],
+      "max_epss": 0.0,
+      "mitre": [],
+      "detected_utc": "2026-12-04T17:48:56.505117"
+    },
+    {
+      "source": "SecurityWeek",
       "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
       "link": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/",
       "score": 25,
@@ -3534,38 +3566,6 @@
       "max_epss": 0.0,
       "mitre": [],
       "detected_utc": "2026-11-02T15:52:09.893621"
-    },
-    {
-      "source": "Krebs on Security",
-      "title": "FBI Arrests Executive at Ransomware Negotiation Firm",
-      "link": "https://krebsonsecurity.com/2026/10/fbi-arrests-founder-of-ransomware-negotiation-firm/",
-      "score": 25,
-      "severity": "LOW",
-      "stack_hits": [],
-      "exploit_hits": [
-        "ransomware"
-      ],
-      "cves": [],
-      "in_kev": [],
-      "max_epss": 0.0,
-      "mitre": [],
-      "detected_utc": "2026-11-02T15:52:09.894454"
-    },
-    {
-      "source": "Krebs on Security",
-      "title": "Dutch Police Arrest \u2018Reformed\u2019 Hacker in Shiny Hunters Investigation",
-      "link": "https://krebsonsecurity.com/2026/09/dutch-police-arrest-reformed-hacker-in-shiny-hunters-investigation/",
-      "score": 25,
-      "severity": "LOW",
-      "stack_hits": [],
-      "exploit_hits": [
-        "ransomware"
-      ],
-      "cves": [],
-      "in_kev": [],
-      "max_epss": 0.0,
-      "mitre": [],
-      "detected_utc": "2026-11-02T15:52:09.895428"
     }
   ]
 }
