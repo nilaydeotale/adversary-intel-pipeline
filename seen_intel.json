@@ -9534,5 +9534,191 @@
       "CVE-2026-137330"
     ],
     "seen_at": "2026-12-03T15:21:42.135100"
+  },
+  "6b43d85e8115490ab17d2a5b8d47318a8a3e1ef34cbc1bbc56baaaff20b47b88": {
+    "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+    "cves": [],
+    "seen_at": "2026-12-04T08:54:16.142824"
+  },
+  "b4845bc6df53e27622661f81278d4809760b6a574585c3f27aa5715e55717b55": {
+    "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+    "cves": [],
+    "seen_at": "2026-12-04T08:54:16.145602"
+  },
+  "caa2ebc6feab7b87b8cf6e7e3608bd9dd52b6b9b2bc1e80d7c68a99486381780": {
+    "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+    "cves": [
+      "CVE-2026-87887"
+    ],
+    "seen_at": "2026-12-04T08:54:16.878942"
+  },
+  "3dadd95a3c85eb6eee88954d77ee70ad199bb8bb775042bb47966e485b670af1": {
+    "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
+    "cves": [
+      "CVE-2026-139281"
+    ],
+    "seen_at": "2026-12-04T08:54:16.891525"
+  },
+  "0b312bd1a7192e9362e4b285bc0d34cf8ba67ca5c1b1867fc581349c7b767e68": {
+    "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
+    "cves": [],
+    "seen_at": "2026-12-04T08:54:16.895544"
+  },
+  "22419ba6c5b101967c60aa806ca5b0010c3dd1a0e99ca905b936b2989a6e6d2b": {
+    "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
+    "cves": [],
+    "seen_at": "2026-12-04T08:54:16.899446"
+  },
+  "43813901d2c2bed7d1e9f3105dfaa637e25ba8b35d7ed05c5607066cb9d03adf": {
+    "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
+    "cves": [],
+    "seen_at": "2026-12-04T08:54:16.903296"
+  },
+  "ae2d54f241036acf77e111ae77ca536473b214b1580fc822875780c00d3e2245": {
+    "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
+    "cves": [],
+    "seen_at": "2026-12-04T08:54:16.907284"
+  },
+  "f3181ddc92a05956106599a8bfe1c336bccca560bb09300cd613253d588ff5c4": {
+    "title": "How to Understand the NSA\u2019s and Big Tech\u2019s AI Encryption Warnings",
+    "cves": [],
+    "seen_at": "2026-12-04T08:54:18.426150"
+  },
+  "59f45ae82a072963c00fb3f596063fb32f1e38c6a8fe7033c4a90c63a5def5e6": {
+    "title": "Water Utilities Face Expertise, Funding Drought While Regulators Debate Fixes",
+    "cves": [],
+    "seen_at": "2026-12-04T08:54:18.879933"
+  },
+  "a2df81885e455a68ffcceb829eee544b619158c648222780dccfa8d370cf8531": {
+    "title": "Game Consoles, Smartwatches Lurk on Critical Networks",
+    "cves": [],
+    "seen_at": "2026-12-04T08:54:18.883518"
+  },
+  "fb4df2ae3e2885bab543e6628ee09dde2e8e0749a698f0930c5792e01e3e7ecf": {
+    "title": "UK to Ban Ransom Payments &amp; Mandate Incident Reporting",
+    "cves": [],
+    "seen_at": "2026-12-04T08:54:18.887065"
+  },
+  "d2f81beaefc61f5e45d583e0dbc91e4cb4940b70dad6d053efd6b637883653e2": {
+    "title": "What We Missed: 1Password Breached Via GitHub Account",
+    "cves": [],
+    "seen_at": "2026-12-04T08:54:18.890626"
+  },
+  "dad604771b9894839d0793a1c7448d298ad053080ad1a1127bd718fc47658b9c": {
+    "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
+    "cves": [],
+    "seen_at": "2026-12-04T08:54:18.965794"
+  },
+  "3c2c14ee4a1164d514982eefb7eee68d51cf85e154055d95dbbe6300e3cefd68": {
+    "title": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt",
+    "cves": [],
+    "seen_at": "2026-12-04T08:54:18.969472"
+  },
+  "f9cd9c31a63b23502555ea5b4d58eda55ea936c37f66dd866ddf88ee7e73a24d": {
+    "title": "GitHub History Exposes Two Years of Chinese Espionage Orders",
+    "cves": [],
+    "seen_at": "2026-12-04T08:54:18.973087"
+  },
+  "501dcccbfc6bd8d6aa7990bca372df2fe8a510c155da165c8182bf52907c0c3d": {
+    "title": "NSA Urging Rapid Transition to Post-Quantum Cryptography",
+    "cves": [],
+    "seen_at": "2026-12-04T08:54:19.265037"
+  },
+  "b67aa9f17e9fb8a1853cfe921ed8321df56ee78ef75b01d05fecbd15196b8e0f": {
+    "title": "Woolworths discloses data breach affecting 14 million Australians",
+    "cves": [],
+    "seen_at": "2026-12-04T08:54:19.437375"
+  },
+  "99a096798ad493f4079238c7649bc8c1d57b96e8a10fd2875e0f05b96951945c": {
+    "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
+    "cves": [],
+    "seen_at": "2026-12-04T08:54:19.440915"
+  },
+  "ef5127c7e60dd0af95a1ff8f7203ea5c181f383fc65627973bfd28124fcfc29b": {
+    "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+    "cves": [],
+    "seen_at": "2026-12-04T08:54:19.444508"
+  },
+  "85ec83508cbdadc38a24340d6aa88338ef9ea0352ce849483f941577f894dbe3": {
+    "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
+    "cves": [],
+    "seen_at": "2026-12-04T08:54:19.448105"
+  },
+  "0e43993aa5c2c935014ebd687a6681b3975d59f59e642e83ec6cde3beb6ce294": {
+    "title": "American Bar Association battles AI-powered cyberattack",
+    "cves": [],
+    "seen_at": "2026-12-04T08:54:19.451616"
+  },
+  "7714a9ec905c58737895aa6b3946db9801849acc85a42d8c55731eab4af4396f": {
+    "title": "Critical vBulletin flaw lets attackers run commands without logging in",
+    "cves": [],
+    "seen_at": "2026-12-04T08:54:19.455227"
+  },
+  "2e3ea7b842675cffb6573c056c938b797ad58a56bf6192ccd8948e274b16b82b": {
+    "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
+    "cves": [],
+    "seen_at": "2026-12-04T08:54:19.458858"
+  },
+  "487fb69c633ce03468ef7d82212e442bc46027c2514a8ee0be404d3133dfa12b": {
+    "title": "EU Commission IT Outage Leaves Thousands Unable to Work",
+    "cves": [],
+    "seen_at": "2026-12-04T08:54:19.972001"
+  },
+  "ad97c967b05f12f7d30825a396ccae6c5d343f802815d5b538ba114f7c75ea4c": {
+    "title": "Quantum Risk: What Security Leaders Need to Know",
+    "cves": [],
+    "seen_at": "2026-12-04T08:54:25.237407"
+  },
+  "feb72e8b2dad528f0682a7d3c7bfb8b3af330c7c4391b02b9b10df9689660327": {
+    "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+    "cves": [
+      "CVE-2026-87887"
+    ],
+    "seen_at": "2026-12-04T08:54:25.469864"
+  },
+  "30e39d0ac6210add2b4a6f2459bc52080980c91d2d9e1e216fa693cdad86a2c7": {
+    "title": "The Good Chocolate",
+    "cves": [],
+    "seen_at": "2026-12-04T08:54:27.455619"
+  },
+  "79c7bec312f3a2f9f365c922be72390e430c97383996443a2489267cf176c762": {
+    "title": "What\u2019s new in Microsoft Security: December 2026",
+    "cves": [],
+    "seen_at": "2026-12-04T08:54:27.573320"
+  },
+  "24bf0830c69e392d04ef3d7366e0ca3f7c66e42f117c8cb34245d9dda864188e": {
+    "title": "The Risk of Consumer-to-Corporate Re-Sent Emails",
+    "cves": [],
+    "seen_at": "2026-12-04T08:54:27.652218"
+  },
+  "4fafc5d8bd599dac7b83284a983ce014bdb564a3c05500a82d2edb92811a92cc": {
+    "title": "Incident Response at a Tipping Point: Why Agentic Attacks Demand Faster Decisions",
+    "cves": [],
+    "seen_at": "2026-12-04T08:54:27.656063"
+  },
+  "9dd569d327a9b77d8b85ef3ed81a0413687c24f8b714b3c312e739bf38fb1ee6": {
+    "title": "Wiz for PQC Readiness: From Cryptographic Inventory to Enforced Migration",
+    "cves": [],
+    "seen_at": "2026-12-04T08:54:28.214251"
+  },
+  "2cc240d411fb51183af9e4247849cfdf66ac6fa6bc0a3a15580eef59d388e436": {
+    "title": "Wiz AIDR: Evolving Detection and Response for the Agentic Era",
+    "cves": [],
+    "seen_at": "2026-12-04T08:54:28.217882"
+  },
+  "d5aed3f5d298579d726d964829c334d11ec925d30f340125dc65fe5b453cbcd6": {
+    "title": "ISC Stormcast For Friday, December 4th, 2026 https://isc.sans.edu/podcastdetail/10204, (Fri, Dec 4th)",
+    "cves": [],
+    "seen_at": "2026-12-04T08:54:28.544913"
+  },
+  "c7d787c92de3063581bbae1e49198f5e5098e376d3e836823b3dda57cfdcacf6": {
+    "title": "'Yes&#x21;': A Look, a Nod, and a Nudge to Dig Deeper, (Thu, Dec 3rd)",
+    "cves": [],
+    "seen_at": "2026-12-04T08:54:28.552194"
+  },
+  "6d1b9f9ba573601204157ee33ec4c6a6e9b24e0e04177001c4b5da62c810f8a1": {
+    "title": "AI, Attacker Behavior, And Cyber Risk: A Look Ahead To Our 2027 Predictions Webinar",
+    "cves": [],
+    "seen_at": "2026-12-04T08:54:28.850091"
   }
 }
