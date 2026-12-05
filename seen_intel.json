@@ -9944,5 +9944,51 @@
       "CVE-2026-80325"
     ],
     "seen_at": "2026-12-05T08:53:04.501407"
+  },
+  "de6f24a04e492da347e6c1ca3c3b8acf1cef8ef0ac025c5ec2b1750b4c586142": {
+    "title": "The State of Cybersecurity in the Age of AI",
+    "cves": [],
+    "seen_at": "2026-12-05T17:50:49.268790"
+  },
+  "47f7616cd54fadbc0b9ff742c2eb6de9a4e11e46ad4c1184e555fba509f5b9c9": {
+    "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+    "cves": [
+      "CVE-2026-58072"
+    ],
+    "seen_at": "2026-12-05T17:50:49.339681"
+  },
+  "8ff9991526b87bc64143af6384514b923c08fb482e028d20d7016210c67d6654": {
+    "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
+    "cves": [],
+    "seen_at": "2026-12-05T17:50:50.803621"
+  },
+  "4a0f69298d4ae93a72e84110b933c93c6fc2bc03b1a7238c13be9a9fc6cf93b6": {
+    "title": "GL.iNet admits using reverse shells on routers during breach response",
+    "cves": [],
+    "seen_at": "2026-12-05T17:50:51.791517"
+  },
+  "0a66f3b6c57656529c25a55181f49c1e7720a555331c3efafdcb2587ee577d85": {
+    "title": "CTM360: Fake Google Play and App Store pages push casino scams",
+    "cves": [],
+    "seen_at": "2026-12-05T17:50:51.796119"
+  },
+  "abc27451c855c8de8d6a21874969506ef97d775cf552801f01d88ce238ac01a3": {
+    "title": "BreachForums leak was copied on handover day in August, not stolen in November",
+    "cves": [],
+    "seen_at": "2026-12-05T17:50:52.647555"
+  },
+  "f34d91509b34b61a43efea8807b4c2e7c205d4bdbaf2e6006b7c9933e7fd1502": {
+    "title": "Hackers exploit critical JetBrains TeamCity flaw one day after disclosure",
+    "cves": [
+      "CVE-2026-136858"
+    ],
+    "seen_at": "2026-12-05T17:50:52.652451"
+  },
+  "d28792ab60caf4b3901bd3daa3d3238fee4b8c92399f0ba19e82d5723d7b794d": {
+    "title": "U.S. CISA adds Microsoft Azure API and Ping Identity PingIDM flaws to its Known Exploited Vulnerabilities catalog",
+    "cves": [
+      "CVE-2026-80325"
+    ],
+    "seen_at": "2026-12-05T17:50:52.653630"
   }
 }

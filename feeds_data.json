@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-05 08:53 UTC",
+  "updated_utc": "2026-12-05 17:51 UTC",
   "items": [
     {
       "source": "Rapid7 Blog",
@@ -912,6 +912,24 @@
         "T1621"
       ],
       "detected_utc": "2026-11-17T16:57:33.471615"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+      "score": 40,
+      "severity": "MEDIUM",
+      "stack_hits": [],
+      "exploit_hits": [
+        "in the wild"
+      ],
+      "cves": [
+        "CVE-2026-58072"
+      ],
+      "in_kev": [],
+      "max_epss": 0.00474,
+      "mitre": [],
+      "detected_utc": "2026-12-05T17:50:49.339672"
     },
     {
       "source": "The Hacker News",
@@ -3550,22 +3568,6 @@
       "max_epss": 0.0,
       "mitre": [],
       "detected_utc": "2026-11-02T15:52:09.893165"
-    },
-    {
-      "source": "Krebs on Security",
-      "title": "U.K. Sanctions Cryptomus for RU Money Laundering",
-      "link": "https://krebsonsecurity.com/2026/10/u-k-sanctions-cryptomus-for-ru-money-laundering/",
-      "score": 25,
-      "severity": "LOW",
-      "stack_hits": [],
-      "exploit_hits": [
-        "ransomware"
-      ],
-      "cves": [],
-      "in_kev": [],
-      "max_epss": 0.0,
-      "mitre": [],
-      "detected_utc": "2026-11-02T15:52:09.893621"
     }
   ]
 }
