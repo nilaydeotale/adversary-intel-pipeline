@@ -9932,5 +9932,17 @@
       "CVE-2026-80326"
     ],
     "seen_at": "2026-12-05T00:46:24.773950"
+  },
+  "4c8fd26d804f5b5299c75c5cce8766fc6985e29d5ab8acdeeb32c37f09536a7f": {
+    "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+    "cves": [],
+    "seen_at": "2026-12-05T08:53:04.496130"
+  },
+  "688323e03d01950190717e2c91f5903064d6899215f05c44e42244d8a76e898c": {
+    "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+    "cves": [
+      "CVE-2026-80325"
+    ],
+    "seen_at": "2026-12-05T08:53:04.501407"
   }
 }
