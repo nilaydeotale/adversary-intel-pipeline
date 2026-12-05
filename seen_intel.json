@@ -9879,5 +9879,58 @@
     "title": "Cisco, Atlassian, and Zimbra ETR coverage in a 15-module release",
     "cves": [],
     "seen_at": "2026-12-04T17:49:08.180179"
+  },
+  "447ac27cfab35e831321502a515998f96cecd69366be2f0a177a42674d2fb872": {
+    "title": "Millions of PLCs At Risk From 40 New CODESYS Bugs",
+    "cves": [],
+    "seen_at": "2026-12-05T00:46:16.795974"
+  },
+  "563ec89cb03eb47b0b555f9095b6de9aab108b94de9dffa36ab824992f1d1d03": {
+    "title": "Friday Squid Blogging: Giant Squid in Newfoundland",
+    "cves": [],
+    "seen_at": "2026-12-05T00:46:17.129460"
+  },
+  "e46976af256665239ddd0145c885c30bbe933eb15892d68c00519c7d336264db": {
+    "title": "G.SKILL website hacked to distribute malware in software downloads",
+    "cves": [],
+    "seen_at": "2026-12-05T00:46:17.294386"
+  },
+  "bf42baac2557e6b83e21725e8767a0892cdcbfe98b90b32348cde9ae6b04a470": {
+    "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+    "cves": [
+      "CVE-2026-136858"
+    ],
+    "seen_at": "2026-12-05T00:46:17.299335"
+  },
+  "459832ccb1e938f3c1351a1b5e876e9540239a930e1efaa61fcf2a4a390e4af8": {
+    "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+    "cves": [],
+    "seen_at": "2026-12-05T00:46:17.304563"
+  },
+  "2e1aabd3bdcf07fff6478ffe31edce4183232ddb8f9b83e74afab3eb152cc27a": {
+    "title": "Kaspersky uncovers new HiveMind backdoor targeting Russia and Belarus",
+    "cves": [],
+    "seen_at": "2026-12-05T00:46:18.154497"
+  },
+  "10b4eb55fe26bb1a61dbade10f3f57b3b7a3ffec589b422ea3a4b3d2a5c3c55b": {
+    "title": "U.S. CISA adds Acronis Backup\u00a0flaw to its Known Exploited Vulnerabilities catalog",
+    "cves": [
+      "CVE-2026-87887"
+    ],
+    "seen_at": "2026-12-05T00:46:18.155696"
+  },
+  "71e296e90817dbfad2b8ef56233e41522a782ac9e2c2fef728119e6c811c25f2": {
+    "title": "Trinitite",
+    "cves": [],
+    "seen_at": "2026-12-05T00:46:19.171272"
+  },
+  "82a23bcb1b47169035640be8d32f16b1ef1706bdd01cb0ce7a5155a7e2ba6596": {
+    "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+    "cves": [
+      "CVE-2026-139934",
+      "CVE-2026-80325",
+      "CVE-2026-80326"
+    ],
+    "seen_at": "2026-12-05T00:46:24.773950"
   }
 }
