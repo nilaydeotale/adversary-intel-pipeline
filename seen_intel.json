@@ -9990,5 +9990,40 @@
       "CVE-2026-80325"
     ],
     "seen_at": "2026-12-05T17:50:52.653630"
+  },
+  "00bec173de1f0110d1beb16ef325d501c21417c1cc51dd8c3af4a01e46a03c99": {
+    "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+    "cves": [],
+    "seen_at": "2026-12-05T23:55:07.800962"
+  },
+  "1cc24c48f0bce3463edc1a48a0d1d9234168405f6767153900e3496273f26257": {
+    "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+    "cves": [],
+    "seen_at": "2026-12-05T23:55:07.806128"
+  },
+  "4f483f9ac77df29ddff57acdeb8d11603eaf729a1984e62177a59a85a846abd2": {
+    "title": "How Frontier Models Change Everything &amp; Nothing About Cybersecurity",
+    "cves": [],
+    "seen_at": "2026-12-05T23:55:09.227796"
+  },
+  "2d58c4cafc476fcbaed4485c2f193797b9d95938a27c81ba6d0a755211c3a9dc": {
+    "title": "A Security Skeptic's Guide to Frontier Model Speculation",
+    "cves": [],
+    "seen_at": "2026-12-05T23:55:09.230276"
+  },
+  "df70d2f9f73d427225a71a11bfa40db2ca57624fdebb4a797e618c058f390522": {
+    "title": "British Spy Chief Warns of AI\u2019s \u2018Catastrophic Risks\u2019 and Cyber Disruption Ahead",
+    "cves": [],
+    "seen_at": "2026-12-05T23:55:09.309271"
+  },
+  "07960a944bb666ab3c2a52c7ba795389a0b8b1abda9e2014479e97259c7d73ee": {
+    "title": "Mixpanel discloses new security breach impacting customers",
+    "cves": [],
+    "seen_at": "2026-12-05T23:55:09.574204"
+  },
+  "652501b301e82c9e6383a80b021c0f644f39520b1adcc59c6edb392c7be3964c": {
+    "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+    "cves": [],
+    "seen_at": "2026-12-05T23:55:09.581187"
   }
 }
