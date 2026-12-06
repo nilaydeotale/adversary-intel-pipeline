@@ -10045,5 +10045,35 @@
     "title": "Security Affairs newsletter Round 607 by Pierluigi Paganini \u2013 INTERNATIONAL EDITION",
     "cves": [],
     "seen_at": "2026-12-06T16:14:37.357558"
+  },
+  "a3ab95f98b5012066d27d352dcd4b3e0ea2b13924de3122314b54b39b16dce41": {
+    "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+    "cves": [],
+    "seen_at": "2026-12-06T23:07:35.269146"
+  },
+  "d8242fe32e62c4a57071e0e7ef27d96bd703d6ff74a5071cb68668b2e5c7962b": {
+    "title": "Liberty Mutual investigates data breach after hackers email customers",
+    "cves": [],
+    "seen_at": "2026-12-06T23:07:35.276060"
+  },
+  "23067c8a7c731ad329fcd08175df8d1bf22d8342a24e8be0bf3d43993c8c52cb": {
+    "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+    "cves": [],
+    "seen_at": "2026-12-06T23:07:35.282797"
+  },
+  "9f8843118a989d04438d80b4510e60b9b29e03db5280fded982155a17b27b5e7": {
+    "title": "FBI urges automated defenses against AI-powered cyberattacks",
+    "cves": [],
+    "seen_at": "2026-12-06T23:07:35.289670"
+  },
+  "51e116f987c2d57e7ae616e342a83e6636e86efe2e3c94b0ae50b624c4b0e830": {
+    "title": "SECURITY AFFAIRS AI-CYBERSECURITY NEWSLETTER ROUND 11",
+    "cves": [],
+    "seen_at": "2026-12-06T23:07:36.162576"
+  },
+  "566aa35d423f0e95286d07f11d83d79edeca1ea9a64f9c19f3580a97dcb4f267": {
+    "title": "Wireshark 5.0.0 Released, (Sun, Dec 6th)",
+    "cves": [],
+    "seen_at": "2026-12-06T23:07:45.801676"
   }
 }
