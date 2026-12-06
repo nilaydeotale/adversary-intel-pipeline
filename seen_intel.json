@@ -10025,5 +10025,10 @@
     "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
     "cves": [],
     "seen_at": "2026-12-05T23:55:09.581187"
+  },
+  "91b8d5ac5a8519345f5ff5cb354db1a2588663a60e725390f80dbc992f9d91d2": {
+    "title": "Greece takes tax portal offline after cyberattack on government systems",
+    "cves": [],
+    "seen_at": "2026-12-06T06:44:18.056843"
   }
 }
