@@ -10030,5 +10030,20 @@
     "title": "Greece takes tax portal offline after cyberattack on government systems",
     "cves": [],
     "seen_at": "2026-12-06T06:44:18.056843"
+  },
+  "b49d379d9aaaa5bdb8bdffc118e2b72dc6eda651ceeb4cbf9cd4d7c0d4a54eab": {
+    "title": "Monash IVF data breach exposes fertility, patient data",
+    "cves": [],
+    "seen_at": "2026-12-06T16:14:36.414512"
+  },
+  "d16c3bb8d9cff6b8cd53f6276ee6731bcf42db4b6c98f876e935e5ab7f9606fd": {
+    "title": "SECURITY AFFAIRS MALWARE NEWSLETTER ROUND 125",
+    "cves": [],
+    "seen_at": "2026-12-06T16:14:37.357285"
+  },
+  "89a4ead13f943cda7173da5d203e3227f7ea15f146e435d8428988c144706ffd": {
+    "title": "Security Affairs newsletter Round 607 by Pierluigi Paganini \u2013 INTERNATIONAL EDITION",
+    "cves": [],
+    "seen_at": "2026-12-06T16:14:37.357558"
   }
 }
