@@ -10075,5 +10075,49 @@
     "title": "Wireshark 5.0.0 Released, (Sun, Dec 6th)",
     "cves": [],
     "seen_at": "2026-12-06T23:07:45.801676"
+  },
+  "21d51cd7adaf5d423b35bdeea78b014edca54e56e006f83e21cf90ae16e06afe": {
+    "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+    "cves": [
+      "CVE-2026-145693"
+    ],
+    "seen_at": "2026-12-07T07:15:02.211395"
+  },
+  "460958c37eb844eeb786f481834d73920160118b44e90ce91b136f9ec40e7363": {
+    "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+    "cves": [
+      "CVE-2026-129817"
+    ],
+    "seen_at": "2026-12-07T07:15:02.253928"
+  },
+  "6344d79c55d32e039d48b54ce5d91c80d803671efe7ddda0900e932f3c279870": {
+    "title": "Transnet declares force majeure after cyber incident disrupts South African ports",
+    "cves": [],
+    "seen_at": "2026-12-07T07:15:04.805895"
+  },
+  "20901c393b0a7755bc76669d735b2ad160a9a41c1993ea671a67120ed54a7ad2": {
+    "title": "2026-12-04: Seven days of scans and probes and traffic hitting my web server",
+    "cves": [],
+    "seen_at": "2026-12-07T07:15:07.289570"
+  },
+  "b8a7dccdb596b2cbe6e5a8fd7e6bd4491c6fd70d979dfb33d64944d21c42df44": {
+    "title": "2026-12-02: SmartApeSG ClickFix activity",
+    "cves": [],
+    "seen_at": "2026-12-07T07:15:07.289906"
+  },
+  "4f3357217327e796a78b0796b0d38f3a8965d6eb44fb69b800e49a27c687d9de": {
+    "title": "2026-12-01: Pcap of DowntheDRAIN infostealer infection from Macfinger ClickFix campaign",
+    "cves": [],
+    "seen_at": "2026-12-07T07:15:07.290235"
+  },
+  "791243a7748e948570077c774818e2165762bd79e39453d8cc5ec159a44ca968": {
+    "title": "2026-11-25: Seven days of scans and probes and traffic hitting my web server",
+    "cves": [],
+    "seen_at": "2026-12-07T07:15:07.290549"
+  },
+  "52b0c90bbe347a5e5828fb8a49656e699d7e3926bf4bc4460de964ae7c2ca8ff": {
+    "title": "ISC Stormcast For Monday, December 7th, 2026 https://isc.sans.edu/podcastdetail/10206, (Mon, Dec 7th)",
+    "cves": [],
+    "seen_at": "2026-12-07T07:15:14.900868"
   }
 }

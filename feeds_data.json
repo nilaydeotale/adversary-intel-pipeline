@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-06 23:07 UTC",
+  "updated_utc": "2026-12-07 07:15 UTC",
   "items": [
     {
       "source": "Rapid7 Blog",
@@ -912,6 +912,24 @@
         "T1621"
       ],
       "detected_utc": "2026-11-17T16:57:33.471615"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+      "link": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+      "score": 40,
+      "severity": "MEDIUM",
+      "stack_hits": [],
+      "exploit_hits": [
+        "zero-day"
+      ],
+      "cves": [
+        "CVE-2026-145693"
+      ],
+      "in_kev": [],
+      "max_epss": 0.0,
+      "mitre": [],
+      "detected_utc": "2026-12-07T07:15:02.211381"
     },
     {
       "source": "The Hacker News",
@@ -3552,22 +3570,6 @@
       "max_epss": 0.0,
       "mitre": [],
       "detected_utc": "2026-11-02T15:52:09.892620"
-    },
-    {
-      "source": "Krebs on Security",
-      "title": "Feds Suspect Ransom Negotiator Ran ShinyHunters Extortion Site",
-      "link": "https://krebsonsecurity.com/2026/10/feds-suspect-ransom-negotiator-ran-shinyhunters-extortion-site/",
-      "score": 25,
-      "severity": "LOW",
-      "stack_hits": [],
-      "exploit_hits": [
-        "ransomware"
-      ],
-      "cves": [],
-      "in_kev": [],
-      "max_epss": 0.0,
-      "mitre": [],
-      "detected_utc": "2026-11-02T15:52:09.893165"
     }
   ]
 }
