@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-07 07:15 UTC",
+  "updated_utc": "2026-12-07 21:34 UTC",
   "items": [
     {
       "source": "Rapid7 Blog",
@@ -1274,6 +1274,22 @@
     },
     {
       "source": "The Hacker News",
+      "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+      "link": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+      "score": 35,
+      "severity": "MEDIUM",
+      "stack_hits": [
+        "mfa"
+      ],
+      "exploit_hits": [],
+      "cves": [],
+      "in_kev": [],
+      "max_epss": 0.0,
+      "mitre": [],
+      "detected_utc": "2026-12-07T21:34:36.437676"
+    },
+    {
+      "source": "The Hacker News",
       "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
       "link": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
       "score": 35,
@@ -2024,6 +2040,86 @@
       "max_epss": 0.0,
       "mitre": [],
       "detected_utc": "2026-11-02T15:52:46.553531"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "\u26a1 Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+      "link": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+      "score": 25,
+      "severity": "LOW",
+      "stack_hits": [],
+      "exploit_hits": [
+        "0-day"
+      ],
+      "cves": [],
+      "in_kev": [],
+      "max_epss": 0.0,
+      "mitre": [],
+      "detected_utc": "2026-12-07T21:34:36.444434"
+    },
+    {
+      "source": "Dark Reading",
+      "title": "Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw",
+      "link": "https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day",
+      "score": 25,
+      "severity": "LOW",
+      "stack_hits": [],
+      "exploit_hits": [
+        "zero-day"
+      ],
+      "cves": [],
+      "in_kev": [],
+      "max_epss": 0.0,
+      "mitre": [],
+      "detected_utc": "2026-12-07T21:34:38.001668"
+    },
+    {
+      "source": "SecurityWeek",
+      "title": "US Power Giant NRG Reveals Customer Data Theft",
+      "link": "https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/",
+      "score": 25,
+      "severity": "LOW",
+      "stack_hits": [],
+      "exploit_hits": [
+        "ransomware"
+      ],
+      "cves": [],
+      "in_kev": [],
+      "max_epss": 0.0,
+      "mitre": [],
+      "detected_utc": "2026-12-07T21:34:38.178913"
+    },
+    {
+      "source": "SecurityWeek",
+      "title": "Microsoft Warns of Exploited Exchange Zero-Day",
+      "link": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/",
+      "score": 25,
+      "severity": "LOW",
+      "stack_hits": [],
+      "exploit_hits": [
+        "zero-day"
+      ],
+      "cves": [],
+      "in_kev": [],
+      "max_epss": 0.0,
+      "mitre": [],
+      "detected_utc": "2026-12-07T21:34:38.209057"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "TeamViewer urges customers to patch max severity RCE chain",
+      "link": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
+      "score": 25,
+      "severity": "LOW",
+      "stack_hits": [],
+      "exploit_hits": [
+        "rce"
+      ],
+      "cves": [],
+      "in_kev": [],
+      "max_epss": 0.0,
+      "mitre": [],
+      "detected_utc": "2026-12-07T21:34:38.720827"
     },
     {
       "source": "SecurityWeek",
@@ -3471,105 +3567,6 @@
       "max_epss": 0.0,
       "mitre": [],
       "detected_utc": "2026-11-05T12:58:36.032517"
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Zyxel GS1900 Patch Fails to Block Zero-Day Exploit Allowing Root Command Execution",
-      "link": "https://thehackernews.com/2026/11/zyxel-gs1900-patch-fails-to-block-zero.html",
-      "score": 25,
-      "severity": "LOW",
-      "stack_hits": [],
-      "exploit_hits": [
-        "actively exploited",
-        "zero-day"
-      ],
-      "cves": [],
-      "in_kev": [],
-      "max_epss": 0.0,
-      "mitre": [],
-      "detected_utc": "2026-11-05T08:53:54.104002"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Zyxel fixes zero-day exploited to hack nearly 1,000 network switches",
-      "link": "https://www.bleepingcomputer.com/news/security/zyxel-fixes-zero-day-exploited-to-hack-nearly-1-000-network-switches/",
-      "score": 25,
-      "severity": "LOW",
-      "stack_hits": [],
-      "exploit_hits": [
-        "zero-day"
-      ],
-      "cves": [],
-      "in_kev": [],
-      "max_epss": 0.0,
-      "mitre": [],
-      "detected_utc": "2026-11-04T21:45:14.494765"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "CISA flags WordPress RCE flaw as actively exploited in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/cisa-flags-wordpress-rce-flaw-as-actively-exploited-in-attacks/",
-      "score": 25,
-      "severity": "LOW",
-      "stack_hits": [],
-      "exploit_hits": [
-        "actively exploited",
-        "in the wild",
-        "rce"
-      ],
-      "cves": [],
-      "in_kev": [],
-      "max_epss": 0.0,
-      "mitre": [],
-      "detected_utc": "2026-11-04T12:53:51.747511"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "UK school estate hit by 3AM ransomware in suspected AI-assisted attack",
-      "link": "https://www.bleepingcomputer.com/news/security/uk-school-estate-hit-by-3am-ransomware-in-suspected-ai-assisted-attack/",
-      "score": 25,
-      "severity": "LOW",
-      "stack_hits": [],
-      "exploit_hits": [
-        "ransomware"
-      ],
-      "cves": [],
-      "in_kev": [],
-      "max_epss": 0.0,
-      "mitre": [],
-      "detected_utc": "2026-11-03T14:10:38.711522"
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Synology NAS Devices Targeted in Ransomware Attacks Exploiting Patched DSM Flaw",
-      "link": "https://thehackernews.com/2026/11/synology-nas-devices-targeted-in.html",
-      "score": 25,
-      "severity": "LOW",
-      "stack_hits": [],
-      "exploit_hits": [
-        "ransomware"
-      ],
-      "cves": [],
-      "in_kev": [],
-      "max_epss": 0.0,
-      "mitre": [],
-      "detected_utc": "2026-11-03T12:57:12.284087"
-    },
-    {
-      "source": "Krebs on Security",
-      "title": "Widespread PHP Flaw May Cause Many Site Outages Today",
-      "link": "https://krebsonsecurity.com/2026/10/widespread-php-flaw-may-cause-many-site-outages-today/",
-      "score": 25,
-      "severity": "LOW",
-      "stack_hits": [],
-      "exploit_hits": [
-        "in the wild"
-      ],
-      "cves": [],
-      "in_kev": [],
-      "max_epss": 0.0,
-      "mitre": [],
-      "detected_utc": "2026-11-02T15:52:09.892620"
     }
   ]
 }

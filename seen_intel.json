@@ -10119,5 +10119,197 @@
     "title": "ISC Stormcast For Monday, December 7th, 2026 https://isc.sans.edu/podcastdetail/10206, (Mon, Dec 7th)",
     "cves": [],
     "seen_at": "2026-12-07T07:15:14.900868"
+  },
+  "848e6914ac049a80fa3f1abba137ccccd6ae2e3911d2c1b9f30ad81ffa3bb925": {
+    "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+    "cves": [],
+    "seen_at": "2026-12-07T21:34:36.437687"
+  },
+  "245dc0d594812f64bfb15c2188f733a6011f1e4aec0ffc4b2be6a657c1419842": {
+    "title": "\u26a1 Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+    "cves": [],
+    "seen_at": "2026-12-07T21:34:36.444438"
+  },
+  "afb084adf29beccc6cb1106e1d5abd07beef63cb3efd727c52cde765d8ac5304": {
+    "title": "The Detection Gap AI-driven Attackers Are Exploiting\u2014And How to Close It",
+    "cves": [],
+    "seen_at": "2026-12-07T21:34:36.450977"
+  },
+  "de3c7d981a4a445bb94387841bc13bb00827a97a88b21c444f50935919198b38": {
+    "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+    "cves": [
+      "CVE-2026-125690"
+    ],
+    "seen_at": "2026-12-07T21:34:36.551684"
+  },
+  "7a0cb280e863371f108e3e0058093fd5c578ed5dc3b475a03250c3a87220a9a9": {
+    "title": "Poland\u2019s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
+    "cves": [],
+    "seen_at": "2026-12-07T21:34:36.558601"
+  },
+  "53d7d6a8b1f2da53813119df92fac541eb0028bb8b75a78b27bca8ced9617e38": {
+    "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+    "cves": [],
+    "seen_at": "2026-12-07T21:34:36.565381"
+  },
+  "7674ca76c3d6c4307b925b1bbe1ffceda15be9f438ca4f9596866dfd0ca38369": {
+    "title": "ICE Admits It Paused Training That Top Officials Swore Under Oath Was Happening",
+    "cves": [],
+    "seen_at": "2026-12-07T21:34:37.438067"
+  },
+  "e42e03f47709a074ce28eea4ec7fcd886284abf2d0c53472bd8bd12fa461c8d5": {
+    "title": "Access Reviews Are Compliance Theater; Here's What Actually Reduces Risk",
+    "cves": [],
+    "seen_at": "2026-12-07T21:34:37.995069"
+  },
+  "87153b28bc835ab5c9d5e6b82f16cbb0bf1f01cedce52325d8b17b50918c7285": {
+    "title": "Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw",
+    "cves": [],
+    "seen_at": "2026-12-07T21:34:38.001673"
+  },
+  "8c46eb56fd925bc8d91250a4654bab80ec6cef946906c3f3ca58b6e660582f1a": {
+    "title": "Method Security Hits $1.4 Billion Valuation With $140 Million Series B",
+    "cves": [],
+    "seen_at": "2026-12-07T21:34:38.165775"
+  },
+  "f1dfa9f38f46b93e88b84d72038762da255f5c0cdcc7b8273b6cde2f583c2175": {
+    "title": "DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards",
+    "cves": [],
+    "seen_at": "2026-12-07T21:34:38.172390"
+  },
+  "f85a63b22879481ed98b1e6bf8e3f18f95ebd951c47da77eb1026c834c426728": {
+    "title": "US Power Giant NRG Reveals Customer Data Theft",
+    "cves": [],
+    "seen_at": "2026-12-07T21:34:38.178918"
+  },
+  "0ef253559e32b4610dcdce1e3b27b0d04b650d4dc1afdb110192e3e0ba2ae463": {
+    "title": "Mixpanel Resets Credentials in Response to Cyberattack",
+    "cves": [],
+    "seen_at": "2026-12-07T21:34:38.185395"
+  },
+  "a16a3bd0a460629ba7efb1a80f71e142925f4973ef014d6396a3cee789efa385": {
+    "title": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
+    "cves": [
+      "CVE-2026-139934"
+    ],
+    "seen_at": "2026-12-07T21:34:38.191685"
+  },
+  "b6e4145f97f522a26d6a81f1ea73d8d777d83eba3303365d6520becbee4ae185": {
+    "title": "Critical PingIDM Vulnerabilities Exploited in Attacks",
+    "cves": [],
+    "seen_at": "2026-12-07T21:34:38.195762"
+  },
+  "4f386b636a696b72c39e2668bf11b0dce7060eb1ecf7ce183598ba3fb150b0cc": {
+    "title": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
+    "cves": [],
+    "seen_at": "2026-12-07T21:34:38.202510"
+  },
+  "18890510bec8998b9ec9353f3a57248526ec30e378a0eabe1bff9ea3ab958677": {
+    "title": "Microsoft Warns of Exploited Exchange Zero-Day",
+    "cves": [],
+    "seen_at": "2026-12-07T21:34:38.209061"
+  },
+  "b16f3db805f2641d362ffc8e0112d5e96cf6299165e5b81e0ac71b853f843d1d": {
+    "title": "Privacy Violations in LLMs",
+    "cves": [],
+    "seen_at": "2026-12-07T21:34:38.593945"
+  },
+  "01157be3b8aa4be30ede09354ee0a234cb1b49251cfb665a6ab19f4734790223": {
+    "title": "LG Energy Solution cyberattack disrupts global production",
+    "cves": [],
+    "seen_at": "2026-12-07T21:34:38.694874"
+  },
+  "b63847014546684d5204c528f9f5adc6ecae1fe637bb31dd4d5984f3e65a06ab": {
+    "title": "HashiCorp GitHub breach exposes keys used to publish software",
+    "cves": [],
+    "seen_at": "2026-12-07T21:34:38.701447"
+  },
+  "d940e8da5666d8044c1874bec34425628872bc93df9575ae8b5b6c12506d9e75": {
+    "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
+    "cves": [],
+    "seen_at": "2026-12-07T21:34:38.707944"
+  },
+  "2d9ccacad915ec8b5ba5563d8a67128f16d0efc95f2927962679860370ac947f": {
+    "title": "DoorDash hack allegedly exposed 274 million email addresses",
+    "cves": [],
+    "seen_at": "2026-12-07T21:34:38.714410"
+  },
+  "73ac792eefc952e7665c233e19888ddc239fbe3c6e12951d19a0e132ce6e23c4": {
+    "title": "TeamViewer urges customers to patch max severity RCE chain",
+    "cves": [],
+    "seen_at": "2026-12-07T21:34:38.720831"
+  },
+  "1579041e1a0bb509b9f6cb161472d145f92a55ca74a8b785843f632d5e505fa1": {
+    "title": "NRG Energy discloses data breach exposing customer information",
+    "cves": [],
+    "seen_at": "2026-12-07T21:34:38.727360"
+  },
+  "c260afb33e49d054c6888ecae14612ef1c76c0914a823fcf67778ee63b2c062d": {
+    "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
+    "cves": [
+      "CVE-2026-139934"
+    ],
+    "seen_at": "2026-12-07T21:34:38.733082"
+  },
+  "daeecc86ad79a5e32fe4e9743bdb7168eb13912df6e30dac3a230d93d03f35ea": {
+    "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+    "cves": [],
+    "seen_at": "2026-12-07T21:34:38.739615"
+  },
+  "707c257b436ab41f924d921d15e3b565b032b06009e90df8b21267da147fb9e8": {
+    "title": "U.S. CISA adds Microsoft Exchange Server\u00a0flaw to its Known Exploited Vulnerabilities catalog",
+    "cves": [
+      "CVE-2026-145693"
+    ],
+    "seen_at": "2026-12-07T21:34:39.193254"
+  },
+  "fb6c59a4134d008f8fb3935bc2c4cbf764a90b08cb75e1d0d2068e41f1902ce4": {
+    "title": "LG Energy Solution resumes production at seven plants after global cyberattack",
+    "cves": [],
+    "seen_at": "2026-12-07T21:34:39.199950"
+  },
+  "c0c242bbf5c6ef1bf2ff3a89f898ceb84256c30ecfdbc155b7750d03cbe462b7": {
+    "title": "Microsoft warns of actively exploited Exchange Server zero-day vulnerability",
+    "cves": [
+      "CVE-2026-145693"
+    ],
+    "seen_at": "2026-12-07T21:34:39.206523"
+  },
+  "b78ce4fee5731c63b8b1012a389c2324598bc08eca4b0e29ee5495ed580517e0": {
+    "title": "AI and hybrid warfare: MI6 warns of growing threats to democracies",
+    "cves": [],
+    "seen_at": "2026-12-07T21:34:39.213210"
+  },
+  "92a2eaceb9ed74aeecefec439e331c13270d56e380abb37077eccab21f26146e": {
+    "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+    "cves": [],
+    "seen_at": "2026-12-07T21:34:39.749251"
+  },
+  "d2631fc424aded8710b4907963974766b4def6945dd89bbf776ba62759f7d69a": {
+    "title": "How a Multi-Brand Retail Organization Uses Interactive Malware Analysis to Support Cybersecurity Operations",
+    "cves": [],
+    "seen_at": "2026-12-07T21:34:45.500895"
+  },
+  "9ddd7589ed225aefbb54f822014de65cf8e0bdfc6fb4209ffb3362fa6400f030": {
+    "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+    "cves": [
+      "CVE-2026-145693"
+    ],
+    "seen_at": "2026-12-07T21:34:46.269633"
+  },
+  "d5652b50c7393c0510e9d80a68879eb8b38342d845d843ec50de6de4d89fac79": {
+    "title": "The Threat Landscape Has Evolved. So Has Australia\u2019s Cyber Resilience Playbook.",
+    "cves": [],
+    "seen_at": "2026-12-07T21:34:50.486022"
+  },
+  "9c7094ff9df462938781e21b09e4a3137edef903670cccedf15b409c0988ff0f": {
+    "title": "Top AWS re:Invent Announcements for Security Teams in 2026",
+    "cves": [],
+    "seen_at": "2026-12-07T21:34:50.488238"
+  },
+  "116f96c362a106600ecf9ce6b6db29ffb01665728467d8540aef8b02bb137375": {
+    "title": "One Does Not Simply Panic About Agentic AI, (Mon, Dec 7th)",
+    "cves": [],
+    "seen_at": "2026-12-07T21:34:50.723214"
   }
 }
