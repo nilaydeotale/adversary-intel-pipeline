@@ -10351,5 +10351,318 @@
     "title": "Shoulders I Have Stood Upon, (Mon, Dec 7th)",
     "cves": [],
     "seen_at": "2026-12-08T07:28:36.209652"
+  },
+  "1bdde80853e0b051effbf79ab19c5c1ec42c992d097ffce53b284bce2e57aa15": {
+    "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
+    "cves": [],
+    "seen_at": "2026-12-08T20:08:33.681721"
+  },
+  "1e5f2b9e769dd6765a039f36ac9011e3b842eb5d70ba5fcb9bb880a8e88c2301": {
+    "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
+    "cves": [],
+    "seen_at": "2026-12-08T20:08:33.686541"
+  },
+  "f27ce98946483d2296b520a9fff5e943238db288e930bf2ce79ce1ff32b6d897": {
+    "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
+    "cves": [],
+    "seen_at": "2026-12-08T20:08:33.688160"
+  },
+  "5e15ce22386ebf0ed5a6896cd4d5e529965670c395fbaf895d1ddd04a03741bd": {
+    "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
+    "cves": [],
+    "seen_at": "2026-12-08T20:08:33.692794"
+  },
+  "3a21bbad40ae41bf29c88877e4938cff4bc877581e2b8205a4d4e3659c99edf8": {
+    "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
+    "cves": [
+      "CVE-2026-143532"
+    ],
+    "seen_at": "2026-12-08T20:08:33.770020"
+  },
+  "74c05fd27c5cff8bb63d6cbbcb784b0d02369d78d04e6f7bfb0a91880b6e5f3e": {
+    "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
+    "cves": [],
+    "seen_at": "2026-12-08T20:08:33.775007"
+  },
+  "0a76579c8aeb7ce2499a1553aad3394698ffca96c12d52a85b46193c66078f65": {
+    "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
+    "cves": [],
+    "seen_at": "2026-12-08T20:08:33.779933"
+  },
+  "3e318185b6c5819d0ab56b7d286ea1b3db30f19d57da76b5b7da3eea568bb228": {
+    "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
+    "cves": [],
+    "seen_at": "2026-12-08T20:08:33.784753"
+  },
+  "44142e95c3c01877c2b45aa72838a3c81178ed861658fb95c817d5be74cc1d34": {
+    "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+    "cves": [
+      "CVE-2026-145693"
+    ],
+    "seen_at": "2026-12-08T20:08:33.789397"
+  },
+  "daec3c480eecfecb909955aa0365f49ddefd98e5ec0bef5c32f860c6aad5f799": {
+    "title": "Ready, Set, Remediate! Lessons From the Outlook Outage &amp; Beyond",
+    "cves": [],
+    "seen_at": "2026-12-08T20:08:36.582004"
+  },
+  "9b0273dca04050397c323ac150ab3c3f99af98651cb3ea36f95b986c56cca47f": {
+    "title": "Mirai's IoT/OT Threat Dominance Exposes Persistent Security Gaps",
+    "cves": [],
+    "seen_at": "2026-12-08T20:08:36.583654"
+  },
+  "32dfda1977575e6e336125317f3907aa706a26ab9c5c4c2116f571226a0939f5": {
+    "title": "Microsoft\u2019s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day",
+    "cves": [],
+    "seen_at": "2026-12-08T20:08:36.662183"
+  },
+  "0e387d8248ec602adf6e6994c6cd38f85a82c0f8616ca3a26f813c3e454d996d": {
+    "title": "Kora Security Emerges From Stealth Mode With $20 Million in Funding",
+    "cves": [],
+    "seen_at": "2026-12-08T20:08:36.663868"
+  },
+  "8302df15dcd0afd736c4d7e067c39d15506a6d455df978e8cbd8a51f16b57eb3": {
+    "title": "Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity",
+    "cves": [],
+    "seen_at": "2026-12-08T20:08:36.668773"
+  },
+  "4c9d66c8be07a21787c106603a4cd290a9d4185289df558a9604c17419869891": {
+    "title": "SAP Patches Critical Flaws on December 2026 Patch Day",
+    "cves": [],
+    "seen_at": "2026-12-08T20:08:36.673580"
+  },
+  "b574736023e0a14a91fc87e8990bbebbdd3a2d8b589636ca7a5b35d7d1ad77f1": {
+    "title": "HashiCorp Restricts Software Releases Following Cyberattack",
+    "cves": [],
+    "seen_at": "2026-12-08T20:08:36.678414"
+  },
+  "ebecb427a6f7c3dcb52aaa31942c9ddfca18805183d060dfa24d1f7f3f213421": {
+    "title": "South Africa\u2019s Ports Operator Races to Restore Container Terminal Operations After Cyberattack",
+    "cves": [],
+    "seen_at": "2026-12-08T20:08:36.683475"
+  },
+  "aa515bc319de781c4455414eb4cf9bcdb79284360fc75c201e12d6d3a00d3bb7": {
+    "title": "Cybersecurity M&A Roundup: 31 Deals Announced in November 2026",
+    "cves": [],
+    "seen_at": "2026-12-08T20:08:36.683676"
+  },
+  "5006a5aa27e22701f25b786d78e5c208f00772defd6005c2179b739396f04381": {
+    "title": "South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack",
+    "cves": [],
+    "seen_at": "2026-12-08T20:08:36.688732"
+  },
+  "7dfbbbc554d569faf3a836d204757db386520be1f5c8af7e6fb18e303ddc8e93": {
+    "title": "Researcher Earns $75,000 for Google.com Vulnerability",
+    "cves": [],
+    "seen_at": "2026-12-08T20:08:36.693539"
+  },
+  "2bb85f406dcf0964004442b5af4d9b8727ff059764fdcf3b2934494ba617f2e1": {
+    "title": "Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft",
+    "cves": [],
+    "seen_at": "2026-12-08T20:08:36.698530"
+  },
+  "25b913285ae3b800bb7af9c20816f34a8b5a99d146a6aa8c8f348e774a675410": {
+    "title": "What Apple Knows About Its Users",
+    "cves": [],
+    "seen_at": "2026-12-08T20:08:36.892651"
+  },
+  "8e7a9a3bcc4835ba241d5c775ffe4a337729a653e581ff8aed4cc2628c112cb4": {
+    "title": "Microsoft releases Windows 10 KB5134642 extended security update",
+    "cves": [],
+    "seen_at": "2026-12-08T20:08:36.941601"
+  },
+  "6bb55edabec43fba932f0a12d3c4d5a4fd4fc83007e1f4f4578264d65819218c": {
+    "title": "Texas Workforce Commission down for days amid account hijack reports",
+    "cves": [],
+    "seen_at": "2026-12-08T20:08:36.946768"
+  },
+  "30a7994ffa26a93ec72da6fd1d27c97cff917d28588f55a28fab4ff8517597c4": {
+    "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
+    "cves": [],
+    "seen_at": "2026-12-08T20:08:36.948670"
+  },
+  "9323c7b1f9861bb40e71930b069f48aea5d0f7b9e012eaa8333c318330e155b3": {
+    "title": "New macOS malware hides remote access behind virtual display",
+    "cves": [],
+    "seen_at": "2026-12-08T20:08:36.953545"
+  },
+  "39b85cd1882755dae028a05f912b1b58d92061d94c20a85863f05430a766f7bf": {
+    "title": "Windows 11 KB5135566 & KB5131087\u00a0cumulative updates released",
+    "cves": [],
+    "seen_at": "2026-12-08T20:08:36.955343"
+  },
+  "d65f1df346205b33a3a82590104183cbf066903d74a7bb3ffd224f1f6284ac90": {
+    "title": "Nestl\u00e9 investigates cyberattack claimed by two hacking groups",
+    "cves": [],
+    "seen_at": "2026-12-08T20:08:36.956289"
+  },
+  "245f311bdde714ee6e12b67cd91176810beea436ad93dc0bb82855b8b3985952": {
+    "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
+    "cves": [],
+    "seen_at": "2026-12-08T20:08:36.961244"
+  },
+  "5e1f702bd4fae1ed1a86f7854ae022be0aaf301806b6ee2df32476a51d85c7df": {
+    "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
+    "cves": [],
+    "seen_at": "2026-12-08T20:08:36.966114"
+  },
+  "10f9e8187c26d4bd866fb5dbf695d1e2d0c3c55db26980b7e05cee4b41101b6f": {
+    "title": "Australia Post discloses data breach affecting 5 million customers",
+    "cves": [],
+    "seen_at": "2026-12-08T20:08:36.971042"
+  },
+  "962266df416f50ad30f6e96f719d5856aa591a8fcb299906d96ad8532ccf0937": {
+    "title": "Woolworths shuts down website, online shopping after new breach",
+    "cves": [],
+    "seen_at": "2026-12-08T20:08:36.975935"
+  },
+  "f4de03b9b12d8f32e1ac1f1ddde69709b7880b52aab3446763515a1f71622507": {
+    "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
+    "cves": [],
+    "seen_at": "2026-12-08T20:08:36.980718"
+  },
+  "0b8adedfa097fe0db76977053dc84699e32772cea1e7af4f83bfd9e085907915": {
+    "title": "Two hacking groups claim to have stolen nearly one million Nestl\u00e9 records",
+    "cves": [],
+    "seen_at": "2026-12-08T20:08:37.644697"
+  },
+  "29c32c7ea73d86ac43be7fa907829e7e4e41e8d28d97191f67ba7db7dddc3331": {
+    "title": "DoorDash data breach exposes information on over 273 million customers",
+    "cves": [],
+    "seen_at": "2026-12-08T20:08:37.649854"
+  },
+  "a168ec578f2de701582cd88c7e9da13785c4442ae90a4da85abcbba5bba01299": {
+    "title": "TeamViewer fixes maximum-severity vulnerability chain allowing remote code execution",
+    "cves": [
+      "CVE-2026-125690"
+    ],
+    "seen_at": "2026-12-08T20:08:37.654633"
+  },
+  "ab666907e240d4213c9f0a0ab1f86c7d2c2d6ceecdf79287ec64c046bbcee0bf": {
+    "title": "NRG Energy investigates data theft as LockBit threatens to leak Direct Energy data",
+    "cves": [],
+    "seen_at": "2026-12-08T20:08:37.659607"
+  },
+  "12769e4a53e7a99275e239145c0876f3b9fea3b3d6b5bbea1ace8ee1dfe7425f": {
+    "title": "Racing past HTTPS-First",
+    "cves": [],
+    "seen_at": "2026-12-08T20:08:38.434469"
+  },
+  "4b30e1101a11be8a30f0f286c4411f4239ef8c88ac8118fa42609f0210602741": {
+    "title": "What CISOs Must Ask Before Handing Work To AI Agents",
+    "cves": [],
+    "seen_at": "2026-12-08T20:08:41.574987"
+  },
+  "debc55a4ef4f9a2ac2e04e51793beda6d447e0f8543eec80e813e8394a3453e0": {
+    "title": "MI6 Warns On AI Warfare: What It Means For Cyber Defense",
+    "cves": [],
+    "seen_at": "2026-12-08T20:08:41.579983"
+  },
+  "bf899e89ba6465f264c1f93406a0db6989738301ffbbfa29cc9c0050781436ca": {
+    "title": "AI-Powered Cyberattacks in 2026: Why SOC Capacity Will Matter More Than Ever in 2027",
+    "cves": [],
+    "seen_at": "2026-12-08T20:08:42.353310"
+  },
+  "c5f1532d85feffbacb57341c398e95a26f09b086de96266406c79615173a3f66": {
+    "title": "What Is a Threat Intelligence Analyst? Skills, Salary, and Career Path",
+    "cves": [],
+    "seen_at": "2026-12-08T20:08:42.532185"
+  },
+  "7cc0a709652e54ac3777f5957ad08ba6645fc17875151f74d0728fb07bb85fa6": {
+    "title": "Siemens Mendix OIDC Provider",
+    "cves": [
+      "CVE-2026-124981"
+    ],
+    "seen_at": "2026-12-08T20:08:43.169954"
+  },
+  "7e078089d936997d22787d933b53a47d3fe85dc2956c98b0f12f84879cee2b4d": {
+    "title": "CISA Malcolm",
+    "cves": [
+      "CVE-2026-117672",
+      "CVE-2026-129519",
+      "CVE-2026-130431",
+      "CVE-2026-131908",
+      "CVE-2026-133559",
+      "CVE-2026-133567",
+      "CVE-2026-134586",
+      "CVE-2026-134901",
+      "CVE-2026-140180",
+      "CVE-2026-140264"
+    ],
+    "seen_at": "2026-12-08T20:08:43.327817"
+  },
+  "28852cacbb88fd613cf0022abbbfa513e144dad4265a4f785cd6f8d4d8278b5e": {
+    "title": "Hitachi Energy RTU500 series CMU",
+    "cves": [
+      "CVE-2026-102633",
+      "CVE-2026-10765",
+      "CVE-2026-113351",
+      "CVE-2026-115506",
+      "CVE-2026-117610",
+      "CVE-2026-118370",
+      "CVE-2026-124754",
+      "CVE-2026-13137",
+      "CVE-2026-14569",
+      "CVE-2026-41080",
+      "CVE-2026-45186",
+      "CVE-2026-66046",
+      "CVE-2026-72522",
+      "CVE-2026-77214",
+      "CVE-2026-86138",
+      "CVE-2026-86139",
+      "CVE-2026-86143"
+    ],
+    "seen_at": "2026-12-08T20:08:43.337396"
+  },
+  "ec7ee7c5b54341698d47d3d28272b6ed152990438177e8a9796a2b8580861fab": {
+    "title": "Siemens Desigo CC, Siveillance Control",
+    "cves": [
+      "CVE-2026-114938"
+    ],
+    "seen_at": "2026-12-08T20:08:43.340502"
+  },
+  "41afa735d45ad00dbab7a147dc8b55476cff23046e6f9a8cbfe4a489a2f23fa8": {
+    "title": "CEFALY Connected",
+    "cves": [
+      "CVE-2026-3414"
+    ],
+    "seen_at": "2026-12-08T20:08:43.375292"
+  },
+  "265eeef5cb63d7653a9dfd6756dd6b623727b0ffcdc06fafb44bd4565c4f5ced": {
+    "title": "Siemens Industrial Edge Management Pro/Virtual",
+    "cves": [
+      "CVE-2026-114938"
+    ],
+    "seen_at": "2026-12-08T20:08:43.377924"
+  },
+  "dc436c993a4b8ed880d34ad352c25d44a7fae96cd17d8a6411f2f96f47a2887e": {
+    "title": "Schneider Electric Oracle Java SE and OpenJDK",
+    "cves": [
+      "CVE-2026-114938"
+    ],
+    "seen_at": "2026-12-08T20:08:43.381121"
+  },
+  "a3637efd9f863c3424e72b39c93862485616bd8b520420c2cc2e9979679dc954": {
+    "title": "Siemens Mendix Runtime",
+    "cves": [
+      "CVE-2026-135278"
+    ],
+    "seen_at": "2026-12-08T20:08:43.384045"
+  },
+  "9c050b457ded4e374075f9ca113e8378dd3573a43dcad7f2eb7dc32fcdc10927": {
+    "title": "Siemens Industrial Edge",
+    "cves": [
+      "CVE-2026-113425",
+      "CVE-2026-121810",
+      "CVE-2026-123007",
+      "CVE-2026-123633",
+      "CVE-2026-123634"
+    ],
+    "seen_at": "2026-12-08T20:08:43.387655"
+  },
+  "05b49427a2e39b0359baeae8929b58ccfd32342e585cc65f9d4634449c757def": {
+    "title": "What Autonomous Offensive Testing Reveals About Modern Cloud Exploitability",
+    "cves": [],
+    "seen_at": "2026-12-08T20:08:46.453492"
   }
 }
