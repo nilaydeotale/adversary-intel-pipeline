@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-07 21:34 UTC",
+  "updated_utc": "2026-12-08 07:28 UTC",
   "items": [
     {
       "source": "Rapid7 Blog",
@@ -1271,6 +1271,22 @@
       "max_epss": 0.00353,
       "mitre": [],
       "detected_utc": "2026-11-02T15:52:37.623396"
+    },
+    {
+      "source": "Dark Reading",
+      "title": "CISA Adds Critical Azure API Flaw to KEV Catalog",
+      "link": "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog",
+      "score": 35,
+      "severity": "MEDIUM",
+      "stack_hits": [
+        "azure"
+      ],
+      "exploit_hits": [],
+      "cves": [],
+      "in_kev": [],
+      "max_epss": 0.0,
+      "mitre": [],
+      "detected_utc": "2026-12-08T07:28:23.782283"
     },
     {
       "source": "The Hacker News",
@@ -3551,22 +3567,6 @@
       "max_epss": 0.0,
       "mitre": [],
       "detected_utc": "2026-11-05T15:53:45.245148"
-    },
-    {
-      "source": "SecurityWeek",
-      "title": "Cisco, WatchGuard Release Patches; SonicWall Won\u2019t Fix GMS Flaws",
-      "link": "https://www.securityweek.com/cisco-watchguard-release-patches-sonicwall-wont-fix-gms-flaws/",
-      "score": 25,
-      "severity": "LOW",
-      "stack_hits": [],
-      "exploit_hits": [
-        "rce"
-      ],
-      "cves": [],
-      "in_kev": [],
-      "max_epss": 0.0,
-      "mitre": [],
-      "detected_utc": "2026-11-05T12:58:36.032517"
     }
   ]
 }

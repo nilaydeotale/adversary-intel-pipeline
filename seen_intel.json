@@ -10311,5 +10311,45 @@
     "title": "One Does Not Simply Panic About Agentic AI, (Mon, Dec 7th)",
     "cves": [],
     "seen_at": "2026-12-07T21:34:50.723214"
+  },
+  "d5315692104a5daf3e83b3703534c2ae9b8efeea2b4ffd4a7aa0ac52a66b5e7c": {
+    "title": "CISA Adds Critical Azure API Flaw to KEV Catalog",
+    "cves": [],
+    "seen_at": "2026-12-08T07:28:23.782296"
+  },
+  "40ae554eb9c1229e015d345a0f8e5b49aa1868188d1b00c20a4e6d22d04f12a7": {
+    "title": "FBI: Artex Won't Wait for Human-Speed Containment Measures",
+    "cves": [],
+    "seen_at": "2026-12-08T07:28:23.787601"
+  },
+  "ad6b26226bef30409b733812eaf875a5fce5fa47c1f7a6449284d98b80b53cfe": {
+    "title": "AARP takes systems offline over AI-related security concerns",
+    "cves": [],
+    "seen_at": "2026-12-08T07:28:24.324883"
+  },
+  "f046f2f0283c717989304a79c924144d2cf9cbba6d1e5b6b9469589dabd87df7": {
+    "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+    "cves": [],
+    "seen_at": "2026-12-08T07:28:24.330321"
+  },
+  "f6af95b6133d470fbf59552627f9019b084fb5d843dac65c583ae26e50dd861b": {
+    "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+    "cves": [],
+    "seen_at": "2026-12-08T07:28:24.335729"
+  },
+  "72bfa59979f5dcde78db7bd34ff0d4a7b0626d50ca16e94d2b74e636d60d25d5": {
+    "title": "Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference",
+    "cves": [],
+    "seen_at": "2026-12-08T07:28:35.167923"
+  },
+  "31617d95c5b07e33e1114e1abb827e72353b13606cc86028a41d105ebd9a90af": {
+    "title": "ISC Stormcast For Tuesday, December 8th, 2026 https://isc.sans.edu/podcastdetail/10208, (Tue, Dec 8th)",
+    "cves": [],
+    "seen_at": "2026-12-08T07:28:36.204035"
+  },
+  "47192d2443a67a11c55a57d9d02aacad84aa3370073bf09b9449a166a300d43f": {
+    "title": "Shoulders I Have Stood Upon, (Mon, Dec 7th)",
+    "cves": [],
+    "seen_at": "2026-12-08T07:28:36.209652"
   }
 }
