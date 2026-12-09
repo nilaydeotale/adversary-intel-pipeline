@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-08 20:08 UTC",
+  "updated_utc": "2026-12-09 05:24 UTC",
   "items": [
     {
       "source": "Rapid7 Blog",
@@ -1274,6 +1274,22 @@
     },
     {
       "source": "BleepingComputer",
+      "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
+      "score": 35,
+      "severity": "MEDIUM",
+      "stack_hits": [
+        "sso"
+      ],
+      "exploit_hits": [],
+      "cves": [],
+      "in_kev": [],
+      "max_epss": 0.0,
+      "mitre": [],
+      "detected_utc": "2026-12-09T05:24:15.670221"
+    },
+    {
+      "source": "BleepingComputer",
       "title": "Texas Workforce Commission down for days amid account hijack reports",
       "link": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
       "score": 35,
@@ -2072,6 +2088,22 @@
       "max_epss": 0.0,
       "mitre": [],
       "detected_utc": "2026-11-02T15:52:46.553531"
+    },
+    {
+      "source": "Recorded Future",
+      "title": "Recorded Future Announces Agentic Offensive Framework Risk Lists, Identifying the Servers Behind AI Pentesting Tools",
+      "link": "https://www.recordedfuture.com/blog/agentic-offensive-framework-risk-lists",
+      "score": 25,
+      "severity": "LOW",
+      "stack_hits": [],
+      "exploit_hits": [
+        "in the wild"
+      ],
+      "cves": [],
+      "in_kev": [],
+      "max_epss": 0.0,
+      "mitre": [],
+      "detected_utc": "2026-12-09T05:24:21.868297"
     },
     {
       "source": "SecurityWeek",
@@ -3535,38 +3567,6 @@
       "max_epss": 0.0,
       "mitre": [],
       "detected_utc": "2026-11-09T21:44:46.254414"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "N-able takes cloud platform offline after 30+ \"zero-days\" published",
-      "link": "https://www.bleepingcomputer.com/news/security/n-able-takes-cloud-platform-offline-after-30-plus-zero-days-published/",
-      "score": 25,
-      "severity": "LOW",
-      "stack_hits": [],
-      "exploit_hits": [
-        "zero-day"
-      ],
-      "cves": [],
-      "in_kev": [],
-      "max_epss": 0.0,
-      "mitre": [],
-      "detected_utc": "2026-11-09T21:44:46.953326"
-    },
-    {
-      "source": "The Hacker News",
-      "title": "\u26a1 Weekly Recap: SSHole Exploited, APT Root RCE, Robot Takeovers, 15K Hacked Sites, and More",
-      "link": "https://thehackernews.com/2026/11/weekly-recap-sshole-exploited-apt-root.html",
-      "score": 25,
-      "severity": "LOW",
-      "stack_hits": [],
-      "exploit_hits": [
-        "rce"
-      ],
-      "cves": [],
-      "in_kev": [],
-      "max_epss": 0.0,
-      "mitre": [],
-      "detected_utc": "2026-11-09T14:21:22.077221"
     }
   ]
 }

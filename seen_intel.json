@@ -10664,5 +10664,111 @@
     "title": "What Autonomous Offensive Testing Reveals About Modern Cloud Exploitability",
     "cves": [],
     "seen_at": "2026-12-08T20:08:46.453492"
+  },
+  "004647c60be6b58e1a16038f5a08b66767a51c0db043eebc6bdd58cbf1d80151": {
+    "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
+    "cves": [],
+    "seen_at": "2026-12-09T05:24:14.026269"
+  },
+  "9fc51c0a565e1fe9e8f602e089a2de23fd2fe6f6a7006bc01c55c5356f609a15": {
+    "title": "South Korea, Singapore, Hong Kong Scramble Following Financial Breaches",
+    "cves": [],
+    "seen_at": "2026-12-09T05:24:15.171081"
+  },
+  "8c75f07cd66cd7a51f8c72967e40dbf7d741ecb6b4badca63ac23c472f93b14f": {
+    "title": "Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes",
+    "cves": [],
+    "seen_at": "2026-12-09T05:24:15.173897"
+  },
+  "56100653cb3133b90145b6af55bf7e2e322f71700aa008e60ecc7e55435778a2": {
+    "title": "Insecure, Vibe-Coded MCP Servers Are Jeopardizing the AI Ecosystem",
+    "cves": [],
+    "seen_at": "2026-12-09T05:24:15.180905"
+  },
+  "45775937e060096eb9161c67ec25fe1ca46a0fc31e9d09afc76d472c80237996": {
+    "title": "Massive GitHub Infostealer Campaign Faked Legitimacy for Months",
+    "cves": [],
+    "seen_at": "2026-12-09T05:24:15.187953"
+  },
+  "d6a11d666b83b5311ee8e4b9c2b9f0294109f3635d83cfc1951f1d46b5c56deb": {
+    "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+    "cves": [],
+    "seen_at": "2026-12-09T05:24:15.472909"
+  },
+  "e493f0c22b3441657d6a7b352910dc38a5ed44dfa65a07ea3172836612d3ad90": {
+    "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
+    "cves": [],
+    "seen_at": "2026-12-09T05:24:15.663144"
+  },
+  "904841d615c3eb8afb43abfd4b8e50a6802667ab3d9e679afabff47c361c0126": {
+    "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+    "cves": [],
+    "seen_at": "2026-12-09T05:24:15.670225"
+  },
+  "1b93b1ac33d5084520106adff244cacaa6f0ab99fa16810f66358b2af074ce69": {
+    "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
+    "cves": [],
+    "seen_at": "2026-12-09T05:24:15.677241"
+  },
+  "e37fb64f69c728ed84f633c342f535cbaf0ffb54855a68695b9f40f9a54908bb": {
+    "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
+    "cves": [],
+    "seen_at": "2026-12-09T05:24:15.684349"
+  },
+  "6b0573946b659619b6b83ae2c821a2603776f0f3f7c5186c01cbb9d4edf2ace9": {
+    "title": "Outside In Protection: Application Security in the AI Era",
+    "cves": [],
+    "seen_at": "2026-12-09T05:24:16.422834"
+  },
+  "ddcf5a0b1114f3a7d503f9ebc793f0cffb4ad372ee346a674d97476555da77f2": {
+    "title": "Secure your repository in two minutes with gh secure",
+    "cves": [],
+    "seen_at": "2026-12-09T05:24:16.424143"
+  },
+  "0dd18f51b0e1b8c85ac2702653951ddadede6b678b4f98187b5e44bc345e79df": {
+    "title": "NemesIIS\u200a\u2014\u200athe first real and impactful AI assisted security vulnerability",
+    "cves": [],
+    "seen_at": "2026-12-09T05:24:16.722092"
+  },
+  "bb967854ceec414686ea3a8a2b93104c643449a2e8f8ef8480d34fc480544612": {
+    "title": "Same Playbooks, Greater Scale: Introducing the Insikt Group Agent",
+    "cves": [],
+    "seen_at": "2026-12-09T05:24:21.860956"
+  },
+  "326aa885ca84073599010c5d932205e07501df33bae0c44f86743e0f8f99b66f": {
+    "title": "Recorded Future Announces Agentic Offensive Framework Risk Lists, Identifying the Servers Behind AI Pentesting Tools",
+    "cves": [],
+    "seen_at": "2026-12-09T05:24:21.868301"
+  },
+  "a05496292daa0509341271a08301393d8c8681bec40e5fa0de709a904e30060d": {
+    "title": "Microsoft Patch Tuesday for December 2026 \u2014 Snort rules and prominent vulnerabilities",
+    "cves": [],
+    "seen_at": "2026-12-09T05:24:25.943541"
+  },
+  "1a752aab202bcf4f633754c61fe2fb2e68ff2bb43dddd0f9e9c5ad69160b20b4": {
+    "title": "ClickFix campaign targets crypto users with AI coding agent",
+    "cves": [],
+    "seen_at": "2026-12-09T05:24:26.152414"
+  },
+  "e6ac0b274b92351ca19b14825c90c1cb08a364b0fc51184761d45ca97d2bda6f": {
+    "title": "ISC Stormcast For Wednesday, December 9th, 2026 https://isc.sans.edu/podcastdetail/10210, (Wed, Dec 9th)",
+    "cves": [],
+    "seen_at": "2026-12-09T05:24:27.881499"
+  },
+  "3a070a9dc3fc8b5a4a37d1391c42c1a4065528fb083736837833e0fd259ba6ad": {
+    "title": "Microsoft Patch Tuesday: December 2026, (Tue, Dec 8th)",
+    "cves": [],
+    "seen_at": "2026-12-09T05:24:27.882559"
+  },
+  "2b3922cec36d21a6546133043e832ebff6ec0d7669dddc975b148a0be856ab70": {
+    "title": "Patch Tuesday - December 2026",
+    "cves": [
+      "CVE-2026-135312",
+      "CVE-2026-139934",
+      "CVE-2026-145693",
+      "CVE-2026-20961",
+      "CVE-2026-145693"
+    ],
+    "seen_at": "2026-12-09T05:24:28.417164"
   }
 }
