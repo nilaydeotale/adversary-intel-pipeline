@@ -10770,5 +10770,274 @@
       "CVE-2026-145693"
     ],
     "seen_at": "2026-12-09T05:24:28.417164"
+  },
+  "433a070b0ccfdfcd34aea16d89e6cf4609888ad878fd3b2dad047f1656e34cc1": {
+    "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
+    "cves": [],
+    "seen_at": "2026-12-09T20:18:50.368520"
+  },
+  "cc5aac1aa2e093f1aa208ec801746679291a27f2a4505ba8d9fb0cc708018b42": {
+    "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+    "cves": [
+      "CVE-2026-136270"
+    ],
+    "seen_at": "2026-12-09T20:18:50.411893"
+  },
+  "37875a02e47782ea584888e78fff00b6d8067c96adf698c2be4d63a4fac285a3": {
+    "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
+    "cves": [],
+    "seen_at": "2026-12-09T20:18:50.417776"
+  },
+  "ecb53596646672660d1a8502ed20af2eca9fae2b9884540755f3152c6d052c5b": {
+    "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
+    "cves": [],
+    "seen_at": "2026-12-09T20:18:50.423558"
+  },
+  "44f857aae5212cce47a9683962a2f08f97d9762e150f665f09206df152872f9c": {
+    "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
+    "cves": [],
+    "seen_at": "2026-12-09T20:18:50.429023"
+  },
+  "f86f7a5cc7fe953fc171bf47f47f1aa4be21f768b34f81d41bbc8a7e65e0fd79": {
+    "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "seen_at": "2026-12-09T20:18:51.116601"
+  },
+  "b4395d822956fd9d2eda6e22ccd57bac72c5eec212debb9d528ef963cff00c7a": {
+    "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
+    "cves": [],
+    "seen_at": "2026-12-09T20:18:51.122506"
+  },
+  "b3f0335ecc498f4c84314aa44efb3e0f1de919029514483adf1c3ab3ad0fbfa0": {
+    "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
+    "cves": [],
+    "seen_at": "2026-12-09T20:18:51.128168"
+  },
+  "cd6e6083b7b0c3fc14023072bc93e61d2261a17fb7fabcd3d2a168025a28005a": {
+    "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "seen_at": "2026-12-09T20:18:51.133699"
+  },
+  "aafe275ec9f07c951ff1682233f48e20cedbe96690c6dfe400ca2c566bb3e0f3": {
+    "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
+    "cves": [],
+    "seen_at": "2026-12-09T20:18:51.135540"
+  },
+  "4e6e836981cb8ffb2421d7df8df6d370e4eb18759e1069a58794808dba94372f": {
+    "title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
+    "cves": [],
+    "seen_at": "2026-12-09T20:18:51.141115"
+  },
+  "594ba38fbd2fc24a40abe80a5c127fd18324f2f16700b58f685212f9eb4c4bd7": {
+    "title": "The UK Plans to Arm Police With \u00a3120 Million Worth of Weapons",
+    "cves": [],
+    "seen_at": "2026-12-09T20:18:52.036200"
+  },
+  "e8cb29ad945e6e96a6f6c714a554da51802702808f99b2a65acc5b4480133eae": {
+    "title": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
+    "cves": [],
+    "seen_at": "2026-12-09T20:18:52.042111"
+  },
+  "7d2f2a8c1ed0a57086a84573e67094d623af249f1773f28e1a2d5ae9195a72b2": {
+    "title": "He Was Trapped in a Scam Compound. Now He\u2019s an Award-Winning Scam Fighter",
+    "cves": [],
+    "seen_at": "2026-12-09T20:18:52.047895"
+  },
+  "1e52a391d1cfa4a02c29b3ff5878615dd41a06755fe64c7f96e3ad08d8972cae": {
+    "title": "'Dolos' AI Attack Hides Malicious Instructions Inside Images",
+    "cves": [],
+    "seen_at": "2026-12-09T20:18:52.474938"
+  },
+  "4e0c95fbd4842fd8d622d146ccd2024c7a878ad8674887da2f99f4c8fc54fce3": {
+    "title": "Linux Bug Enables Sandbox Escape in Claude Cowork",
+    "cves": [],
+    "seen_at": "2026-12-09T20:18:52.480594"
+  },
+  "af376768a1a0645975131ea1bdeb91c2791d147487ff90020b2eda87d220ff8c": {
+    "title": "Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light",
+    "cves": [],
+    "seen_at": "2026-12-09T20:18:52.636862"
+  },
+  "4be49fdbb64a2e2d484c758f1b4297cd8917bc4d48e4ab59b9f5d806521fac4e": {
+    "title": "Australia Post Data Breach Impacts 5.3 Million People",
+    "cves": [],
+    "seen_at": "2026-12-09T20:18:52.639745"
+  },
+  "6847f72a03d47e614b1d997900181cac50b5445d3a8b7695ec2d273b63f99a95": {
+    "title": "ICS Patch Tuesday: Siemens, Schneider Close Out the Year",
+    "cves": [],
+    "seen_at": "2026-12-09T20:18:52.642782"
+  },
+  "4998a8a807ea6fe3d581aff6d8a789f13b64897fb555b373d163e1d57a2bcb3b": {
+    "title": "Cobalt Strike Licenses Revoked After Mysterious Fortra Security Incident",
+    "cves": [],
+    "seen_at": "2026-12-09T20:18:52.644667"
+  },
+  "5bf323d96f383230b5f37e6d55fab1c98279dcc71d287dc89285bdd958a41c81": {
+    "title": "Microsoft \u2018NemesIIS\u2019 Vulnerability Exploited Within Hours of Disclosure",
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "seen_at": "2026-12-09T20:18:52.650502"
+  },
+  "40364b4a776cfd08ad365438707809f70cd1047ab49013540555f360cb82e8e6": {
+    "title": "Chrome, Firefox Updates Patch 387 Vulnerabilities",
+    "cves": [],
+    "seen_at": "2026-12-09T20:18:52.652917"
+  },
+  "22feb54dc0241ada392a5f7d6ed8df3819752a57351cc4d8872d2449d5d3375d": {
+    "title": "Cyberattacks Hit Several Munich Re Group Companies",
+    "cves": [],
+    "seen_at": "2026-12-09T20:18:52.658691"
+  },
+  "25337e792926ff079411833a49ab3bc55ac41e3ffe9f6b698bd5695ff2a2dca4": {
+    "title": "Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities",
+    "cves": [],
+    "seen_at": "2026-12-09T20:18:52.664686"
+  },
+  "01632cf97961a11403fb3242f0527014a30640a246eb826fe12f94e697528e59": {
+    "title": "AI\u2019s Cryptography Breakthroughs Present a Danger\u2014and an Opportunity",
+    "cves": [],
+    "seen_at": "2026-12-09T20:18:53.051963"
+  },
+  "bbf33b4bf6c18bc2e0b2e061efca14bcb55134f04f23bbe1e947cfd1bd925f6c": {
+    "title": "ClickFix attacks install OpenCode AI agent to steal victim\u2019s data",
+    "cves": [],
+    "seen_at": "2026-12-09T20:18:53.162243"
+  },
+  "951ea65effbe133cea5ba8d57735218199ea27e2c7d83212f9cd565683a4c924": {
+    "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+    "cves": [
+      "CVE-2026-145705"
+    ],
+    "seen_at": "2026-12-09T20:18:53.193181"
+  },
+  "555128d9d589d39bba24d5bf135aa976dfd147d263de0e5a69e95a472a0ee9c2": {
+    "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
+    "cves": [],
+    "seen_at": "2026-12-09T20:18:53.195106"
+  },
+  "77329bba9c52b5ab460cde89a7a6425f7687fd61c7f31316fbe269148a4b534e": {
+    "title": "Microsoft resolves SQL Server issues caused by Windows updates",
+    "cves": [],
+    "seen_at": "2026-12-09T20:18:53.200761"
+  },
+  "487e283aa8a9acbc5f91db4f8c24b3a274e876e38d968e5dccad42509bf72e3d": {
+    "title": "Emperador ransomware uses new SystemKiller tool to disable security",
+    "cves": [],
+    "seen_at": "2026-12-09T20:18:53.202585"
+  },
+  "a125f16fef12052547f88fa696f6a3126a57c0a2c04e7fef9f80f373711883fa": {
+    "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
+    "cves": [],
+    "seen_at": "2026-12-09T20:18:53.208162"
+  },
+  "63684e4b3c18797bd058bf57ec514d3a0aaf5d16c777a9284b7e0300af02c77c": {
+    "title": "Microsoft fixes boot issues caused by recent Windows updates",
+    "cves": [],
+    "seen_at": "2026-12-09T20:18:53.212928"
+  },
+  "35f71c6dd6aaf6ca223a01492c441a5c239d22aecc7f27771ae931f536256a45": {
+    "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "seen_at": "2026-12-09T20:18:53.218449"
+  },
+  "b14eda154fb65329c7255a3ef8ad0ddc19dd78ed37b70ad801e5ef8dc057ebf9": {
+    "title": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
+    "cves": [],
+    "seen_at": "2026-12-09T20:18:53.223938"
+  },
+  "5a5db532736a2e882e781f9ce513e6715c4283629e89c23e8d86fe1218d4da80": {
+    "title": "5.3 Million People Affected by Australia Post Data Breach",
+    "cves": [],
+    "seen_at": "2026-12-09T20:18:53.856917"
+  },
+  "4d24389ebc90db846bf33fedd71b2805c43c103e489402bf332167b093c5c7d3": {
+    "title": "Anthropic Limits Claude\u2019s Ability to Find New Weaknesses in Encryption",
+    "cves": [],
+    "seen_at": "2026-12-09T20:18:53.862860"
+  },
+  "bca6ec3ec079fef66ca2737eb8b7b9da074a1c9c68a36fd82ce88ff69c6ab7c9": {
+    "title": "iis2bleed: how an HTTP/2 crash in Windows became remote code execution on IIS",
+    "cves": [
+      "CVE-2026-145705"
+    ],
+    "seen_at": "2026-12-09T20:18:53.868680"
+  },
+  "5ebd36d3a9a765613d1cf577de9bc334bcdfc26de8540cc6139024e348353d3c": {
+    "title": "Microsoft December Patch Tuesday fixes 1,329 vulnerabilities, including two zero-days",
+    "cves": [],
+    "seen_at": "2026-12-09T20:18:53.874236"
+  },
+  "d9e43907965a6e4d87fe401b90f5402209703708775d725b64520d6d24c9ec1f": {
+    "title": "Creative coding from algoraves to quantum computing",
+    "cves": [],
+    "seen_at": "2026-12-09T20:18:54.610303"
+  },
+  "56de3d7aa6887ba60cf102058e03abf447e88694816ea33982e958573b6e832c": {
+    "title": "12 years of the GitHub Security Bug Bounty program",
+    "cves": [],
+    "seen_at": "2026-12-09T20:18:54.612152"
+  },
+  "721d9a5a6457781b58ab811c8894fdc879a61bb55ee6c20b86bef7ffc6b04b1a": {
+    "title": "Caspian Raven Targets Energy and Defense Across the Caucasus",
+    "cves": [],
+    "seen_at": "2026-12-09T20:18:54.617988"
+  },
+  "256ed3fc0962016051de9bf956f79445e4480a9546f6e57990bc4cd67a186a5a": {
+    "title": "Scaling SOC Investigations With Less Manual Work: ANY.RUN and Torq Webinar Recap",
+    "cves": [],
+    "seen_at": "2026-12-09T20:18:59.948579"
+  },
+  "85e1f3ec1cca2f4c41de3826cade687b9739302fbef30ba131e0cceeec5e0e55": {
+    "title": "November 2026 CVE Landscape",
+    "cves": [],
+    "seen_at": "2026-12-09T20:19:00.183233"
+  },
+  "97c90f140df24577ce0b55079aaea5f73d939db905aa61be73c21b51198ccc12": {
+    "title": "AI-Enabled Cybercrime: The Race to Autonomy",
+    "cves": [],
+    "seen_at": "2026-12-09T20:19:00.189027"
+  },
+  "c36498824c3e71cdb311c0fc2013caca2b7e2cbd93dd8c014f12da26d4e87003": {
+    "title": "How Agentic AI Is Changing the Healthcare Cyberthreat Landscape",
+    "cves": [],
+    "seen_at": "2026-12-09T20:19:03.727296"
+  },
+  "a10592ed17917a5c6898856dc00a1ef0a21de47e81e8793f3ae8ee889bac2f0d": {
+    "title": "Introducing Wiz Vulnerability Intel Exchange, powered by OpenVEX",
+    "cves": [],
+    "seen_at": "2026-12-09T20:19:04.341453"
+  },
+  "e4846b32b54e92a0650fd123f7e58653ecb9bd931037877585fad137c410a33c": {
+    "title": "NemesIIS - Critical ASP.NET Remote Code Execution Vulnerability (CVE-2026-142748): Everything you need to know",
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "seen_at": "2026-12-09T20:19:04.347386"
+  },
+  "8cdabdb9ef2bfef0b677e000acb92a6db2a2d9de026e8146c725020c31325c68": {
+    "title": "NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)",
+    "cves": [],
+    "seen_at": "2026-12-09T20:19:04.915036"
+  },
+  "e73f0d5fac219c052120be7eaa0212ebc8cc139fe9de3eb38bff6a6b06ee30d9": {
+    "title": "Threat Hunting With Cloudflare's GraphQL Analytics API, (Wed, Dec 9th)",
+    "cves": [],
+    "seen_at": "2026-12-09T20:19:04.921070"
+  },
+  "f699e33d6fb1bebd5cb012a92a1a6a34ce1952dd28d8dfeedf49975030f8eb5b": {
+    "title": "NemesIIS (CVE-2026-142748): Critical Unauthenticated Remote Code Execution In Microsoft .NET Framework",
+    "cves": [
+      "CVE-2026-142748",
+      "CVE-2026-142748"
+    ],
+    "seen_at": "2026-12-09T20:19:05.307541"
   }
 }

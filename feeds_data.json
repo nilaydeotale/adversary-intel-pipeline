@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-09 05:24 UTC",
+  "updated_utc": "2026-12-09 20:19 UTC",
   "items": [
     {
       "source": "Rapid7 Blog",
@@ -312,6 +312,26 @@
       "max_epss": 0.97553,
       "mitre": [],
       "detected_utc": "2026-11-02T15:52:46.691962"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
+      "link": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+      "score": 80,
+      "severity": "CRITICAL",
+      "stack_hits": [],
+      "exploit_hits": [
+        "in the wild"
+      ],
+      "cves": [
+        "CVE-2026-142748"
+      ],
+      "in_kev": [
+        "CVE-2026-142748"
+      ],
+      "max_epss": 0.09176,
+      "mitre": [],
+      "detected_utc": "2026-12-09T20:18:50.462572"
     },
     {
       "source": "SecurityWeek",
@@ -912,6 +932,24 @@
         "T1621"
       ],
       "detected_utc": "2026-11-17T16:57:33.471615"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+      "link": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
+      "score": 40,
+      "severity": "MEDIUM",
+      "stack_hits": [],
+      "exploit_hits": [
+        "rce"
+      ],
+      "cves": [
+        "CVE-2026-145705"
+      ],
+      "in_kev": [],
+      "max_epss": 0.01317,
+      "mitre": [],
+      "detected_utc": "2026-12-09T20:18:53.193172"
     },
     {
       "source": "The Hacker News",
@@ -2088,6 +2126,38 @@
       "max_epss": 0.0,
       "mitre": [],
       "detected_utc": "2026-11-02T15:52:46.553531"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
+      "link": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
+      "score": 25,
+      "severity": "LOW",
+      "stack_hits": [],
+      "exploit_hits": [
+        "rce"
+      ],
+      "cves": [],
+      "in_kev": [],
+      "max_epss": 0.0,
+      "mitre": [],
+      "detected_utc": "2026-12-09T20:18:51.128161"
+    },
+    {
+      "source": "SANS ISC",
+      "title": "NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)",
+      "link": "https://isc.sans.edu/diary/rss/33592",
+      "score": 25,
+      "severity": "LOW",
+      "stack_hits": [],
+      "exploit_hits": [
+        "rce"
+      ],
+      "cves": [],
+      "in_kev": [],
+      "max_epss": 0.0,
+      "mitre": [],
+      "detected_utc": "2026-12-09T20:19:04.915026"
     },
     {
       "source": "Recorded Future",
@@ -3503,70 +3573,6 @@
       "max_epss": 0.0,
       "mitre": [],
       "detected_utc": "2026-11-10T15:42:25.617635"
-    },
-    {
-      "source": "Recorded Future",
-      "title": "GhostFrame: A new ESXi Implant Linked to Settra Ransomware",
-      "link": "https://www.recordedfuture.com/blog/ghostframe-esxi-implant-settra-ransomware",
-      "score": 25,
-      "severity": "LOW",
-      "stack_hits": [],
-      "exploit_hits": [
-        "ransomware"
-      ],
-      "cves": [],
-      "in_kev": [],
-      "max_epss": 0.0,
-      "mitre": [],
-      "detected_utc": "2026-11-10T15:42:32.553232"
-    },
-    {
-      "source": "SecurityWeek",
-      "title": "Chrome Update Patches Exploited XML Zero-Day, Eighth This Year",
-      "link": "https://www.securityweek.com/chrome-update-patches-exploited-xml-zero-day-eighth-this-year/",
-      "score": 25,
-      "severity": "LOW",
-      "stack_hits": [],
-      "exploit_hits": [
-        "zero-day"
-      ],
-      "cves": [],
-      "in_kev": [],
-      "max_epss": 0.0,
-      "mitre": [],
-      "detected_utc": "2026-11-10T06:57:26.861839"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Vanderbilt University hit in BYOD ransomware attack, data theft claimed",
-      "link": "https://www.bleepingcomputer.com/news/security/vanderbilt-university-hit-in-byod-ransomware-attack-data-theft-claimed/",
-      "score": 25,
-      "severity": "LOW",
-      "stack_hits": [],
-      "exploit_hits": [
-        "ransomware"
-      ],
-      "cves": [],
-      "in_kev": [],
-      "max_epss": 0.0,
-      "mitre": [],
-      "detected_utc": "2026-11-10T00:52:20.416085"
-    },
-    {
-      "source": "Dark Reading",
-      "title": "Microsoft Fixes RCE Bug in Windows Paint After Weeks of Confusion",
-      "link": "https://www.darkreading.com/application-security/microsoft-rce-bug-windows-paint-confusion",
-      "score": 25,
-      "severity": "LOW",
-      "stack_hits": [],
-      "exploit_hits": [
-        "rce"
-      ],
-      "cves": [],
-      "in_kev": [],
-      "max_epss": 0.0,
-      "mitre": [],
-      "detected_utc": "2026-11-09T21:44:46.254414"
     }
   ]
 }
