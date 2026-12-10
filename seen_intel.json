@@ -11039,5 +11039,130 @@
       "CVE-2026-142748"
     ],
     "seen_at": "2026-12-09T20:19:05.307541"
+  },
+  "b09ae072f7b8884ffbc3df81db76f2ff653f714bf70f21010206640086630dda": {
+    "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
+    "cves": [],
+    "seen_at": "2026-12-10T09:16:59.052260"
+  },
+  "4bb5cbb61bc8e1e6a1fd79edc6f2b51b274220270831acdbde10ef515386bbaf": {
+    "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+    "cves": [],
+    "seen_at": "2026-12-10T09:16:59.057455"
+  },
+  "7baa9736652c597e816b29e9fc9f66ca86371a4fa7bf84c5fc08827a142f5018": {
+    "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+    "cves": [
+      "CVE-2026-144435"
+    ],
+    "seen_at": "2026-12-10T09:16:59.829983"
+  },
+  "69337d471ab283135ce53006211b44d145d4968e3670114dc85ed69c8dddac0b": {
+    "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
+    "cves": [
+      "CVE-2026-131530"
+    ],
+    "seen_at": "2026-12-10T09:16:59.831015"
+  },
+  "2be15186423c47ee21a5a1ae09ef29d3c791f6c75f697b08527751423211ed16": {
+    "title": "The Passport Data of World Leaders Was Exposed by Flaws in Border Systems",
+    "cves": [],
+    "seen_at": "2026-12-10T09:17:00.383182"
+  },
+  "56e0bd7194b6961ebfce2c05ff32c1fd00c9ff70889d7c0747cf65dbc908b0d0": {
+    "title": "Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation",
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "seen_at": "2026-12-10T09:17:01.018090"
+  },
+  "9e20c822108cda92379e4f3d6b65d0dcb26fe460a7cdf5791318cab774781457": {
+    "title": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack",
+    "cves": [],
+    "seen_at": "2026-12-10T09:17:01.023063"
+  },
+  "711c3257814bdcc08d5ee20ccdd8d14a2a3e22c38470e2c065c91ed43e3c32a3": {
+    "title": "Cisco Warns of Another Exploited Secure Email Gateway Vulnerability",
+    "cves": [
+      "CVE-2026-131530"
+    ],
+    "seen_at": "2026-12-10T09:17:01.086600"
+  },
+  "6533e728543b361c486396fafbfc40135c39ddbd38d3ff5930c0519314826653": {
+    "title": "The Hidden Cost of Bias in Cybersecurity",
+    "cves": [],
+    "seen_at": "2026-12-10T09:17:01.091869"
+  },
+  "7df91183a8864f60bac7c7350482087285162880715a6ef7d5674a56e1cac406": {
+    "title": "Microsoft confirms Bluetooth issues after December Windows updates",
+    "cves": [],
+    "seen_at": "2026-12-10T09:17:01.373220"
+  },
+  "115df829edc783aa94eeacce206499e5a4cb4ea532ff63fe99bdc8c6d3433b2f": {
+    "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
+    "cves": [],
+    "seen_at": "2026-12-10T09:17:01.378574"
+  },
+  "0c3df27bd7ea16af5041fad1b481e91b56d7a7c0311645a5e7ad5accaa6daa84": {
+    "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
+    "cves": [],
+    "seen_at": "2026-12-10T09:17:01.379561"
+  },
+  "e9f3d6fa76b9de88424829af0bea673e23ee7426fd779b3332676732fbf29ecd": {
+    "title": "HashiCorp confirms Terraform cloud breach, suspends services",
+    "cves": [],
+    "seen_at": "2026-12-10T09:17:01.384746"
+  },
+  "e2bcd1d071e7dad002a1099b04fb8ae3747bbe60f9c95cdf933a6fb25d658ffa": {
+    "title": "Bare metal host Latitude.sh breach led to customer server hacks",
+    "cves": [],
+    "seen_at": "2026-12-10T09:17:01.389949"
+  },
+  "17cf584e2d4b3439a48bd88730ff27d1f085281d3e3296765157ab55cc7d6a3e": {
+    "title": "U.S. CISA adds WhatsApp, Linux Kernel, Microsoft .NET Framework, F5, and Cisco Secure Email Gateway flaws to its Known Exploited Vulnerabilities catalog",
+    "cves": [
+      "CVE-2026-23871"
+    ],
+    "seen_at": "2026-12-10T09:17:02.036087"
+  },
+  "9804b5e25968cc70fa2672043859be24b63a32139f81fc779bf7e8a9e41d8e1e": {
+    "title": "Attackers Target Critical Ivanti ITSM Vulnerability After Disclosure",
+    "cves": [
+      "CVE-2026-126124"
+    ],
+    "seen_at": "2026-12-10T09:17:02.066632"
+  },
+  "d4a8a250174a59a255ab9d142406cfdf4fbfd22c6264ad5bcfc6fdadff426171": {
+    "title": "2026-12-09: SmartApeSG ClickFix to intial malware to follow-up malware",
+    "cves": [],
+    "seen_at": "2026-12-10T09:19:19.672504"
+  },
+  "acbac4b8cf008f83be57a707ca0a73941ded61abbd6ebcece1e0888d732b7744": {
+    "title": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
+    "cves": [
+      "CVE-2026-131530",
+      "CVE-2026-142748",
+      "CVE-2026-144435",
+      "CVE-2026-145717",
+      "CVE-2026-23871",
+      "CVE-2026-52910"
+    ],
+    "seen_at": "2026-12-10T09:19:22.332747"
+  },
+  "a71572162b34ce5036fc6612603af2ee8e7cf5ae7bd1fbfb2885856c160fce6d": {
+    "title": "CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)",
+    "cves": [
+      "CVE-2026-142748",
+      "CVE-2026-145705"
+    ],
+    "seen_at": "2026-12-10T09:19:26.490976"
+  },
+  "e7be33a6237ba45692ef92714c792784e9849eac174c1d9be2f0f36e5b76e10e": {
+    "title": "NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited",
+    "cves": [
+      "CVE-2026-142748",
+      "CVE-2026-142748"
+    ],
+    "seen_at": "2026-12-10T09:19:26.739867"
   }
 }

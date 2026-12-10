@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-09 20:19 UTC",
+  "updated_utc": "2026-12-10 09:19 UTC",
   "items": [
     {
       "source": "Rapid7 Blog",
@@ -312,6 +312,27 @@
       "max_epss": 0.97553,
       "mitre": [],
       "detected_utc": "2026-11-02T15:52:46.691962"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+      "link": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+      "score": 80,
+      "severity": "CRITICAL",
+      "stack_hits": [],
+      "exploit_hits": [
+        "actively exploited",
+        "rce"
+      ],
+      "cves": [
+        "CVE-2026-144435"
+      ],
+      "in_kev": [
+        "CVE-2026-144435"
+      ],
+      "max_epss": 0.0,
+      "mitre": [],
+      "detected_utc": "2026-12-10T09:16:59.177231"
     },
     {
       "source": "The Hacker News",
@@ -2129,6 +2150,38 @@
     },
     {
       "source": "The Hacker News",
+      "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
+      "link": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
+      "score": 25,
+      "severity": "LOW",
+      "stack_hits": [],
+      "exploit_hits": [
+        "rce"
+      ],
+      "cves": [],
+      "in_kev": [],
+      "max_epss": 0.0,
+      "mitre": [],
+      "detected_utc": "2026-12-10T09:16:59.052250"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+      "link": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
+      "score": 25,
+      "severity": "LOW",
+      "stack_hits": [],
+      "exploit_hits": [
+        "rce"
+      ],
+      "cves": [],
+      "in_kev": [],
+      "max_epss": 0.0,
+      "mitre": [],
+      "detected_utc": "2026-12-10T09:16:59.057452"
+    },
+    {
+      "source": "The Hacker News",
       "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
       "link": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
       "score": 25,
@@ -3524,55 +3577,6 @@
       "max_epss": 0.0,
       "mitre": [],
       "detected_utc": "2026-11-10T19:47:39.372952"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Microsoft November 2026 Patch Tuesday fixes 1,235 flaws, Outlook zero-day",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-2026-patch-tuesday-fixes-1-235-flaws-outlook-zero-day/",
-      "score": 25,
-      "severity": "LOW",
-      "stack_hits": [],
-      "exploit_hits": [
-        "actively exploited",
-        "zero-day"
-      ],
-      "cves": [],
-      "in_kev": [],
-      "max_epss": 0.0,
-      "mitre": [],
-      "detected_utc": "2026-11-10T19:47:41.576777"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Critical Xen Orchestra auth bypass flaw exploited to hijack VM servers",
-      "link": "https://www.bleepingcomputer.com/news/security/critical-xen-orchestra-auth-bypass-flaw-exploited-to-hijack-vm-servers/",
-      "score": 25,
-      "severity": "LOW",
-      "stack_hits": [],
-      "exploit_hits": [
-        "actively exploited"
-      ],
-      "cves": [],
-      "in_kev": [],
-      "max_epss": 0.0,
-      "mitre": [],
-      "detected_utc": "2026-11-10T16:46:19.684620"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Ransomware recovery is now a client retention metric",
-      "link": "https://www.bleepingcomputer.com/news/security/ransomware-recovery-is-now-a-client-retention-metric/",
-      "score": 25,
-      "severity": "LOW",
-      "stack_hits": [],
-      "exploit_hits": [
-        "ransomware"
-      ],
-      "cves": [],
-      "in_kev": [],
-      "max_epss": 0.0,
-      "mitre": [],
-      "detected_utc": "2026-11-10T15:42:25.617635"
     }
   ]
 }
