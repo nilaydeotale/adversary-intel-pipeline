@@ -11580,5 +11580,295 @@
       "CVE-2026-93647"
     ],
     "seen_at": "2026-12-11T03:09:05.225828"
+  },
+  "f0f99af8e606522012f26c1edf015abade3065e06998eb6da07e572755337f13": {
+    "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+    "cves": [
+      "CVE-2026-140097"
+    ],
+    "seen_at": "2026-12-11T20:36:55.872465"
+  },
+  "2391fc40d87c0fdd38dc8ccfcecc096febc81acdf369d38b9e474983d6f5232e": {
+    "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+    "cves": [
+      "CVE-2026-145705"
+    ],
+    "seen_at": "2026-12-11T20:36:55.879175"
+  },
+  "e14e3bf706e6e996b33ed82ceec631cfc5d4b71d3faa488eec61ae6f9189f70b": {
+    "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
+    "cves": [],
+    "seen_at": "2026-12-11T20:36:55.886115"
+  },
+  "dd3fe86b3427ed65b73f881c4bf0ee00fc9641db37b6b983bb5b00c4f5cfbd2d": {
+    "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
+    "cves": [],
+    "seen_at": "2026-12-11T20:36:55.893194"
+  },
+  "0c11e28d267fd5bca6da61bd1d4e15b922dff8febac3082d34e46c4519804ce0": {
+    "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+    "cves": [],
+    "seen_at": "2026-12-11T20:36:55.900241"
+  },
+  "0394457e61d5764148d3143f2da4c27345f331039c2b4537f0caad0232f3303b": {
+    "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
+    "cves": [],
+    "seen_at": "2026-12-11T20:36:55.907348"
+  },
+  "3f3f342b4c6426d22d5f5fed99265dca2a853a053f4c331c88fa725c48947320": {
+    "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
+    "cves": [],
+    "seen_at": "2026-12-11T20:36:55.914520"
+  },
+  "561c60fe2c731fc67b1cd3ef6f0aedf9ff6f0ab5adb289bcb4b6b38857839247": {
+    "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
+    "cves": [],
+    "seen_at": "2026-12-11T20:36:55.917502"
+  },
+  "68517c2203c499e9b0f9160a8d6ac3ee8f9d5637fcd6b2f937057585c9037ec3": {
+    "title": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
+    "cves": [],
+    "seen_at": "2026-12-11T20:36:55.924629"
+  },
+  "5bd9084542e2e52fc806672c89008dbc546006cae2ac57f4284f608b12f30111": {
+    "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
+    "cves": [
+      "CVE-2026-105519"
+    ],
+    "seen_at": "2026-12-11T20:36:55.931564"
+  },
+  "24594405a2a94cfd373a12dfc52042b47a42b76e6a9cebd085f7e264b929c624": {
+    "title": "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys",
+    "cves": [],
+    "seen_at": "2026-12-11T20:36:59.719579"
+  },
+  "b5b4dd94dc6d0f9993d72315499b62657f4fcae37d5cdf93cc21c4407a9d23dc": {
+    "title": "GitHub Tightens Security For Development Workflows, But Threats Persist",
+    "cves": [],
+    "seen_at": "2026-12-11T20:36:59.721824"
+  },
+  "a9ee54935bef2498fc8b4a9f87c59cc6e6237f3803e06a9f3bb86fdf88e3673d": {
+    "title": "In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban",
+    "cves": [],
+    "seen_at": "2026-12-11T20:36:59.826821"
+  },
+  "51f42e6c7e259d138a1c85b8935d2507fa3bac0d9ad62e99a37412438c63de03": {
+    "title": "Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time?",
+    "cves": [],
+    "seen_at": "2026-12-11T20:36:59.834056"
+  },
+  "94696e1fb36e49f8cae47192e5f509e751eb79b5f7e9c8add413c7cbdce2cceb": {
+    "title": "IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption",
+    "cves": [],
+    "seen_at": "2026-12-11T20:36:59.841109"
+  },
+  "e753e07608b6cc729d717b3691514bf81d20e265b98b69afc8f32f300984e535": {
+    "title": "GitHub Confirms Customer Data Stolen in May Cyberattack",
+    "cves": [],
+    "seen_at": "2026-12-11T20:36:59.848007"
+  },
+  "9d1a999f753d169d4c3e561c283f870b13509c4816e48c2e719662f8581d5157": {
+    "title": "Authorities Dismantle Chaos Ransomware Infrastructure",
+    "cves": [],
+    "seen_at": "2026-12-11T20:36:59.852448"
+  },
+  "c6e349575462f8416f86be65d5fe7d1fb358a40422325cf8d51e3117308f375f": {
+    "title": "Avant Data Breach Impacts Close to 11 Million People",
+    "cves": [],
+    "seen_at": "2026-12-11T20:36:59.855600"
+  },
+  "63b5b232126380e8bc839081fa538db6a6859f0ed13cd7066becd1728574c36e": {
+    "title": "Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability",
+    "cves": [
+      "CVE-2026-0342"
+    ],
+    "seen_at": "2026-12-11T20:36:59.862312"
+  },
+  "9702a280a9992b776bf321f289918e6709dd88fef0a861c70d1335575d3b0156": {
+    "title": "Intel\u2019s Etherscape Attack Turns Network Cards Into a VM Escape Route",
+    "cves": [],
+    "seen_at": "2026-12-11T20:36:59.869439"
+  },
+  "1071bf3a43a269e393e9cfbd3c18b93f9e78dc5384d8a75be82e2ec55b4a8ecb": {
+    "title": "Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw",
+    "cves": [],
+    "seen_at": "2026-12-11T20:36:59.876393"
+  },
+  "6e06151572aa5f3d82cf376eb0136fad19be163673ed037d167c05516f27eaf6": {
+    "title": "Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says",
+    "cves": [],
+    "seen_at": "2026-12-11T20:36:59.883591"
+  },
+  "b87030b40428b2c71256405010833059af4dfae8ee19110a0bded6c4e330476f": {
+    "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
+    "cves": [],
+    "seen_at": "2026-12-11T20:37:00.090976"
+  },
+  "2d9b4ebdc7fd5f1f500f3d6dfba9687d94cc726c155d1b0f326363ccedeffd85": {
+    "title": "Stealing Cryptocurrency Using Look-Alike Addresses",
+    "cves": [],
+    "seen_at": "2026-12-11T20:37:00.272122"
+  },
+  "d53e073c565af5db5bed3be93b4b896bb84669ce1219c0a94efcd87910b43d5f": {
+    "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+    "cves": [],
+    "seen_at": "2026-12-11T20:37:00.398106"
+  },
+  "bebc3d40cc21b6661c4635beee39df424505bf43bbd53ec1f5e503bd85e5163d": {
+    "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
+    "cves": [],
+    "seen_at": "2026-12-11T20:37:00.405119"
+  },
+  "21037686991c3b09593281646986cef03e24da4e67dc8c9d0ce03a065f238dda": {
+    "title": "Czech government shuts down IT systems to contain cyberattack",
+    "cves": [],
+    "seen_at": "2026-12-11T20:37:00.412017"
+  },
+  "c063583853750f0ed818728630d040779e0741eb4e1a3ce3752edb921ba9f290": {
+    "title": "Unpatched critical orjson Python library flaws allow code execution",
+    "cves": [],
+    "seen_at": "2026-12-11T20:37:00.419070"
+  },
+  "8d3b3ec1881b3d0b59dd788128fb756ae4132f3ff03907a8a0aab48f7eaaab71": {
+    "title": "FL Studio tells users 'please update' to fix code execution flaw",
+    "cves": [],
+    "seen_at": "2026-12-11T20:37:00.426118"
+  },
+  "074149bb09e8d91dc36528d4bcaeec7c547e10bac86e31614bcdbe0e78a1b6c0": {
+    "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
+    "cves": [],
+    "seen_at": "2026-12-11T20:37:00.433125"
+  },
+  "5eb36894ee45fd34e91bfe618ad6adbab35b2781fed49b440bbf97ddf3d19c3c": {
+    "title": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
+    "cves": [],
+    "seen_at": "2026-12-11T20:37:00.435255"
+  },
+  "befda3a132df2112f55408cb39eacd41af7236198cbce9f3231bfe3eafc4b750": {
+    "title": "GitHub says hackers breached 4,300 internal repos in May incident",
+    "cves": [],
+    "seen_at": "2026-12-11T20:37:00.442202"
+  },
+  "6727ee446babcda88264144bcb5de027f9b9d86aeb90c13ffd734851d38346f3": {
+    "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+    "cves": [],
+    "seen_at": "2026-12-11T20:37:00.444415"
+  },
+  "13807d81fb75a73b60a62093e846ee1f9bc1848940cfc74ac6646bedf1ad0893": {
+    "title": "Microsoft confirms Windows Hello issues after December updates",
+    "cves": [],
+    "seen_at": "2026-12-11T20:37:00.450990"
+  },
+  "4ff6cfa92b75084325509cbcd54f5388584fd61c88ea5dee91b931b84fbc58be": {
+    "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
+    "cves": [],
+    "seen_at": "2026-12-11T20:37:00.457975"
+  },
+  "d700f5fc7b2114ac05ea6096e8a3c03e11fffb9376a883072a2c5c8a99e50645": {
+    "title": "Operation Checkmate Disrupts Chaos Ransomware Network Linked to 670 Victims",
+    "cves": [],
+    "seen_at": "2026-12-11T20:37:01.725779"
+  },
+  "e84854fd5e8297763d97442c952fe6dfb59539cd25adee0e46a7527bc21ae497": {
+    "title": "SharePoint Zero-Day Exploited Two Months Before Patch as Hackers Compromise NetScaler Firewalls",
+    "cves": [],
+    "seen_at": "2026-12-11T20:37:01.726483"
+  },
+  "fa75b317b12d402dfd49388a01fea0dc9e1e9a50ced8160b018ae03e09d96624": {
+    "title": "Foreign Nation-State Actors Reportedly Breaches Two US Cyber Command Networks",
+    "cves": [],
+    "seen_at": "2026-12-11T20:37:01.733646"
+  },
+  "ba5326a8fc1cf5fca85e7e3706a823820d8cc3d3674eaa2013afc088cb847b92": {
+    "title": "Vulnerability Findings Management and Remediation Tracking Tools: What Earns a Ticket, and What Closes One?",
+    "cves": [],
+    "seen_at": "2026-12-11T20:37:01.740839"
+  },
+  "ec964221131653c55ed79ac3c487937ad6a795a88e53d7863a62dbe3ca1148a3": {
+    "title": "U.S. CISA adds JetBrains TeamCity, Fortinet, and Palo Alto Networks PAN-OS flaws to its Known Exploited Vulnerabilities catalog",
+    "cves": [
+      "CVE-2026-0342",
+      "CVE-2026-105519"
+    ],
+    "seen_at": "2026-12-11T20:37:01.742226"
+  },
+  "9b4fce01f671c879733718350cf3f27c2593a0fb36b4dd447ca3814b0891a2d5": {
+    "title": "DOM Invader v3",
+    "cves": [],
+    "seen_at": "2026-12-11T20:37:02.488147"
+  },
+  "8177db9152dd9eb2dc5f14f5dfea7e6af6b391850482fcf22428372e99114b51": {
+    "title": "Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching",
+    "cves": [
+      "CVE-2026-105519",
+      "CVE-2026-142748",
+      "CVE-2026-105519",
+      "CVE-2026-142748"
+    ],
+    "seen_at": "2026-12-11T20:37:08.165796"
+  },
+  "5477cf71cf9b02f25381d29bc1bc6508a9d9257e21711dbe9abaf81273f17046": {
+    "title": "ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard\u2019s .NET arsenal",
+    "cves": [],
+    "seen_at": "2026-12-11T20:37:11.003020"
+  },
+  "aba0d27451c6c7e93853675e1bd7c48cda6c03e58444f910ff4bd5945f19a81b": {
+    "title": "NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 11)",
+    "cves": [
+      "CVE-2026-105519",
+      "CVE-2026-142748",
+      "CVE-2026-145705",
+      "CVE-2026-142748"
+    ],
+    "seen_at": "2026-12-11T20:37:11.193987"
+  },
+  "ee12aa18b2adf547c48e09619be4faf98ff943eccdc5a6da86affff8cddac7dc": {
+    "title": "Preventing Active NemesIIS (CVE-2026-142748) Exploitation with the Wiz Runtime Sensor",
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "seen_at": "2026-12-11T20:37:11.942515"
+  },
+  "df3d6d50b94abdf6a3b831aa77e1de8c4c8de282876a480903fde826ef2065e8": {
+    "title": "Introducing Wiz Supply Chain Gateway",
+    "cves": [],
+    "seen_at": "2026-12-11T20:37:11.950868"
+  },
+  "2c523cd43f27a2712feb3fe5a081f3eb35e2980f24c03756314652ea0451f5cc": {
+    "title": "NemesIIS and IIS2Bleed - IIS and ASP.NET Vulnerabilities Targeted in the Wild: Everything you need to know",
+    "cves": [
+      "CVE-2026-105519",
+      "CVE-2026-142748",
+      "CVE-2026-145705"
+    ],
+    "seen_at": "2026-12-11T20:37:11.958034"
+  },
+  "2e908c131668afbf88d75dfb1107684e6a2016e08801bf5aae78a3ddd3fd0284": {
+    "title": "NemesIIS Exploits Using Cmd-X Headers For Command Execution - Moving back to Infocon \"Green\", (Fri, Dec 11th)",
+    "cves": [],
+    "seen_at": "2026-12-11T20:37:12.253988"
+  },
+  "7c4066329f376d37d009b466dc12be60fd7e7d9be3a61a2a4544c4dafc7f77a1": {
+    "title": "A Hat Tip to Dr. Johannes Ullrich, (Fri, Dec 11th)",
+    "cves": [],
+    "seen_at": "2026-12-11T20:37:12.261195"
+  },
+  "ae960084ce18f97d1d2aa1c550d29611137fc07fe31553e8610aa8a0386cdaf8": {
+    "title": "Exploit-Agnostic WebShell Detections: How Rapid7 Caught NemesIIS (CVE-2026-142748) on Day Zero",
+    "cves": [
+      "CVE-2026-142748",
+      "CVE-2026-142748"
+    ],
+    "seen_at": "2026-12-11T20:37:12.760696"
+  },
+  "3ee5473a33f1438f4e578e9d9994d5151c8ef76a69baf6d6638b5b4ba68ed83d": {
+    "title": "2027 Cybersecurity Predictions: AI, Attackers, and Exposure",
+    "cves": [],
+    "seen_at": "2026-12-11T20:37:12.770414"
+  },
+  "7e30ce53209d530233393a8cea7986a501fd093d593dda9b75d970b71800129c": {
+    "title": "Post-quantum Readiness Starts With Visibility: What Rapid7 Vulnerability Management Can Already Show You",
+    "cves": [],
+    "seen_at": "2026-12-11T20:37:12.782562"
   }
 }
