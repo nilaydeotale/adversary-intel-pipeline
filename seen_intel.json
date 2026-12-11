@@ -11164,5 +11164,421 @@
       "CVE-2026-142748"
     ],
     "seen_at": "2026-12-10T09:19:26.739867"
+  },
+  "940cd87d5d528b35ae3d98d8050fff9992cb937f1924575c1670e48c8a5e1376": {
+    "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
+    "cves": [
+      "CVE-2026-147577"
+    ],
+    "seen_at": "2026-12-11T03:08:46.942916"
+  },
+  "97c67446314931d996d36fcf1c4a2f53637eea996cf7ad1a2b5414b2f4e02edb": {
+    "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
+    "cves": [
+      "CVE-2026-0342"
+    ],
+    "seen_at": "2026-12-11T03:08:46.947379"
+  },
+  "78809010dfeaa1cd6b2c1bd476eefff5862f16443565981c88549f3c0aecca81": {
+    "title": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories",
+    "cves": [],
+    "seen_at": "2026-12-11T03:08:46.953308"
+  },
+  "94e00e01c855a2ffb02464a44c49639c322866cf10bffd82f27368e1078d117a": {
+    "title": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
+    "cves": [],
+    "seen_at": "2026-12-11T03:08:46.959083"
+  },
+  "0358ce577a102c9985914ab14cfd33b12a3d136eb9a16b4e9f1fdf8290c9d822": {
+    "title": "Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace",
+    "cves": [],
+    "seen_at": "2026-12-11T03:08:46.964767"
+  },
+  "9954da331e2e949228c6cc3cb3a14c12b7c8c5d728aac5ffba7137ee83a87ec5": {
+    "title": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "seen_at": "2026-12-11T03:08:46.970340"
+  },
+  "2d5190389531d64c37da388c6114fe55925f238cbf2d0fc667230dfeed3b205d": {
+    "title": "The Hacker's Toolkit Is Already on Your Endpoints \u2014 This Webinar Shows How to Spot It",
+    "cves": [],
+    "seen_at": "2026-12-11T03:08:46.976090"
+  },
+  "d9cc3e88c8908f018eb78d5b80dce70c5845ddfa5ea7527ce05478ff898b2929": {
+    "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
+    "cves": [],
+    "seen_at": "2026-12-11T03:08:46.981858"
+  },
+  "55b72add30158cfc1623cfe1add49e8bd47414c8aba5f33f0bdac6424f041f89": {
+    "title": "Researchers Trick Offensive AI Agents Into Playing Video Games",
+    "cves": [],
+    "seen_at": "2026-12-11T03:08:48.933909"
+  },
+  "85f8b2b611aecdc9857d955cb6241f750325dc0a3422948371622be427a59388": {
+    "title": "Who Knew DNA Could Secure Data Storage?",
+    "cves": [],
+    "seen_at": "2026-12-11T03:08:48.934925"
+  },
+  "68a9c8c2f57523deaa633b6cc0db188b1e762583a2ead51e88378d2c8caadba6": {
+    "title": "Sharing Isn't Caring: Break One System, Chill a Whole Industry",
+    "cves": [],
+    "seen_at": "2026-12-11T03:08:48.940773"
+  },
+  "8f7b7a67cf332eed8c9c70dbbafb3a0e00992cb487f92851b0bd87a55e196882": {
+    "title": "Emperador Ransomware Attack Spills From One Company to Another",
+    "cves": [],
+    "seen_at": "2026-12-11T03:08:48.946653"
+  },
+  "504a85a35f84e0eb6558e2c9b48ddf0cf16ac57ce9a5ff2aea72fd21ef462239": {
+    "title": "Glucose Monitor Bugs Could Open Door to Fatal Overdoses",
+    "cves": [],
+    "seen_at": "2026-12-11T03:08:48.952586"
+  },
+  "05f2bb55735ac23da8083b871d5a187822a6d188ebb7db5790374ae804c7cdcb": {
+    "title": "Exploitation of NemesIIS .NET Framework Flaw Surges",
+    "cves": [],
+    "seen_at": "2026-12-11T03:08:49.086448"
+  },
+  "26f9154bfc6394692e7804d83cd4933a1eba6910e9a80bf01643f865087d6928": {
+    "title": "Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV",
+    "cves": [
+      "CVE-2026-52910"
+    ],
+    "seen_at": "2026-12-11T03:08:49.092343"
+  },
+  "3082f36f9ceeb2b40ef61d84bfbec42194bf29d93ed1541eb3dbe5fb2e93bbb6": {
+    "title": "Nestle Confirms Hackers Accessed Employee and Consumer Data",
+    "cves": [],
+    "seen_at": "2026-12-11T03:08:49.098509"
+  },
+  "0d18a92fc73465c63c9c6d08d1bb176face4802d29ea9aa324011d9224ff18d0": {
+    "title": "AI Attacks Hit at Least 17 States\u2019 Unemployment Systems and 7 Take Portals Offline, AP Source Says",
+    "cves": [],
+    "seen_at": "2026-12-11T03:08:49.104522"
+  },
+  "a3e2b2143cca22f585995436c4e88fa87db0122e156ccda72ed9031816cd3bcf": {
+    "title": "10th Known ICS Malware \u2018Turntag\u2019 Hit Hundreds of PLCs",
+    "cves": [],
+    "seen_at": "2026-12-11T03:08:49.110358"
+  },
+  "c529dbfd2bf08d7140567a734943894d407e0f91c61cce12a826f57e2f1714e8": {
+    "title": "Fortinet Warns of Exploited FortiManager Vulnerability",
+    "cves": [
+      "CVE-2026-147577"
+    ],
+    "seen_at": "2026-12-11T03:08:49.116039"
+  },
+  "8188483713a22318bdc8e7f24fa2581a04401ef8f578bd6d26d9530d328cdaa3": {
+    "title": "2027 Prediction: The Agentic AI Pendulum Swings Back Toward Human Control",
+    "cves": [],
+    "seen_at": "2026-12-11T03:08:49.122081"
+  },
+  "cc00189185a369a772673897dd74dedbc07966ffa2de5329f3f225208bb22a03": {
+    "title": "F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities",
+    "cves": [],
+    "seen_at": "2026-12-11T03:08:49.123872"
+  },
+  "bd7df631fa003b237ea09fdcae02ea7fe1f144a22e70c649d0874de8a7ee4806": {
+    "title": "Xage Security Raises $65 Million to Expand Zero Trust Platform",
+    "cves": [],
+    "seen_at": "2026-12-11T03:08:49.125698"
+  },
+  "afb5bafdd7765eb2dbcd8bed79fdbfc6598ad3407c4db4518cd4cd3881caf24b": {
+    "title": "Character.ai Wants to Sell Its Personal Data",
+    "cves": [],
+    "seen_at": "2026-12-11T03:08:49.513306"
+  },
+  "c0465bb490c73487b3bd8ca21ad12d2bdfb93cae8c655ec65106ef9066bf23d3": {
+    "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
+    "cves": [],
+    "seen_at": "2026-12-11T03:08:49.604742"
+  },
+  "a48ad5251fc59779b863419dcc9ab978b7469406da0412945ea8457f18400677": {
+    "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
+    "cves": [],
+    "seen_at": "2026-12-11T03:08:49.610573"
+  },
+  "34b9f5ea8681c559c0b3cefa621d2122d582311d815060ca4df4f4730f2691ad": {
+    "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
+    "cves": [],
+    "seen_at": "2026-12-11T03:08:49.616414"
+  },
+  "413a640c39d88af611434c20e0ec23319dceb7f7e271714640bf327a5bd804f6": {
+    "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+    "cves": [],
+    "seen_at": "2026-12-11T03:08:49.622225"
+  },
+  "d48079c27b38192300062b3e64ea7eded1c6f4813e3124e5314b0b56255191cd": {
+    "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
+    "cves": [],
+    "seen_at": "2026-12-11T03:08:49.628088"
+  },
+  "445184cde4caf51cc0073faac0d95282eb9edba46c4d2bfb898b6e1a5639137f": {
+    "title": "Threat hunting with Wazuh: Finding threats that evade detection",
+    "cves": [],
+    "seen_at": "2026-12-11T03:08:49.633969"
+  },
+  "f674edf518824204a1b005c8a0b20ae19c17425c8e1dd997e1405ee68bcbc482": {
+    "title": "Fortinet warns of critical FortiManager flaw exploited in attacks",
+    "cves": [
+      "CVE-2026-147577"
+    ],
+    "seen_at": "2026-12-11T03:08:49.635062"
+  },
+  "ee58ee7e00346fd654beb82c6c211b20d98b4caef8b872f23a8165f5e3e8c3c1": {
+    "title": "Nestl\u00e9 confirms cyberattack impacting customer, partner data",
+    "cves": [],
+    "seen_at": "2026-12-11T03:08:49.640808"
+  },
+  "dbd4407adfe3590ebc81962fe6c2e8d13124ac14ee159bf7462df4485cb00a0f": {
+    "title": "ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix",
+    "cves": [],
+    "seen_at": "2026-12-11T03:08:49.646556"
+  },
+  "efb081e1b85e437a2bc71722a78a5069e985f2aefc7c73a2b0219556295df54d": {
+    "title": "Microsoft fixes printing issues triggered by security updates",
+    "cves": [],
+    "seen_at": "2026-12-11T03:08:49.648365"
+  },
+  "60b32262a4e1bc22ce5d701c3f338447dc0a6960cd01b684278fb9285cfe1bf0": {
+    "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
+    "cves": [],
+    "seen_at": "2026-12-11T03:08:49.649366"
+  },
+  "9635dd7402266678e137147ce6023e17b48f8793a7eb0b663ed069bd5a42dd5a": {
+    "title": "Nestl\u00e9 confirms data breach after two hacking groups claim to have stolen nearly one million records",
+    "cves": [],
+    "seen_at": "2026-12-11T03:08:50.326448"
+  },
+  "a41965872d70b88cbef837c3aed98d90b20a0abb2ad03c1f7c80398fdcb8a652": {
+    "title": "Fortinet Fixes Critical FortiManager Flaw Exploited in the Wild",
+    "cves": [
+      "CVE-2026-147577"
+    ],
+    "seen_at": "2026-12-11T03:08:50.332228"
+  },
+  "c5b9d4a06e399cc0fe37d994da9454e6f938ebd0e3ba92094dc88a109336e960": {
+    "title": "Apache HTTP Server 2.4.72 Fixes Critical Flaw and 13 Additional Vulnerabilities",
+    "cves": [],
+    "seen_at": "2026-12-11T03:08:50.338081"
+  },
+  "d37c44eacb48202600d0b0ee0e7861d93fa7b1123094e8e5277dfba32a6c511f": {
+    "title": "TURNTAG Malware Targets US Water Utilities Through Exposed Industrial Controllers",
+    "cves": [],
+    "seen_at": "2026-12-11T03:08:50.343934"
+  },
+  "fee061efa607af831cf2a21c443fa4c21e3df8b30c72b2e28444eee57e45cd42": {
+    "title": "Update on the May 2026 GitHub security incident",
+    "cves": [],
+    "seen_at": "2026-12-11T03:08:51.042223"
+  },
+  "9ade0a53da354492e536d19a2f938e0fa9976fecf3c2b3450f10697e518d122a": {
+    "title": "Zero Trust Is Not Enough for AI Security: How Agents Fail Together",
+    "cves": [],
+    "seen_at": "2026-12-11T03:08:51.044071"
+  },
+  "340b77b9bd7b92caaa191245a6ba1b8cc6cb0c85e316cfc6f272173cc17b924d": {
+    "title": "Testing ubiquitous binary formats, Part 1: zlib",
+    "cves": [],
+    "seen_at": "2026-12-11T03:08:51.049952"
+  },
+  "bd518ad018a84c8449dff42e17cc8ccb25a2e7f697f6fb12eff62c4da3445774": {
+    "title": "GitHub availability report: November 2026",
+    "cves": [],
+    "seen_at": "2026-12-11T03:08:51.055681"
+  },
+  "5319d4b68f50d64a48be9f58f86a753317e8b013fc2e153396fe5aa077520689": {
+    "title": "Glucose in the Air: Introduction to CGM Security",
+    "cves": [],
+    "seen_at": "2026-12-11T03:08:51.057428"
+  },
+  "f822123e53d2842ceb561e89879e44a6c466492b5094c100456f100e7292fdd5": {
+    "title": "2026-12-10: DowntheDRAIN infostealer infection from Macfinger ClickFix Campaign",
+    "cves": [],
+    "seen_at": "2026-12-11T03:08:53.256992"
+  },
+  "c5f897e774a00cf3d7df28a42416486906825cd031fc9b7dca4f0f126e3abe35": {
+    "title": "ARTEX and Agentic Attacks: What Defenders Must Change",
+    "cves": [],
+    "seen_at": "2026-12-11T03:08:54.863922"
+  },
+  "b0a1f48bcc7f6e34cc99dd360327db19fb1799c2a2a7e9ec9227340659396a0c": {
+    "title": "8 Best Cybersecurity Platforms For Security Teams in 2027",
+    "cves": [],
+    "seen_at": "2026-12-11T03:08:54.865772"
+  },
+  "8f107d092dc3538aef36fb855f8fa33f743cccde953aa1af45d981cba770a2e1": {
+    "title": "2026 Cyber Threat Landscape: Global Trends and Insights Across Six Industries",
+    "cves": [],
+    "seen_at": "2026-12-11T03:08:55.700571"
+  },
+  "5a884478dd48c3e92658b13dc9b3a7c9f1bddbd9e4491bb4714ce0801bf357bc": {
+    "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+    "cves": [
+      "CVE-2026-0342",
+      "CVE-2026-105519",
+      "CVE-2026-136858",
+      "CVE-2026-147577"
+    ],
+    "seen_at": "2026-12-11T03:08:56.598160"
+  },
+  "7c26f552457837ece639c7472ad7529a9efff985b8975fb27c1c2aa813d14663": {
+    "title": "Systerel S2OPC",
+    "cves": [
+      "CVE-2026-142466"
+    ],
+    "seen_at": "2026-12-11T03:08:56.641659"
+  },
+  "3b20d015a29c4f0ce9665a562cfc6b58f98f93fc0a01b4279532995652b2f801": {
+    "title": "Sunhillo Sureline",
+    "cves": [
+      "CVE-2021-36380",
+      "CVE-2026-105819",
+      "CVE-2026-112350",
+      "CVE-2026-112351",
+      "CVE-2026-112352",
+      "CVE-2026-119676",
+      "CVE-2026-91031"
+    ],
+    "seen_at": "2026-12-11T03:08:57.529842"
+  },
+  "a30d9420c2adbc8cb2353b5e4c302847a43b9c5240d1da4c2c9560b9c9df64a9": {
+    "title": "Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition",
+    "cves": [
+      "CVE-2026-129747",
+      "CVE-2026-134908"
+    ],
+    "seen_at": "2026-12-11T03:08:58.638336"
+  },
+  "dbc955ed6e4b2e83394c72bd97a26ff17ecc9ce84699a19c369e8297899d74cd": {
+    "title": "Dynon SkyView HDX EFIS",
+    "cves": [
+      "CVE-2026-126927",
+      "CVE-2026-126928",
+      "CVE-2026-126929",
+      "CVE-2026-126930"
+    ],
+    "seen_at": "2026-12-11T03:08:58.911424"
+  },
+  "8e80a35a92e52bafa9995beba230349bc614100a58718991aca7a7e4fa231683": {
+    "title": "Sungrow Logger1000A",
+    "cves": [
+      "CVE-2026-125935",
+      "CVE-2026-125936",
+      "CVE-2026-125937",
+      "CVE-2026-125938"
+    ],
+    "seen_at": "2026-12-11T03:08:59.199816"
+  },
+  "ded7815f3a9483a3a597377b41e1cb903871433d66ce101017c428e35b993fad": {
+    "title": "CyberPower Systems PowerPanel Business Edition (PPBE)",
+    "cves": [
+      "CVE-2026-120992",
+      "CVE-2026-123004"
+    ],
+    "seen_at": "2026-12-11T03:08:59.545751"
+  },
+  "8b9838e9f60d75966ef86f1ec57fbcf3072db390d3bb6e5760b36a7d8fe6943d": {
+    "title": "Mindray TE5, TE7, TE7 Max Ultrasound Machines",
+    "cves": [
+      "CVE-2026-130825",
+      "CVE-2026-130826",
+      "CVE-2026-130827"
+    ],
+    "seen_at": "2026-12-11T03:08:59.939186"
+  },
+  "59f179c8678200177a68f5c21e6bd529cde530d2fff0e19f50f6476801675b02": {
+    "title": "Critical Vulnerability Impacting ASP.NET and .NET Framework Requires Immediate Patching",
+    "cves": [
+      "CVE-2026-142748",
+      "CVE-2026-142748"
+    ],
+    "seen_at": "2026-12-11T03:08:59.942619"
+  },
+  "6b8e78c5089501ce7531d330bc478a27016fc9c509291360ef89f35101293fd5": {
+    "title": "From Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Memory-Only Framework",
+    "cves": [
+      "CVE-2026-56164"
+    ],
+    "seen_at": "2026-12-11T03:09:02.821228"
+  },
+  "9ccdeab9bec3ceeb76ab5a57fd8b9fe54f15bafe7f54585e2c6b76fa61dc41e4": {
+    "title": "Microsoft Releases Update to Address CVE-2026-105519",
+    "cves": [
+      "CVE-2026-105519"
+    ],
+    "seen_at": "2026-12-11T03:09:03.042312"
+  },
+  "506def67c907ce13c58d3b28829d57262b65a7bf2a988a689c802158f6e01b19": {
+    "title": "Planning for the holidays, and your next cybersecurity event",
+    "cves": [],
+    "seen_at": "2026-12-11T03:09:03.048215"
+  },
+  "fe530aeb872c7eb627e30bef01e2bb24322bf8656a4d19c0b5716dd3f2fd96a6": {
+    "title": "From first alert to verified outcome: How to operationalize Microsoft Perception",
+    "cves": [],
+    "seen_at": "2026-12-11T03:09:03.323406"
+  },
+  "a50e383ead2bb8b9a7b73988f7239902eee9ae702b65297112eec0a4be2f7b94": {
+    "title": "Meet Wiz Dev Companion, security that works inside your coding agent",
+    "cves": [],
+    "seen_at": "2026-12-11T03:09:04.081957"
+  },
+  "0f0df238afb7cab03fddda0f56ba06e9a489290cbc3158de5bf5958ba91569c8": {
+    "title": "ISC Stormcast For Friday, December 11th, 2026 https://isc.sans.edu/podcastdetail/10214, (Fri, Dec 11th)",
+    "cves": [],
+    "seen_at": "2026-12-11T03:09:04.654956"
+  },
+  "a42e32c2761a4b528509ac68be2b5d7924364475e1bdd02434a47c40a20dbfdb": {
+    "title": "The Best Gift You Can Give This Holiday Season: A Secure Network, (Thu, Dec 10th)",
+    "cves": [
+      "CVE-2024-12847"
+    ],
+    "seen_at": "2026-12-11T03:09:04.656041"
+  },
+  "4476f42c3b20ac0697643cdffadcee746aa5dfca88f3ac28269c4d4b31db99c7": {
+    "title": "NemesiIIS Malware Upload, (Thu, Dec 10th)",
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "seen_at": "2026-12-11T03:09:04.661709"
+  },
+  "506aed4626c4f52289108d6d7ea8259acbaadc9d308ee2ea98e178eb5bbb341d": {
+    "title": "NemesIIS Update: What are our honeypots seeing so far (CVE-2026-142748), (Thu, Dec 10th)",
+    "cves": [
+      "CVE-2026-105519",
+      "CVE-2026-142748"
+    ],
+    "seen_at": "2026-12-11T03:09:04.667341"
+  },
+  "a48c827785e7675c88a3aa4c250079ba94c356bc823d6e686485225e84c8bbda": {
+    "title": "ISC Stormcast For Thursday, December 10th, 2026 https://isc.sans.edu/podcastdetail/10212, (Thu, Dec 10th)",
+    "cves": [],
+    "seen_at": "2026-12-11T03:09:04.668824"
+  },
+  "b61a7371d14f4d5d43c9e931d2defe93e8cb2090b9098f90bc5cc94a18a90cf5": {
+    "title": "SantAI Fraud: How Stolen Data and AI Make Christmas Scams Harder to Spot",
+    "cves": [],
+    "seen_at": "2026-12-11T03:09:05.215895"
+  },
+  "901f1ce5af8486e55b67f0e52c3a4fa965b35aa93ca9189f74c23d4577fa13be": {
+    "title": "Put Your Security Data to Work in the AI Tools You Choose",
+    "cves": [],
+    "seen_at": "2026-12-11T03:09:05.217983"
+  },
+  "563c7273b988607c000a2914abedbc248d6d0f4437b64174d6b56169271d3f41": {
+    "title": "Breaking the Document-Service Boundary: SSRF and Remote Code Execution in Zimbra (Part 3)",
+    "cves": [
+      "CVE-2026-93632",
+      "CVE-2026-93641",
+      "CVE-2026-93642",
+      "CVE-2026-93643",
+      "CVE-2026-93644",
+      "CVE-2026-93646",
+      "CVE-2026-93647"
+    ],
+    "seen_at": "2026-12-11T03:09:05.225828"
   }
 }
