@@ -11870,5 +11870,60 @@
     "title": "Post-quantum Readiness Starts With Visibility: What Rapid7 Vulnerability Management Can Already Show You",
     "cves": [],
     "seen_at": "2026-12-11T20:37:12.782562"
+  },
+  "fd85700903bd8e5edff5d88cf6b93b0aa7dcda5c9432a99265344bab1205d62a": {
+    "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+    "cves": [],
+    "seen_at": "2026-12-12T10:54:42.028473"
+  },
+  "8abb4e648de840f86b9e50e3082d98d217b0478b7c807f2cbbe830f98635e058": {
+    "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+    "cves": [],
+    "seen_at": "2026-12-12T10:54:42.033480"
+  },
+  "fb96a0175eb6d80f615175a4d28b23f8a9a0381f8f1701a2ef09c1c19145fc06": {
+    "title": "International Police Take Down Chaos Ransomware, Arrest 4",
+    "cves": [],
+    "seen_at": "2026-12-12T10:54:43.189770"
+  },
+  "374a397d5a0f8936f1c1af0c6a5ac871f532ea35c7360e03226b1c765c6c02c6": {
+    "title": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
+    "cves": [],
+    "seen_at": "2026-12-12T10:54:43.301550"
+  },
+  "b395ca855b9a60354ef5a54a859e27797207f81c36c335d43c097d315ee1d0f6": {
+    "title": "Friday Squid Blogging: Giant Squid Photo from Antarctic Ocean",
+    "cves": [],
+    "seen_at": "2026-12-12T10:54:43.624315"
+  },
+  "dd1a4438820e1bdeab23e42a41a328ab0c264f97b6c0d3014b47fe29f0093aae": {
+    "title": "Ryanair Wasn\u2019t Alone: Wizz Air and Jet2 Confirm Data Breaches",
+    "cves": [],
+    "seen_at": "2026-12-12T10:54:44.330062"
+  },
+  "2c54e37aea7d74dfb844bc4ffca5deed62f337cea8ca5a73293694b350e53317": {
+    "title": "Ryanair Confirms 500,000 Passengers Exposed in Breach at Payment Firm Apexx",
+    "cves": [],
+    "seen_at": "2026-12-12T10:54:44.335131"
+  },
+  "e8a38a9b284c21421200e4abd9df9e429f5d4fa8d559934de2a7473b44e3b45e": {
+    "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+    "cves": [
+      "CVE-2026-140097"
+    ],
+    "seen_at": "2026-12-12T10:54:49.807514"
+  },
+  "8eac09d467a3ac80f1dc08d66a660c1fd1dc8dbfea6c6002a6200d8889e2496a": {
+    "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
+    "cves": [],
+    "seen_at": "2026-12-12T10:54:52.202530"
+  },
+  "f668e76a1c1e68cae040df0e4c8cd1b29be9592a6d33a0fbca04e7ed40b88bcd": {
+    "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
+    "cves": [
+      "CVE-2026-105519",
+      "CVE-2026-142748"
+    ],
+    "seen_at": "2026-12-12T10:54:52.206947"
   }
 }
