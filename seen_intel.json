@@ -11925,5 +11925,60 @@
       "CVE-2026-142748"
     ],
     "seen_at": "2026-12-12T10:54:52.206947"
+  },
+  "8a6a2acf907022f134360767458a70c5dd2360df5dcdcfbd7be23e8d959291dd": {
+    "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+    "cves": [],
+    "seen_at": "2026-12-13T02:38:47.203836"
+  },
+  "ac402dcce8540a53ca7a6a07e3aa7690ccfbe638ffe41e33e8238de4e137a8f1": {
+    "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+    "cves": [],
+    "seen_at": "2026-12-13T02:38:47.209605"
+  },
+  "135dc8d512040e26823bb327f4ebfeb4735a93d7717c10b2e5ca094b1139a7b8": {
+    "title": "AI Security Risks Have Created a \u2018Closing Window of Peril\u2019",
+    "cves": [],
+    "seen_at": "2026-12-13T02:38:48.606837"
+  },
+  "c00605a6e3b8feb781d347f80d71fb401513d5f8598a010d563d966504d7a635": {
+    "title": "EVE Online data breach exposes players' real-world identities",
+    "cves": [],
+    "seen_at": "2026-12-13T02:38:49.141913"
+  },
+  "7053faf090a2eb2dde559948ac9f84b61c2efd7f2bf9019e1ea5fbc4e99c675f": {
+    "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+    "cves": [],
+    "seen_at": "2026-12-13T02:38:49.147314"
+  },
+  "49c6370f3586ea13c61d4b63407117c1f4c104005c6507855260101293b059ff": {
+    "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+    "cves": [],
+    "seen_at": "2026-12-13T02:38:49.152659"
+  },
+  "25d5f0d42bb589584e9366e1c80cb39e9010f1c7877a76736b399c981e11d187": {
+    "title": "Czech Interior Ministry shuts down systems after serious cyberattack",
+    "cves": [],
+    "seen_at": "2026-12-13T02:38:50.295088"
+  },
+  "3c8c4d85bcd829281ffe62447992482f4f2e8607a279fd4e79b5d00d3230575a": {
+    "title": "Anthropic warns that AI research automation risks are becoming harder to assess",
+    "cves": [],
+    "seen_at": "2026-12-13T02:38:50.300732"
+  },
+  "fc11adb27b5c0e98c8e849e32c4bb6c0e04c532634b1d0b204f86ed6ad90e1f0": {
+    "title": "Pwned as intended: weaponizing documentation at scale",
+    "cves": [],
+    "seen_at": "2026-12-13T02:41:05.951618"
+  },
+  "1df90a741dbde494791debbb73a643a2902aed635005235ca18dc28afc0fdeb7": {
+    "title": "NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 12)",
+    "cves": [
+      "CVE-2026-105519",
+      "CVE-2026-142748",
+      "CVE-2026-145705",
+      "CVE-2026-142748"
+    ],
+    "seen_at": "2026-12-13T02:41:10.990154"
   }
 }

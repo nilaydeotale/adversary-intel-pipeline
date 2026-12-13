@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-12 10:54 UTC",
+  "updated_utc": "2026-12-13 02:41 UTC",
   "items": [
     {
       "source": "Google Threat Intelligence",
@@ -1417,6 +1417,22 @@
       "max_epss": 0.00353,
       "mitre": [],
       "detected_utc": "2026-11-02T15:52:37.623396"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+      "link": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+      "score": 35,
+      "severity": "MEDIUM",
+      "stack_hits": [
+        "aws"
+      ],
+      "exploit_hits": [],
+      "cves": [],
+      "in_kev": [],
+      "max_epss": 0.0,
+      "mitre": [],
+      "detected_utc": "2026-12-13T02:38:49.147310"
     },
     {
       "source": "Dark Reading",
@@ -3583,22 +3599,6 @@
       "max_epss": 0.0,
       "mitre": [],
       "detected_utc": "2026-11-16T14:56:33.105493"
-    },
-    {
-      "source": "Wired Security",
-      "title": "Beware the New AI-Fueled Ransomware Boom",
-      "link": "https://www.wired.com/story/beware-the-new-ai-fueled-ransomware-boom/",
-      "score": 25,
-      "severity": "LOW",
-      "stack_hits": [],
-      "exploit_hits": [
-        "ransomware"
-      ],
-      "cves": [],
-      "in_kev": [],
-      "max_epss": 0.0,
-      "mitre": [],
-      "detected_utc": "2026-11-14T13:46:25.686879"
     }
   ]
 }
