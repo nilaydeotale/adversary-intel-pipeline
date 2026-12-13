@@ -11980,5 +11980,37 @@
       "CVE-2026-142748"
     ],
     "seen_at": "2026-12-13T02:41:10.990154"
+  },
+  "4cb03727793228f3cf0c79daeb9c10478ad4bc846458afba0c1a5256cf7905c3": {
+    "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+    "cves": [],
+    "seen_at": "2026-12-13T17:13:50.585084"
+  },
+  "2e46eaf02b119c6ef8cc1219e202ea79b7b4e0b602530b0f8070d18e79d5971d": {
+    "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+    "cves": [],
+    "seen_at": "2026-12-13T17:13:52.020760"
+  },
+  "6aa073c74715713efa448964d8147da5dd0629c4829a519e95fd7867b6b2758d": {
+    "title": "SECURITY AFFAIRS MALWARE NEWSLETTER ROUND 126",
+    "cves": [],
+    "seen_at": "2026-12-13T17:13:52.625219"
+  },
+  "8ab33ba67186e1c0c5dd0bf284ce49bbea470ec63d04b88fb90a9b3634388ffb": {
+    "title": "U.S. CISA adds Vite\u00a0flaw to its Known Exploited Vulnerabilities catalog",
+    "cves": [
+      "CVE-2026-140097"
+    ],
+    "seen_at": "2026-12-13T17:13:52.625574"
+  },
+  "5ea5a63a8cac045f246668cae96a05ee1289e48ac19e12580e1cb13b1a5962a3": {
+    "title": "Security Affairs newsletter Round 608 by Pierluigi Paganini \u2013 INTERNATIONAL EDITION",
+    "cves": [],
+    "seen_at": "2026-12-13T17:13:52.625900"
+  },
+  "38d570601b59d72f2623ca4de3ec791215c9a1f14166fd67fee1619ab7ea503f": {
+    "title": "ArtexPot: Defensive Deception, (Sun, Dec 13th)",
+    "cves": [],
+    "seen_at": "2026-12-13T17:14:01.210368"
   }
 }
