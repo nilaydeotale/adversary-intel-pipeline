@@ -12012,5 +12012,20 @@
     "title": "ArtexPot: Defensive Deception, (Sun, Dec 13th)",
     "cves": [],
     "seen_at": "2026-12-13T17:14:01.210368"
+  },
+  "3b1dcc1d41280e9cc05bcbb4b10177c6611a598457f2b2045fad5c0e322f0c6f": {
+    "title": "SECURITY AFFAIRS AI-CYBERSECURITY NEWSLETTER ROUND 12",
+    "cves": [],
+    "seen_at": "2026-12-14T07:31:55.333240"
+  },
+  "d6e0967f3e348f427daa8e06eec0613f92081e771a6d60b25eddc05ee21abafa": {
+    "title": "Multiple Stages Phishing with Lure Stored in an HTML <div>, (Mon, Dec 14th)",
+    "cves": [],
+    "seen_at": "2026-12-14T07:32:07.260451"
+  },
+  "2d327544d25dc5dfb83348633b07fa2820eee1a7863c6538301bcac3bd6d14bc": {
+    "title": "ISC Stormcast For Monday, December 14th, 2026 https://isc.sans.edu/podcastdetail/10216, (Mon, Dec 14th)",
+    "cves": [],
+    "seen_at": "2026-12-14T07:32:07.261407"
   }
 }
