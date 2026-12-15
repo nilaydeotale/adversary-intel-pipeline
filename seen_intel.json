@@ -12027,5 +12027,269 @@
     "title": "ISC Stormcast For Monday, December 14th, 2026 https://isc.sans.edu/podcastdetail/10216, (Mon, Dec 14th)",
     "cves": [],
     "seen_at": "2026-12-14T07:32:07.261407"
+  },
+  "fdba316f768e4d27165e2063074644e697061a5d7d3e0ec931f8c5071c0c96a0": {
+    "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
+    "cves": [],
+    "seen_at": "2026-12-15T04:44:37.455446"
+  },
+  "1a0be203c1e6566eaaee9234c9441acee21ea3923d0320d1fff83f82feb59cc3": {
+    "title": "Police Seize Over 300 Servers and Domains, \u20ac3 Million in Akira Ransomware Takedown",
+    "cves": [],
+    "seen_at": "2026-12-15T04:44:37.461293"
+  },
+  "dc526ac86a40f04252d373ec28d9e1e705ed75f71e1b0e26680113a9d4ff85c3": {
+    "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+    "cves": [],
+    "seen_at": "2026-12-15T04:44:37.466960"
+  },
+  "2a2e9399ce1d0a04043544ac533e512c181ea7898df3d15ef7efab5946a34fe5": {
+    "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+    "cves": [],
+    "seen_at": "2026-12-15T04:44:37.472624"
+  },
+  "6bec29670a2f8095ba77b0deadbee1f5d78083704d7dfaa398781ae0c67a50ab": {
+    "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+    "cves": [],
+    "seen_at": "2026-12-15T04:44:37.478304"
+  },
+  "63bc3a51e7233ca3791cf0b0ac3b6089de0233ddea71d50346727cfaa9843654": {
+    "title": "Your CI/CD Pipeline Has Production Access. Who Controls It?",
+    "cves": [],
+    "seen_at": "2026-12-15T04:44:37.483700"
+  },
+  "ab13e6e30227cec9acd3984802f2567c78b22acb47af6812d4167343a24bcffe": {
+    "title": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
+    "cves": [],
+    "seen_at": "2026-12-15T04:44:37.489349"
+  },
+  "020b61ba658a965fe413a9ae5909399e710e0db6ce41595369781910b665d20f": {
+    "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+    "cves": [
+      "CVE-2026-142748",
+      "CVE-2026-145705"
+    ],
+    "seen_at": "2026-12-15T04:44:37.494362"
+  },
+  "3f0c7a37b23da70609c1002ce01d738efd637f7a3f2fffe31ed4c6ac68882420": {
+    "title": "India Orders WhatsApp, Telegram, and Signal to Bind Accounts to SIMs From January 2027",
+    "cves": [],
+    "seen_at": "2026-12-15T04:44:37.500054"
+  },
+  "0569a99374bd761bddaa144c00644c0484d81295cbc03b65f76c2e300d047ced": {
+    "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+    "cves": [
+      "CVE-2026-140097"
+    ],
+    "seen_at": "2026-12-15T04:44:37.505415"
+  },
+  "f67e6ca0f5d931a5f10dd634b940539b5ed8b5af27f23ce7455d3c31013f3f2b": {
+    "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
+    "cves": [],
+    "seen_at": "2026-12-15T04:44:37.511077"
+  },
+  "c27993b4af561dc192b70d1551f8454e24e674e9440720f3bcd19bb22fb88a14": {
+    "title": "A Child Safety Bill Would Make Using Encryption a Liability for Companies",
+    "cves": [],
+    "seen_at": "2026-12-15T04:44:38.016420"
+  },
+  "fc6f18699623441299f29d13f1dc08c90004087df6321f4278e72aa1179ad02b": {
+    "title": "Police-Tech Giant Axon Is Testing Surveillance Tools Its Own Ethics Advisers Warned Against",
+    "cves": [],
+    "seen_at": "2026-12-15T04:44:38.021982"
+  },
+  "d590e57ee6713e28f6bb9e2213592791507bc2b4a06233eec4a4e6486f31a929": {
+    "title": "US Government Agencies Hit by AI-Driven NemesIIS Attacks",
+    "cves": [],
+    "seen_at": "2026-12-15T04:44:38.314382"
+  },
+  "e9d50d66c2a8e1b967b092204a15ae6014bd7defa22e5d35c82fb9175d8347e0": {
+    "title": "StormBamboo Uses Nepali Disaster to Phish Tibetans",
+    "cves": [],
+    "seen_at": "2026-12-15T04:44:38.319747"
+  },
+  "ef802a93db422b8f6ee9cb565dd9847bec54c3bd223f426bf32b260216a5a15c": {
+    "title": "Shai-Hulud Returns, This Time Targeting AI Agents",
+    "cves": [],
+    "seen_at": "2026-12-15T04:44:38.325141"
+  },
+  "7f7f2b73284b76f2f637fe7661ad0102cc61f69573bc470b0bb2716893b5a2eb": {
+    "title": "Suspected Kazu Ransomware Operator Arrested in Morocco",
+    "cves": [],
+    "seen_at": "2026-12-15T04:44:38.391664"
+  },
+  "fbf98ec48509b35d2ffc11864a0ead8571af7ca3a685b849fe3b48efc64022e7": {
+    "title": "Medical Imaging Giant RadNet Discloses Multiple Cybersecurity Incidents",
+    "cves": [],
+    "seen_at": "2026-12-15T04:44:38.397303"
+  },
+  "d4ec45f7cdeb801dabf09303e05f3f9c2685c2f7d588820bb8fb9ce6999de5ad": {
+    "title": "Critical Vite Vulnerability Exploited Before CVE Publication",
+    "cves": [
+      "CVE-2026-140097"
+    ],
+    "seen_at": "2026-12-15T04:44:38.402471"
+  },
+  "06d7fa427cf6350d57acba71ced47c58f1a8a31df096916668da675b77ae1190": {
+    "title": "Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks",
+    "cves": [],
+    "seen_at": "2026-12-15T04:44:38.404107"
+  },
+  "83e7c39b48be69758042838badbc1e4ff7827b627d3dff98186a622d14adcd53": {
+    "title": "MedCom Solutions Data Breach Affects 500,000 People",
+    "cves": [],
+    "seen_at": "2026-12-15T04:44:38.409552"
+  },
+  "904e99cedd458346c2b95493fbc8384d0e27a973d2e7983d0fb7165ee68ac33e": {
+    "title": "Deloitte Notifies US Employees of Payroll Data Breach",
+    "cves": [],
+    "seen_at": "2026-12-15T04:44:38.415021"
+  },
+  "d75c6e44a06e8366e8e0186dbd3a655b79d0c5cbd2f6365c525713631ba3b105": {
+    "title": "US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks",
+    "cves": [],
+    "seen_at": "2026-12-15T04:44:38.420401"
+  },
+  "be9d2ff2f447062963535e5f596e1eea59ba5d2c8f6ef4adaa85f4f9cecb928f": {
+    "title": "British Leader Says Russia was Behind a Cyberattack on the UK Energy Sector in June",
+    "cves": [],
+    "seen_at": "2026-12-15T04:44:38.426008"
+  },
+  "67f7f9d74fd28e9b228a3b3e3bdc224903cefd519ef8eeddf1267bde7d9258e6": {
+    "title": "Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States",
+    "cves": [],
+    "seen_at": "2026-12-15T04:44:38.431557"
+  },
+  "6442120ddb9cf01373b5f803ae0a45468d6e5d54977680cb470dda4a8479a84a": {
+    "title": "Five European Airlines Disclose Customer Data Breaches",
+    "cves": [],
+    "seen_at": "2026-12-15T04:44:38.437144"
+  },
+  "4a622f11b1c0b78673c6427927fa53647197eb54cfad55fa005607381b0120f0": {
+    "title": "Upcoming Speaking Engagements",
+    "cves": [],
+    "seen_at": "2026-12-15T04:44:38.518092"
+  },
+  "3052e85298f97ca5a6d2081717842b7749b6502a008ca9229dd57619818d1972": {
+    "title": "AI Solves J.O. Mauborgone\u2019s 1915 Cipher",
+    "cves": [],
+    "seen_at": "2026-12-15T04:44:38.523753"
+  },
+  "c8ebd441fc260ae12f240d2a112149bc0b6152fe593668676932fe5ff12200b3": {
+    "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
+    "cves": [],
+    "seen_at": "2026-12-15T04:44:38.577111"
+  },
+  "0fad902245ffcfb3b6f67c7ed2817235f7d74e7de0f422774fcd2e2f2e94fc45": {
+    "title": "Official Windows Mailbird installer compromised to push malware",
+    "cves": [],
+    "seen_at": "2026-12-15T04:44:38.582691"
+  },
+  "90e4003cb4121f4cc9013b8f23ce9559fff6a6c7b560254fb0d47c3109a85979": {
+    "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
+    "cves": [],
+    "seen_at": "2026-12-15T04:44:38.588246"
+  },
+  "e9200f53659487573907dcff0ea187ca05d1ac6c6a7f0b2f306767b1d556b303": {
+    "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
+    "cves": [],
+    "seen_at": "2026-12-15T04:44:38.593803"
+  },
+  "be9847e36ca0b5c09a149e0112f32a10c7028602c2e9109fa3f7e4f4295280b3": {
+    "title": "Backup is now a security control: Building the 2027 MSP stack",
+    "cves": [],
+    "seen_at": "2026-12-15T04:44:38.595392"
+  },
+  "6c10f89a8b3e1693b25c70aaef9ffe5ec1a4ecacba9dbca0d613d2e91f15456e": {
+    "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
+    "cves": [],
+    "seen_at": "2026-12-15T04:44:38.600976"
+  },
+  "7b1116caa8f8863e37e2dd6fbc98d80e95e2514211a374ba5a5b081bd622b5c7": {
+    "title": "Microsoft: Windows Server 2016 reaches end of support next month",
+    "cves": [],
+    "seen_at": "2026-12-15T04:44:38.603426"
+  },
+  "06b3ff5f6c9fe4341700379fc7cd2eaa52b05536113b30e14aba4a6574da7e1a": {
+    "title": "Microsoft says December security updates may fail on some PCs",
+    "cves": [],
+    "seen_at": "2026-12-15T04:44:38.605049"
+  },
+  "b27324053f9c409131576356d2e647fccd4b487a7510ec07089c3b2101b9e782": {
+    "title": "Deloitte discloses data breach affecting employee payroll info",
+    "cves": [],
+    "seen_at": "2026-12-15T04:44:38.610574"
+  },
+  "6b0b24964105bed0b2c914bb32795eb0da8a8f72badd61ad0fd243311eab5669": {
+    "title": "Microsoft releases emergency fix for Windows Bluetooth issues",
+    "cves": [],
+    "seen_at": "2026-12-15T04:44:38.616316"
+  },
+  "24954257e854724790a61a1044c379c3d64f76aee83ceb2358eab8b860efcd3e": {
+    "title": "Akira Ransomware Gang Disrupted: One Arrest and EUR 3 Million Seized",
+    "cves": [],
+    "seen_at": "2026-12-15T04:44:39.153653"
+  },
+  "8d3bf236be92e79af4ac64a026e777829514e927199eeac6659d0953e86934e9": {
+    "title": "Hackers Exploit Microsoft IIS Flaw to Target Hundreds of Government Agencies, including NASA and Energy Department",
+    "cves": [],
+    "seen_at": "2026-12-15T04:44:39.159483"
+  },
+  "63f07df0e22ae38fb6c92d997af92565f6250e97d86ad5baa38f3141cdbb8c7f": {
+    "title": "UK Accuses Russian FSB Unit of Targeting Energy Infrastructure",
+    "cves": [],
+    "seen_at": "2026-12-15T04:44:39.162821"
+  },
+  "e7e3f856fdf0824d079da37351586df806cb15d234ba9ef207f3450cad0a37c0": {
+    "title": "Reserve Bank Goes Offline as New Zealand Faces Rising Cyber Threats",
+    "cves": [],
+    "seen_at": "2026-12-15T04:44:39.168453"
+  },
+  "15bad13bf1b568c01f3e735e6f0976317126217e8938b8af3e9ef9948270e303": {
+    "title": "Woolworths Puts a A$180 Million Price on a Week of Cyber Attacks",
+    "cves": [],
+    "seen_at": "2026-12-15T04:44:39.174085"
+  },
+  "7e5a24a7fb8d6838e74fbcb78e32847b876b1ebe2ac830df734e3eb6bfb56d63": {
+    "title": "NemesIIS Exploitation Hits 96 Organizations, Including US Government",
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "seen_at": "2026-12-15T04:44:39.178918"
+  },
+  "fce16253aa770da2f5a381be550b07b57c3984fbee87339a6baa6a3737cff95e": {
+    "title": "Glucose in the Air: Breaking CGMs Over Bluetooth",
+    "cves": [],
+    "seen_at": "2026-12-15T04:46:53.779103"
+  },
+  "b730330f7bad669300307a8bfe477f58931f488e9b9d67146f323630bf460fed": {
+    "title": "G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises\u2019 Cybersecurity Capabilities",
+    "cves": [],
+    "seen_at": "2026-12-15T04:46:56.636938"
+  },
+  "23a592a2017d3714738d11ff84d6f890677f7cf9c9fdd6fcc2cd5959ac6b431a": {
+    "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
+    "cves": [],
+    "seen_at": "2026-12-15T04:46:58.898975"
+  },
+  "ce683ec1052f51b9f93d84835e7219a19a4532d348500ed098fba6d7a74d0f39": {
+    "title": "Booba Project: A New Extortion Group Targeting Healthcare",
+    "cves": [],
+    "seen_at": "2026-12-15T04:46:58.941878"
+  },
+  "712bba8d9a3cabb53d815331b5c59223e68e919321b4454a05794b0a10602404": {
+    "title": "ZeroDay.Cloud 2026 Results: $810,000 Awarded Across 12 Confirmed Zero-Days",
+    "cves": [],
+    "seen_at": "2026-12-15T04:46:59.612672"
+  },
+  "1c8c508d119121986ee44fb0bad5e841a2782155c22ca0fedacb414673e2410f": {
+    "title": "ISC Stormcast For Tuesday, December 15th, 2026 https://isc.sans.edu/podcastdetail/10218, (Tue, Dec 15th)",
+    "cves": [],
+    "seen_at": "2026-12-15T04:46:59.934755"
+  },
+  "eace73999672e2272656799a35211040a8eb4fbc3c60322435047b0b3f58994e": {
+    "title": "NIC Inventory Model: Vulnerability Data that Keeps Pace with Changing Networks",
+    "cves": [],
+    "seen_at": "2026-12-15T04:47:00.147786"
   }
 }
