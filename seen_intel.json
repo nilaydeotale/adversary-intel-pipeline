@@ -12291,5 +12291,387 @@
     "title": "NIC Inventory Model: Vulnerability Data that Keeps Pace with Changing Networks",
     "cves": [],
     "seen_at": "2026-12-15T04:47:00.147786"
+  },
+  "a5385406f2e8bfdc753c5cd6edd388473ca89012eec86332f2047dc53a5dcfde": {
+    "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+    "cves": [],
+    "seen_at": "2026-12-16T00:57:42.101994"
+  },
+  "aeef55aee6384cef906706a2ab6b391e8e7b95c4e6c06f8d0584378fbc80d418": {
+    "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
+    "cves": [],
+    "seen_at": "2026-12-16T00:57:42.110460"
+  },
+  "6bdcf52eb8b2f9dd1cb71368d5a25271fc483b678d8190e0829e5dae47c9f078": {
+    "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
+    "cves": [],
+    "seen_at": "2026-12-16T00:57:42.118846"
+  },
+  "7060177f649907b45089c3469ae58cedb4491e0122b8e4b517019a166b1ed5c9": {
+    "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
+    "cves": [],
+    "seen_at": "2026-12-16T00:57:42.127097"
+  },
+  "ccdef05bba2649c3545b7393138a75e812eeef8aaeb3a2df7b464b572711cdaa": {
+    "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+    "cves": [
+      "CVE-2026-141110"
+    ],
+    "seen_at": "2026-12-16T00:57:42.371734"
+  },
+  "8b4972d28dd20a72195137647fdc5d61e49ef816ba95905ba6acc2dd46daad6a": {
+    "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
+    "cves": [],
+    "seen_at": "2026-12-16T00:57:42.374206"
+  },
+  "7ee5ec5751920aa1c2a28a0dc097f32c29af30a95b559853a93f540985e117dc": {
+    "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "seen_at": "2026-12-16T00:57:42.381503"
+  },
+  "8fb9d15e4b27e0f6afa14ac823ff1b676a8686fe7f21d84914d9929c980b33a3": {
+    "title": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
+    "cves": [],
+    "seen_at": "2026-12-16T00:57:42.389767"
+  },
+  "e8a30678f0dbd4d5ef3899080eb14d3187fe9e4ebe87ceada6beb924060dc3bd": {
+    "title": "Border Patrol Agent Charged With Murder in Alex Pretti\u2019s Killing",
+    "cves": [],
+    "seen_at": "2026-12-16T00:57:43.030592"
+  },
+  "c8584f12696687bafcc9dd5708efcf41280f77badf7200c42661385ac9888b0d": {
+    "title": "Kash Patel Can Thank Democrats If Congress Renews the FBI\u2019s Warrantless Spying",
+    "cves": [],
+    "seen_at": "2026-12-16T00:57:43.038887"
+  },
+  "96ce37004b37c864d2c222623b32681324208b11b8b94a64d1599cc3b3135ad0": {
+    "title": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem",
+    "cves": [],
+    "seen_at": "2026-12-16T00:57:43.380672"
+  },
+  "e90e8af028614ecb0df7fdf86e5a66a792cde1baa82b2a8257dd50f4653f9a77": {
+    "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
+    "cves": [],
+    "seen_at": "2026-12-16T00:57:43.388692"
+  },
+  "9d11bdc879eafd22e76af01a10728a1672c7de42daec4937e9755f015e0c22cb": {
+    "title": "'SoftSeal' Flaw Let Hackers Spoof 100+ Brands via Microsoft 365",
+    "cves": [],
+    "seen_at": "2026-12-16T00:57:43.396427"
+  },
+  "ca33f0a02dca00591000f26a19e45115c14c64f2494decc9e0fc2f3e55d2e7fb": {
+    "title": "Self-Spreading NemesIIS Worm Targeting Vulnerable Servers",
+    "cves": [],
+    "seen_at": "2026-12-16T00:57:43.404328"
+  },
+  "b3851f7e02389b47fcfd9d4e070a8d9baae1689c1bb870bf99519b8b55269a3f": {
+    "title": "Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round",
+    "cves": [],
+    "seen_at": "2026-12-16T00:57:43.540461"
+  },
+  "e34c009e7e9f020a5b982afcbdf3be39575acf5780b480659c7adad471bdc85e": {
+    "title": "Aurascape Raises $55 Million in Series B Funding",
+    "cves": [],
+    "seen_at": "2026-12-16T00:57:43.543126"
+  },
+  "7623688158eacc7feed37065d77612df45afc67d5f5acf9623c817581ba8a8d0": {
+    "title": "Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia\u2019s Woolworths Grocery Stores",
+    "cves": [],
+    "seen_at": "2026-12-16T00:57:43.551726"
+  },
+  "a42ef5b0c630fa74a8c844dab743fb6fd1cdc56304a5600fbc5a8802cf465ed0": {
+    "title": "EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks",
+    "cves": [],
+    "seen_at": "2026-12-16T00:57:43.560163"
+  },
+  "413092ce542fa9f92e066c97b557440bb687ba55e19db7850de9b9b632b6c6cf": {
+    "title": "Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations",
+    "cves": [],
+    "seen_at": "2026-12-16T00:57:43.568758"
+  },
+  "70a271d80250123fc4430dceee8a80a3697cc015abe60277fc46600a8ea63ea5": {
+    "title": "Vulnerability Exploited in Chrome Among 347 Fixed by Apple",
+    "cves": [],
+    "seen_at": "2026-12-16T00:57:43.577066"
+  },
+  "424a24716b03bab83294ef5b6089782e649f3b3e4de0d1424887adc790a10707": {
+    "title": "Webinar Today: Testing and Verifying AI Agents",
+    "cves": [],
+    "seen_at": "2026-12-16T00:57:43.585281"
+  },
+  "2734bf6e92c002299db5c3030f2d77f0c6e4ba44871ee25f74a20e9f90f03c30": {
+    "title": "US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days",
+    "cves": [],
+    "seen_at": "2026-12-16T00:57:43.587690"
+  },
+  "e663fa06439b70e3344757c97be57344e591bb0b1a767fcfbe179c996345ed50": {
+    "title": "Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested",
+    "cves": [],
+    "seen_at": "2026-12-16T00:57:43.596134"
+  },
+  "acaf87fd03287c03fddeea1ac55942ee31713fcc50c05383d7ee38989272113e": {
+    "title": "Hacker Conversations: Alon Noy \u2013 Growing Generations of Hackers for Israel",
+    "cves": [],
+    "seen_at": "2026-12-16T00:57:43.604572"
+  },
+  "0e11f47869d7fbc8360cf00e930a091e80d668a49be73f974e4277d5100fc866": {
+    "title": "AI Recovers Typing from Audio",
+    "cves": [],
+    "seen_at": "2026-12-16T00:57:43.809287"
+  },
+  "4d19bbac8778376eb13a288f1f633464a42585141db5f0127931ac25b1a64b60": {
+    "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+    "cves": [],
+    "seen_at": "2026-12-16T00:57:43.871337"
+  },
+  "c45363707ea465df7b6e2dc9744d880e0b6f47590966b8c22bd6c6cc484b74c9": {
+    "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+    "cves": [],
+    "seen_at": "2026-12-16T00:57:43.879838"
+  },
+  "8d23e6c3b47751ec8a628dcc775f6415bac3ba41632476f367e0871c588af94a": {
+    "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+    "cves": [],
+    "seen_at": "2026-12-16T00:57:43.888131"
+  },
+  "7f031fa074f55b6ca9490d0d000b1141e5ea4d2f45ce4f307ae7532db873566f": {
+    "title": "Trend Micro discloses data breach after NemesIIS attacks",
+    "cves": [],
+    "seen_at": "2026-12-16T00:57:43.896468"
+  },
+  "34d1f8f1ab7f236e796dcdf7117acea4c3c1dbfcaeb1c1e401db28b566b65c03": {
+    "title": "Cloud security: Credentials can be rotated, but trust can't",
+    "cves": [],
+    "seen_at": "2026-12-16T00:57:43.898819"
+  },
+  "8d7b631eb1fceac984bc8f101ff10a3da89103a3616976e469419a5c0d9394f3": {
+    "title": "Woolworths reports $180 million sales loss after cyberattacks",
+    "cves": [],
+    "seen_at": "2026-12-16T00:57:43.907080"
+  },
+  "7f3f775f0a0185f2b77dd00c7060e25055e00b690277638fe4ba9efe2b4d2215": {
+    "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
+    "cves": [],
+    "seen_at": "2026-12-16T00:57:43.915351"
+  },
+  "ef7e833d408a5c21ca4a294ca5e932664cc9747255955645067ee0fb67f99a09": {
+    "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "seen_at": "2026-12-16T00:57:43.922728"
+  },
+  "c9b93b3a25a33814bc8a405bc27cd2096400a73fe4a73cb243a8e41f5e25acfe": {
+    "title": "Microsoft pushes emergency hotpatch for Windows startup issues",
+    "cves": [],
+    "seen_at": "2026-12-16T00:57:43.931011"
+  },
+  "c02ccb7ed9d25b266088eba7abf9e422f2263b238f4cbce4ccf3b90a2cc21b9e": {
+    "title": "Barnes & Noble discloses data breach exposing customer info",
+    "cves": [],
+    "seen_at": "2026-12-16T00:57:43.939518"
+  },
+  "7cfc1280c51afba684a7426664d24410a5a61be6e1824418295b38c3e23c0e74": {
+    "title": "Trend Micro Confirms Partner Portal Leak After NemesIIS Attack",
+    "cves": [],
+    "seen_at": "2026-12-16T00:57:44.447510"
+  },
+  "1ca259907cda7e72846778e9c458f04c374dc46ae6c57430940ac7cc75544194": {
+    "title": "EU Targets IRGC Cyber Unit Over Attacks on Supermarkets and Hydro Plants",
+    "cves": [],
+    "seen_at": "2026-12-16T00:57:44.455943"
+  },
+  "917f0244da42eaf2eed17b123a5d5d2e8ca989707c2d24f908d47a16d513584d": {
+    "title": "ESET identified a self-spreading worm that exploits the NemesIIS vulnerability",
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "seen_at": "2026-12-16T00:57:44.463189"
+  },
+  "882803398263e0b4d91335709dd7b8c43584161a2852651068f3d21bf1161d57": {
+    "title": "New Zealand Police Seize Infrastructure in KAZU Ransomware Investigation",
+    "cves": [],
+    "seen_at": "2026-12-16T00:57:44.468122"
+  },
+  "7770fb87bd9b2e0f13ec99c5cc3dfea23d54364f42c4a17bb81b1ab39d535aa6": {
+    "title": "AI-Assisted Supply Chain Attack Hits Hundreds of Organizations Through DEUTZ Software",
+    "cves": [],
+    "seen_at": "2026-12-16T00:57:44.476516"
+  },
+  "52249dce95b7afbfaab8cc50411291483b1b4146b86fcef40ab7e9f6772c95ba": {
+    "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+    "cves": [],
+    "seen_at": "2026-12-16T00:57:44.770951"
+  },
+  "00a663874fd22ae050a74c45c0b4b75db5dc9f33df9dcfe4c7c7a125e5338c4c": {
+    "title": "ANY.RUN Celebrates Continued G2 Recognition With New Awards",
+    "cves": [],
+    "seen_at": "2026-12-16T00:57:49.885893"
+  },
+  "ed9d472b9506119685dc89bf18342db1add46cb0fe8ffc8b7dde7a65fca6b60b": {
+    "title": "Holiday Phishing 2026: Building SOC Resilience Ahead of Christmas and New Year",
+    "cves": [],
+    "seen_at": "2026-12-16T00:57:49.894337"
+  },
+  "580707b824ffe5e1f5e71c2ce4d7cb6c1e6e5b9030645ce117d88df7e30c8a30": {
+    "title": "How to Build a Threat Actor Profile for Your Organization",
+    "cves": [],
+    "seen_at": "2026-12-16T00:57:50.171629"
+  },
+  "7ee85e0063790d3cb896420d4e365e594c00ed65fcf110fa488a4f913a41ec99": {
+    "title": "How AI Complicates Pattern-Based Detection",
+    "cves": [],
+    "seen_at": "2026-12-16T00:57:50.179754"
+  },
+  "a8c84362237d9efd81328dcb9939f194c061b9988c05064cdece9989e1726a91": {
+    "title": "Siemens Polarion",
+    "cves": [
+      "CVE-2026-103861",
+      "CVE-2026-103862",
+      "CVE-2026-33859",
+      "CVE-2026-33860",
+      "CVE-2026-33861"
+    ],
+    "seen_at": "2026-12-16T00:57:51.873657"
+  },
+  "a8f6f0eccc1201b6b4b0fa91c612d6d40a66de9b1bdc1cbb73789a20a33c8a63": {
+    "title": "Siemens COMOS",
+    "cves": [
+      "CVE-2026-2648",
+      "CVE-2026-4455",
+      "CVE-2026-6305",
+      "CVE-2026-6306",
+      "CVE-2026-6361"
+    ],
+    "seen_at": "2026-12-16T00:57:51.878455"
+  },
+  "4e8d7b8c2d3b50ee5d79232a0bdbf9e92d04b0d2abc163f311292b67a30993c9": {
+    "title": "Siemens WIBU CodeMeter Runtime",
+    "cves": [
+      "CVE-2026-81572",
+      "CVE-2026-81573",
+      "CVE-2026-81574",
+      "CVE-2026-81575",
+      "CVE-2026-81576"
+    ],
+    "seen_at": "2026-12-16T00:57:51.884370"
+  },
+  "c1ed701b40f431771cec09ce3770f34ff82c2ed482c430e692d07b29b42c53f0": {
+    "title": "Schneider Electric PowerLogic Engineering Suite",
+    "cves": [
+      "CVE-2026-132613"
+    ],
+    "seen_at": "2026-12-16T00:57:51.960470"
+  },
+  "64d103e5e3fc132dd24b7c1e4f7ed462ac2aca49322b521d7b9a665e9fb9b8af": {
+    "title": "Siemens SENTRON 7KT PAC1261 Data Manager",
+    "cves": [
+      "CVE-2026-98432"
+    ],
+    "seen_at": "2026-12-16T00:57:51.962145"
+  },
+  "29b90c8579413f318a017989ee414ea71a8610ee264d03745a1534c3d231e8be": {
+    "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+    "cves": [
+      "CVE-2026-123903",
+      "CVE-2026-142119"
+    ],
+    "seen_at": "2026-12-16T00:57:51.962694"
+  },
+  "433b8f0742be8239cb4eff5d595896b388fbee68980967c844d7c7107c5d14c3": {
+    "title": "Siemens SIMATIC S7 PLCs Web Server",
+    "cves": [
+      "CVE-2026-133110",
+      "CVE-2026-135681",
+      "CVE-2026-136204"
+    ],
+    "seen_at": "2026-12-16T00:57:52.026343"
+  },
+  "cfdb48b6b390ce017b7167273a57d36f64e18f510d449e360570e76299aea9bd": {
+    "title": "Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System",
+    "cves": [
+      "CVE-2026-127148"
+    ],
+    "seen_at": "2026-12-16T00:57:52.056731"
+  },
+  "27ab15fdbce0887757d2da8f9e54541abe2d384bd02e7abd88d138abbd8ec69c": {
+    "title": "Schneider Electric Google Brotli Decoder",
+    "cves": [
+      "CVE-2026-111497"
+    ],
+    "seen_at": "2026-12-16T00:57:52.059028"
+  },
+  "c790dfb4578826c09d56802dbde769b7f1d370b95f35a16061d39faa4af86111": {
+    "title": "Siemens SCALANCE LPE9403 and LPE9423",
+    "cves": [
+      "CVE-2026-101197",
+      "CVE-2026-101198"
+    ],
+    "seen_at": "2026-12-16T00:57:52.063302"
+  },
+  "0378d1bb1e779b16cb406b73b22b13fd01114c348c7b0dfde64fb38affb3e61c": {
+    "title": "Siemens debsbom",
+    "cves": [
+      "CVE-2026-137897"
+    ],
+    "seen_at": "2026-12-16T00:57:52.067494"
+  },
+  "9f2198a3d3872984bd0df22460f944ccb72379200a426f98e08eac2422367a60": {
+    "title": "Siemens Tecnomatix Plant Simulation",
+    "cves": [
+      "CVE-2026-121004",
+      "CVE-2026-121005"
+    ],
+    "seen_at": "2026-12-16T00:57:52.071775"
+  },
+  "baddcfb5d9f90dfe86b031d028022ad5857bd6f4979f137b81d2676558bc41d6": {
+    "title": "Siemens Building X Access for Android/iOS",
+    "cves": [
+      "CVE-2026-101194",
+      "CVE-2026-101199"
+    ],
+    "seen_at": "2026-12-16T00:57:52.076029"
+  },
+  "45c7de4f1c01e1a45e2be6f2619b07d5a4d1dd302b265ee7b575172f850b63ac": {
+    "title": "Advance Care IP Nurse Call System",
+    "cves": [
+      "CVE-2026-146700"
+    ],
+    "seen_at": "2026-12-16T00:57:52.099193"
+  },
+  "162365b3b59ae434ecf1eed5a8fc6b2318ebe88b00a04a08db895b1270c1757c": {
+    "title": "Siemens SIMATIC S7 PLCs Web Server",
+    "cves": [
+      "CVE-2026-64978",
+      "CVE-2026-64979"
+    ],
+    "seen_at": "2026-12-16T00:57:52.114809"
+  },
+  "abfd269926b85b997421dab8b0f3ec91667f8fd04c23f4bce74364fea1b5e0f6": {
+    "title": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
+    "cves": [],
+    "seen_at": "2026-12-16T00:57:55.078935"
+  },
+  "03071b80ac02ddc228b5e9b008e23b1068d1b50b0b5352d80a0db04a9503baa0": {
+    "title": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
+    "cves": [],
+    "seen_at": "2026-12-16T00:57:55.285945"
+  },
+  "bb25b127e1355660f3ce599d1252c1a61b2e24fde792faa3c125c6e18e80fed0": {
+    "title": "NemesIIS Aftermath: What Attackers Ran on 6,000 IIS Servers, Seen Without an Agent",
+    "cves": [],
+    "seen_at": "2026-12-16T00:57:56.040164"
+  },
+  "3d50e53b8bc76a4f6f17bab128ebb64b923c5e7f8911bb4d8097cad34201ce06": {
+    "title": "Who Can Pull the Plug on December 24&#x3f;, (Wed, Dec 16th)",
+    "cves": [],
+    "seen_at": "2026-12-16T00:57:56.544357"
+  },
+  "9b6b0cf5965005040d469a774fa021eae3f52b9b74b63efa2221d40ec6d90728": {
+    "title": "Apple Patches December 2026, (Tue, Dec 15th)",
+    "cves": [],
+    "seen_at": "2026-12-16T00:57:56.552688"
   }
 }
