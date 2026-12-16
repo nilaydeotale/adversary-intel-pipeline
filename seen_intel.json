@@ -12804,5 +12804,223 @@
     "title": "ISC Stormcast For Wednesday, December 16th, 2026 https://isc.sans.edu/podcastdetail/10220, (Wed, Dec 16th)",
     "cves": [],
     "seen_at": "2026-12-16T12:14:06.290445"
+  },
+  "135fd7f0eeb301b76af2a37eec9b535d92404aa43458bd6e9087ddca0fc23565": {
+    "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+    "cves": [
+      "CVE-2026-145930"
+    ],
+    "seen_at": "2026-12-16T21:35:26.637521"
+  },
+  "c7048363c3a968970455d29b33493128f686f1d829559c38e8d08461b33e40af": {
+    "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+    "cves": [
+      "CVE-2026-131524"
+    ],
+    "seen_at": "2026-12-16T21:35:27.207383"
+  },
+  "8fd4986bdb6a26f922e143b0d7327416d312f6f5cc9f388435ae95afc7509872": {
+    "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+    "cves": [],
+    "seen_at": "2026-12-16T21:35:27.210005"
+  },
+  "d594269b6448fb257608c1fe29c52476773fc7cea3e0d179cac6e2a315a11451": {
+    "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+    "cves": [],
+    "seen_at": "2026-12-16T21:35:27.218860"
+  },
+  "ab7538da314c95259b210bad45502f507e97564ac86195d61d648c4cbee672ef": {
+    "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
+    "cves": [],
+    "seen_at": "2026-12-16T21:35:27.227757"
+  },
+  "31b8f8935c3ffbf4d3cc8739b15f4aa9ee9ee6b1e3eb6ff16ef75d2eb5a05461": {
+    "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
+    "cves": [],
+    "seen_at": "2026-12-16T21:35:27.236626"
+  },
+  "fd4558b2b1b81fb0984bf27124d391870bf21f92cdbd56dc9d22b16afa532863": {
+    "title": "Rebuild the planet",
+    "cves": [],
+    "seen_at": "2026-12-16T21:35:27.245033"
+  },
+  "25dff5ff1699b0a2695ba61358cc5a9a89f1f1f2bcf312a043ba35ac50173c2c": {
+    "title": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
+    "cves": [],
+    "seen_at": "2026-12-16T21:35:28.173753"
+  },
+  "9798a89536413b104e653bced5a3788bbdcecd599fadbedab0b57dbfed9d15f1": {
+    "title": "'Operation Fake Badge' Targets Israelis for Remote System Takeover",
+    "cves": [],
+    "seen_at": "2026-12-16T21:35:28.182351"
+  },
+  "c550a402019d352d5910fc40361bc01678136c058e2dd0521395b5c2af3ae983": {
+    "title": "Privacy Is Hard. NIST Updates Framework to Make It Easier",
+    "cves": [],
+    "seen_at": "2026-12-16T21:35:28.188966"
+  },
+  "a634ee5f01b9ee13c258377b9fa18f8899824c72f21c9142ed219fb8fc9cb273": {
+    "title": "IBM Resets PQC Timeline, Moves Trust Roots Up",
+    "cves": [],
+    "seen_at": "2026-12-16T21:35:28.197389"
+  },
+  "cd4214bd2106ec4e50e1f9ed02ff1cb9a93e4e8dd7b2afafed8c4f47f68082bf": {
+    "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
+    "cves": [
+      "CVE-2026-142383"
+    ],
+    "seen_at": "2026-12-16T21:35:29.101412"
+  },
+  "73b94d80f07c29f38f8dc1d283f336572bd34fcaedc93317feb001b527eaa48d": {
+    "title": "Oracle Patches 797 Vulnerabilities With December 2026 CSPU",
+    "cves": [],
+    "seen_at": "2026-12-16T21:35:29.105640"
+  },
+  "d901500a7d7c8b1ffaea1b1c97f965a570236f85fc1b00ed0b5581ebcaf8954a": {
+    "title": "$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion",
+    "cves": [],
+    "seen_at": "2026-12-16T21:35:29.114107"
+  },
+  "197a21455a07d0f145aaeaf36628f63c2f2dad088be5b5a15def8e8cf64b9fd1": {
+    "title": "Trend Micro Hacked via NemesIIS Vulnerability",
+    "cves": [],
+    "seen_at": "2026-12-16T21:35:29.122504"
+  },
+  "e7f949d8ea70b4db37a53bfd0a8d8beb9f019885e6b766f3aca982b3cd55caef": {
+    "title": "Resy dining reservation service taken offline after security incident",
+    "cves": [],
+    "seen_at": "2026-12-16T21:35:29.426970"
+  },
+  "ba5d7da21e23a094be49ebf44a18ff3ee6f4d2c2b718efc44d24d9ec4b33ac71": {
+    "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+    "cves": [],
+    "seen_at": "2026-12-16T21:35:29.435666"
+  },
+  "288680e8b6d60497723ed64a5644de2d8788ebe1a3df4d9bafd79cb92f4eb632": {
+    "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+    "cves": [],
+    "seen_at": "2026-12-16T21:35:29.444244"
+  },
+  "49a984147fc30deb8c4ec6713e8f5a25bf8279a21827d319f1eb68ab921c8ece": {
+    "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+    "cves": [],
+    "seen_at": "2026-12-16T21:35:29.452581"
+  },
+  "da21102d856bb85b958c0e9a6af459b9e17c08128292b9faa60cb4a99af70c56": {
+    "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
+    "cves": [],
+    "seen_at": "2026-12-16T21:35:29.461444"
+  },
+  "12a051df0a2720775fb01131de915cbfb2ac74f4d97bd4b98d615ea0da34b7a1": {
+    "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+    "cves": [],
+    "seen_at": "2026-12-16T21:35:29.462901"
+  },
+  "af94ad8ffad0d7f5afdff9ada4ce040ef4727babfaf46dba0af689595cf7e36a": {
+    "title": "The Real Challenge Isn\u2019t the Deadline; It\u2019s Knowing Your Exposure",
+    "cves": [],
+    "seen_at": "2026-12-16T21:35:29.471412"
+  },
+  "2f5bf40576fb0a2d454935673e6334845a7fb352fc28d4a3355cc726c443828b": {
+    "title": "Webinar: How browser-based attacks bypass traditional security defenses",
+    "cves": [],
+    "seen_at": "2026-12-16T21:35:29.473807"
+  },
+  "c19b4fba60f416d56df60830d71c19fdf2fdb7cad9c1caf81b3210051288601e": {
+    "title": "Germany warns Android users of Keenadu malware infections through device pop-ups",
+    "cves": [],
+    "seen_at": "2026-12-16T21:35:29.935798"
+  },
+  "50f2de0d683aa29de92b309a5581cce6042f13be47646b8e676a610ebb23c3bf": {
+    "title": "Attackers exploit max-severity SAP NetWeaver flaw to forge administrator logins",
+    "cves": [
+      "CVE-2026-120017"
+    ],
+    "seen_at": "2026-12-16T21:35:29.944724"
+  },
+  "f08e93217b931c8f6a85fb33abe8dbd6e486675d919be0a2cfa2fc6c586e28f7": {
+    "title": "How to use evals to make GitHub Copilot more effective",
+    "cves": [],
+    "seen_at": "2026-12-16T21:35:30.245122"
+  },
+  "8e3a049db3b6c266d4df291b971f4aba068874afd6ce031e877e3066ce25de7b": {
+    "title": "HashWhisker: A New Windows RAT with 22 Commands",
+    "cves": [],
+    "seen_at": "2026-12-16T21:35:35.739142"
+  },
+  "0b475fbe953659a39a76f8c92feb08e68a016bf666d1893d1954391ee2b0733c": {
+    "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+    "cves": [
+      "CVE-2022-0342",
+      "CVE-2022-26771",
+      "CVE-2022-32793",
+      "CVE-2023-45648",
+      "CVE-2024-25608",
+      "CVE-2024-3157",
+      "CVE-2024-37152",
+      "CVE-2024-38474",
+      "CVE-2025-29927",
+      "CVE-2025-4123",
+      "CVE-2025-4388",
+      "CVE-2025-4576",
+      "CVE-2025-46337",
+      "CVE-2025-54249",
+      "CVE-2026-120017",
+      "CVE-2026-131524",
+      "CVE-2026-142383",
+      "CVE-2026-145705",
+      "CVE-2026-41225",
+      "CVE-2026-58072",
+      "CVE-2026-58073",
+      "CVE-2026-86934"
+    ],
+    "seen_at": "2026-12-16T21:35:37.466288"
+  },
+  "a0d6811d0ae345f65e7f2aea1122b5185194f8a77d7eaabb5c3494b7f699734a": {
+    "title": "LABScon26 Replay | Cybermaxxing Models: Why Flexing Offensive Muscles Teaches Us How To Defend In The Age Of AI",
+    "cves": [],
+    "seen_at": "2026-12-16T21:35:40.643683"
+  },
+  "de58616dd31b5c505b15c211316d84b6fb0b9e840120248aa32a14f57e713e43": {
+    "title": "Collaborating with Google DeepMind on Gemini Titanium, a frontier cybersecurity model",
+    "cves": [],
+    "seen_at": "2026-12-16T21:35:41.214292"
+  },
+  "8e7b2db37a71e81098c3e5b467d28fd02c521e29b041034180145fa7ab3447ad": {
+    "title": "What NSPM-19 Means for Securing Federal and Critical Infrastructure",
+    "cves": [],
+    "seen_at": "2026-12-16T21:35:41.219317"
+  },
+  "69c9fbb50dad1bf0a90e3af13225b3233547b13c2cb91667917c868c81a5ee17": {
+    "title": "What\u2019s new with Workflows: Governed AI Remediation, Deeper Context, and Full Run Visibility",
+    "cves": [],
+    "seen_at": "2026-12-16T21:35:41.228231"
+  },
+  "e098d1d090bece0369d4d1e7cfd37a38ea25d160fd7dc6899cf0b947e7e007b6": {
+    "title": "Break the Identity Chain: Stop AI-Powered Attacks That Move Across People, Workloads, and AI Agents",
+    "cves": [],
+    "seen_at": "2026-12-16T21:35:41.237175"
+  },
+  "a421f03f6b2656a5c4d43c914238169ad48d107a0fcb52bd0b41b3697f01ceba": {
+    "title": "Thank You, Johannes: Twenty-Five Years of ISC Diaries, (Wed, Dec 16th)",
+    "cves": [],
+    "seen_at": "2026-12-16T21:35:41.677264"
+  },
+  "ae268d96908d8271497260fc4329827f6458f60aa2507b608bef652fbf05df71": {
+    "title": "CVE-2026-131524, Critical RCE Vulnerability in Cisco ASA and FTD",
+    "cves": [
+      "CVE-2026-131524",
+      "CVE-2026-131525",
+      "CVE-2026-131526",
+      "CVE-2026-131527",
+      "CVE-2026-131529",
+      "CVE-2026-131524"
+    ],
+    "seen_at": "2026-12-16T21:35:42.100980"
+  },
+  "b3b7c31500efe38dbba00e8a62b27c2a8a77ad15fb406011ae6fc4b3ed17f498": {
+    "title": "Test AI Systems from msfconsole: Metasploit Meets NVIDIA garak",
+    "cves": [],
+    "seen_at": "2026-12-16T21:35:42.116133"
   }
 }

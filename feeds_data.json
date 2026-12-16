@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-16 12:14 UTC",
+  "updated_utc": "2026-12-16 21:35 UTC",
   "items": [
     {
       "source": "Google Threat Intelligence",
@@ -335,6 +335,28 @@
       "max_epss": 0.97553,
       "mitre": [],
       "detected_utc": "2026-11-02T15:52:46.691962"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+      "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+      "score": 80,
+      "severity": "CRITICAL",
+      "stack_hits": [],
+      "exploit_hits": [
+        "actively exploited",
+        "in the wild",
+        "rce"
+      ],
+      "cves": [
+        "CVE-2026-131524"
+      ],
+      "in_kev": [
+        "CVE-2026-131524"
+      ],
+      "max_epss": 0.0,
+      "mitre": [],
+      "detected_utc": "2026-12-16T21:35:26.661884"
     },
     {
       "source": "The Hacker News",
@@ -834,6 +856,24 @@
       "max_epss": 0.0,
       "mitre": [],
       "detected_utc": "2026-11-02T15:52:44.978832"
+    },
+    {
+      "source": "SecurityWeek",
+      "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
+      "link": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
+      "score": 55,
+      "severity": "CRITICAL",
+      "stack_hits": [],
+      "exploit_hits": [],
+      "cves": [
+        "CVE-2026-142383"
+      ],
+      "in_kev": [
+        "CVE-2026-142383"
+      ],
+      "max_epss": 0.02469,
+      "mitre": [],
+      "detected_utc": "2026-12-16T21:35:28.430868"
     },
     {
       "source": "The Hacker News",
@@ -1417,6 +1457,22 @@
       "max_epss": 0.00353,
       "mitre": [],
       "detected_utc": "2026-11-02T15:52:37.623396"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+      "link": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+      "score": 35,
+      "severity": "MEDIUM",
+      "stack_hits": [
+        "aws"
+      ],
+      "exploit_hits": [],
+      "cves": [],
+      "in_kev": [],
+      "max_epss": 0.0,
+      "mitre": [],
+      "detected_utc": "2026-12-16T21:35:27.218850"
     },
     {
       "source": "BleepingComputer",
@@ -2282,6 +2338,22 @@
       "max_epss": 0.0,
       "mitre": [],
       "detected_utc": "2026-11-02T15:52:46.553531"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+      "score": 25,
+      "severity": "LOW",
+      "stack_hits": [],
+      "exploit_hits": [
+        "actively exploited"
+      ],
+      "cves": [],
+      "in_kev": [],
+      "max_epss": 0.0,
+      "mitre": [],
+      "detected_utc": "2026-12-16T21:35:29.444240"
     },
     {
       "source": "SecurityWeek",
@@ -3535,70 +3607,6 @@
       "max_epss": 0.0,
       "mitre": [],
       "detected_utc": "2026-11-19T10:59:48.603646"
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Ruby Releases Fixes for 7 Regex and String Flaws, Warns 5 Have Proof-of-Concept RCE",
-      "link": "https://thehackernews.com/2026/11/ruby-releases-fixes-for-7-regex-and.html",
-      "score": 25,
-      "severity": "LOW",
-      "stack_hits": [],
-      "exploit_hits": [
-        "rce"
-      ],
-      "cves": [],
-      "in_kev": [],
-      "max_epss": 0.0,
-      "mitre": [],
-      "detected_utc": "2026-11-19T09:58:12.229451"
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Researcher Demonstrates Database RCE Exploits Affecting PostgreSQL, MySQL and Oracle",
-      "link": "https://thehackernews.com/2026/11/researcher-demonstrates-database-rce.html",
-      "score": 25,
-      "severity": "LOW",
-      "stack_hits": [],
-      "exploit_hits": [
-        "rce"
-      ],
-      "cves": [],
-      "in_kev": [],
-      "max_epss": 0.0,
-      "mitre": [],
-      "detected_utc": "2026-11-19T09:58:12.232955"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "NVIDIA investigating Gentlemen ransomware breach claims",
-      "link": "https://www.bleepingcomputer.com/news/security/nvidia-investigating-gentlemen-ransomware-breach-claims/",
-      "score": 25,
-      "severity": "LOW",
-      "stack_hits": [],
-      "exploit_hits": [
-        "ransomware"
-      ],
-      "cves": [],
-      "in_kev": [],
-      "max_epss": 0.0,
-      "mitre": [],
-      "detected_utc": "2026-11-19T09:58:13.871170"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Ukraine, FBI arrest ransomware gang members tied to $40M in ransoms",
-      "link": "https://www.bleepingcomputer.com/news/security/ukraine-fbi-arrest-ransomware-gang-members-tied-to-40m-in-ransoms/",
-      "score": 25,
-      "severity": "LOW",
-      "stack_hits": [],
-      "exploit_hits": [
-        "ransomware"
-      ],
-      "cves": [],
-      "in_kev": [],
-      "max_epss": 0.0,
-      "mitre": [],
-      "detected_utc": "2026-11-18T23:46:40.264018"
     }
   ]
 }
