@@ -12673,5 +12673,136 @@
     "title": "Apple Patches December 2026, (Tue, Dec 15th)",
     "cves": [],
     "seen_at": "2026-12-16T00:57:56.552688"
+  },
+  "9cb1022496f0e25858a9b753ffbe3c3e0a383a1ef3a4ade99368b5a593d77fc1": {
+    "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
+    "cves": [
+      "CVE-2026-151084"
+    ],
+    "seen_at": "2026-12-16T12:13:52.840795"
+  },
+  "f500737f500c261b8ce9349cc8174d74f875d0ed129a81a228a3fd94a40b52dc": {
+    "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+    "cves": [
+      "CVE-2026-120017"
+    ],
+    "seen_at": "2026-12-16T12:13:52.860702"
+  },
+  "a7cb5cf6b6fbf34c7bad934fd694f12edffe00f81d008dfd3cbff7ff2db0066d": {
+    "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
+    "cves": [],
+    "seen_at": "2026-12-16T12:13:52.866062"
+  },
+  "f27a204b599b8a6ea6681ebf8d46ba77be9bce807bffad93f159f1b40dbb7690": {
+    "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
+    "cves": [],
+    "seen_at": "2026-12-16T12:13:52.871167"
+  },
+  "6a650f980cdbc338dbd11ffa608e76e6ac00cc992cff95665f61289d20d86177": {
+    "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
+    "cves": [
+      "CVE-2026-123903"
+    ],
+    "seen_at": "2026-12-16T12:13:52.872907"
+  },
+  "5278fed81919e249e99f953d3104ad93b2f5e3b84c710565dc511963954905be": {
+    "title": "LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny",
+    "cves": [],
+    "seen_at": "2026-12-16T12:13:53.818876"
+  },
+  "f65e1642e5ba964ad5b353856f4479606226c4cc7820b6aaf72690570998fe80": {
+    "title": "Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents",
+    "cves": [],
+    "seen_at": "2026-12-16T12:13:53.923303"
+  },
+  "db40c96bb24ac458f7da7b2254ebe833203b247a94bd803e823efbeb14f16b87": {
+    "title": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
+    "cves": [
+      "CVE-2026-120017"
+    ],
+    "seen_at": "2026-12-16T12:13:53.926801"
+  },
+  "79d7bc7fe699757965131ac0b44f9639fd06210d547f9b39c2dbea4cd0c958a1": {
+    "title": "Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems",
+    "cves": [],
+    "seen_at": "2026-12-16T12:13:53.931965"
+  },
+  "45f06bf95265945318e8bb9869453927abcee99839a01b766a97f29dc36bd15a": {
+    "title": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day",
+    "cves": [],
+    "seen_at": "2026-12-16T12:13:53.937074"
+  },
+  "3e74f03e6134c443376fe51d75c6b2f2ceb0243688be52b50c2f46ac764fd439": {
+    "title": "Critical VMware vCenter Flaw Exploited in AI-Assisted Attack",
+    "cves": [],
+    "seen_at": "2026-12-16T12:13:53.942115"
+  },
+  "8e1d238aca3f9b21f95e211e959dfd0146012b560e62a2e1a3b28437111169e0": {
+    "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+    "cves": [],
+    "seen_at": "2026-12-16T12:13:54.128620"
+  },
+  "1f7ec501ef018d3776fc227828c444ae39862d7067d0679836bdb91deffa6e40": {
+    "title": "Hacking the Law",
+    "cves": [],
+    "seen_at": "2026-12-16T12:13:54.204737"
+  },
+  "6c80ac22fd614a7b7c4be20ca7d78f85e781c365ae91a29ab9f952954eb34937": {
+    "title": "Microsoft fixes Windows Hello issues caused by December updates",
+    "cves": [],
+    "seen_at": "2026-12-16T12:13:54.313200"
+  },
+  "c12dfecdad1a274919e2b5d5879926a840dbdd8396397b00b4401944b4d696c6": {
+    "title": "Allstate blames service disruptions on AI-driven cyberattacks",
+    "cves": [],
+    "seen_at": "2026-12-16T12:13:54.318165"
+  },
+  "2eef5c99f5de88289ad28b7c992f74118f31d50f04335eb6a3fa49cff41c98f7": {
+    "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+    "cves": [],
+    "seen_at": "2026-12-16T12:13:54.323162"
+  },
+  "cdadf54fce3e5695d80721b476546a5fc2d20988abed847391dbaabd5e6ffb85": {
+    "title": "Insurance giant MetLife discloses breach of groups benefits portals",
+    "cves": [],
+    "seen_at": "2026-12-16T12:13:54.328115"
+  },
+  "4d86eb9afa28f32647fe8c7b65603f2d6974fd65a345bb63ec2dff9e2361954b": {
+    "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+    "cves": [],
+    "seen_at": "2026-12-16T12:13:54.332841"
+  },
+  "77c9e648d2e5d0586f40ddd22f61341ae3448d232b2dd433e1839a4be3675a35": {
+    "title": "After Athene and Principal, MetLife Joins the List of Insurers Hit by Cyber Attacks",
+    "cves": [],
+    "seen_at": "2026-12-16T12:13:54.811470"
+  },
+  "ef3a9230844947e9a2a3f6255fc9e512658ff208ac94a86a2777f4f5386c5351": {
+    "title": "U.S. CISA adds ONLYOFFICE Workspace and VMware vCenter Server flaws to its Known Exploited Vulnerabilities catalog",
+    "cves": [
+      "CVE-2026-123903",
+      "CVE-2026-142119"
+    ],
+    "seen_at": "2026-12-16T12:13:54.812419"
+  },
+  "99e909649dac23e6bd6dd2e64cf64896a86598078b2b18536f5befa0e2ef1b9e": {
+    "title": "France adopts NIS2: who controls your security operations?",
+    "cves": [],
+    "seen_at": "2026-12-16T12:13:59.855570"
+  },
+  "99f315b3f6dbb6fc15d8fe825769800023d6523a45ef641cb5014b939a3b993d": {
+    "title": "How to Get More from Your Security Investments with Actionable Threat Intelligence",
+    "cves": [],
+    "seen_at": "2026-12-16T12:14:01.028389"
+  },
+  "9d6e0918e31f9757cdaafb9e6ea5ab9368f0569bb30edbc47179f75caf9c3a59": {
+    "title": "Bridging PR and cyber research with Blake Thompson Heuer",
+    "cves": [],
+    "seen_at": "2026-12-16T12:14:04.345714"
+  },
+  "45fe0e0728f624af5674fcd1d58f8a105b8abc4f8174dbe67813b79edb68abed": {
+    "title": "ISC Stormcast For Wednesday, December 16th, 2026 https://isc.sans.edu/podcastdetail/10220, (Wed, Dec 16th)",
+    "cves": [],
+    "seen_at": "2026-12-16T12:14:06.290445"
   }
 }
