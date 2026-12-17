@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-17 09:30 UTC",
+  "updated_utc": "2026-12-17 16:22 UTC",
   "items": [
     {
       "source": "Google Threat Intelligence",
@@ -2357,6 +2357,22 @@
     },
     {
       "source": "BleepingComputer",
+      "title": "NemesIIS exploitation: From reconnaissance to ransomware",
+      "link": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+      "score": 25,
+      "severity": "LOW",
+      "stack_hits": [],
+      "exploit_hits": [
+        "ransomware"
+      ],
+      "cves": [],
+      "in_kev": [],
+      "max_epss": 0.0,
+      "mitre": [],
+      "detected_utc": "2026-12-17T16:21:54.022678"
+    },
+    {
+      "source": "BleepingComputer",
       "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
       "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
       "score": 25,
@@ -3591,22 +3607,6 @@
       "max_epss": 0.0,
       "mitre": [],
       "detected_utc": "2026-11-19T14:48:42.729079"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Drupal patches critical RCE flaw, warns exploits may surface quickly",
-      "link": "https://www.bleepingcomputer.com/news/security/drupal-patches-critical-rce-flaw-warns-exploits-may-surface-quickly/",
-      "score": 25,
-      "severity": "LOW",
-      "stack_hits": [],
-      "exploit_hits": [
-        "rce"
-      ],
-      "cves": [],
-      "in_kev": [],
-      "max_epss": 0.0,
-      "mitre": [],
-      "detected_utc": "2026-11-19T13:14:48.451005"
     }
   ]
 }

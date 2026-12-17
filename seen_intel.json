@@ -13117,5 +13117,205 @@
     "title": "ISC Stormcast For Thursday, December 17th, 2026 https://isc.sans.edu/podcastdetail/10222, (Thu, Dec 17th)",
     "cves": [],
     "seen_at": "2026-12-17T09:30:11.164556"
+  },
+  "98914dcbb30f48bbff360805562370280d357bddaa143c6ce11dcb8b3cf8c9e7": {
+    "title": "PHP Patches Five Critical Flaws, Including Two Decades-Old Apache Command Execution Bugs",
+    "cves": [],
+    "seen_at": "2026-12-17T16:21:49.339201"
+  },
+  "7187bfe22acf3e11582b5cccb9302ae6a20d00da7d2f5cd9f3c98eba797aad72": {
+    "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+    "cves": [],
+    "seen_at": "2026-12-17T16:21:49.347795"
+  },
+  "3409305126a1c162b2cc098388e87488669a74e890636ab4a0da00ad3f12bbf6": {
+    "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
+    "cves": [],
+    "seen_at": "2026-12-17T16:21:49.356459"
+  },
+  "5504f8e48cacf1625f5c10515d59f7d6b119de9a2ce68818934abfd61dbe7bad": {
+    "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
+    "cves": [],
+    "seen_at": "2026-12-17T16:21:49.365078"
+  },
+  "b5726dfd17b036b23b5b6ea297540e462d0e3f1def0e86e39bbe8a3c8b5865a7": {
+    "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
+    "cves": [],
+    "seen_at": "2026-12-17T16:21:49.373667"
+  },
+  "d9e7b745fdb524f06f06dde102082677a789b1f37c6fdd07b88b5c87678e22b2": {
+    "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
+    "cves": [],
+    "seen_at": "2026-12-17T16:21:49.381169"
+  },
+  "cc69e3194b3329b1d6d4449e9a86799babffbf816a5cc50adba4e39ed610ef59": {
+    "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
+    "cves": [],
+    "seen_at": "2026-12-17T16:21:49.387508"
+  },
+  "05a237a22b45f4d72255ebc0a44991cb09a8ea727afd4ce09433971974312c3c": {
+    "title": "A Zero-Click Spyware Attack Could Use Friend Requests to Hack Your WeChat",
+    "cves": [],
+    "seen_at": "2026-12-17T16:21:52.125636"
+  },
+  "a02ee3b3ffbe196aba40f37c7f310bbee02002b2e355fbc39e8c4bee2d838d15": {
+    "title": "Redis Development Systems Hacked, Customer Data Exposed",
+    "cves": [],
+    "seen_at": "2026-12-17T16:21:53.537820"
+  },
+  "f78140e3552f1ca8d519bcd615735b9a305898c9dcda4797d15ed8c19f796039": {
+    "title": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
+    "cves": [],
+    "seen_at": "2026-12-17T16:21:53.545964"
+  },
+  "2cdcf5a6d1b25e4b23e85baefa6562a3f83d3133973ed4ce2988f37bf4c13ba1": {
+    "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
+    "cves": [
+      "CVE-2026-145705"
+    ],
+    "seen_at": "2026-12-17T16:21:53.552664"
+  },
+  "51133b62885b1f696d10eddd0d1f90049544b3ffb7b33b6860b62bf07af381ec": {
+    "title": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
+    "cves": [],
+    "seen_at": "2026-12-17T16:21:53.556060"
+  },
+  "7184d8ea3d0cffb7f28c0668f260bc22617564ba18243da1ee95e009e852a90e": {
+    "title": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks",
+    "cves": [
+      "CVE-2026-131524"
+    ],
+    "seen_at": "2026-12-17T16:21:53.564105"
+  },
+  "d84784b861bb165fd0c2026cf509e5ce151232552441b3b5ce0ac3a584c56380": {
+    "title": "New Cryptanalytic Results Against ECC",
+    "cves": [],
+    "seen_at": "2026-12-17T16:21:53.795653"
+  },
+  "4dcd130babec5af90f5ca552c9ebe97107b83b89686642f04a1df013a38fb7f4": {
+    "title": "FTC seeks $1 billion Google settlement over children\u2019s Gemini privacy",
+    "cves": [],
+    "seen_at": "2026-12-17T16:21:54.014227"
+  },
+  "74ddcfb7b274ad99293efc9ecc88bc18859888ef8c16cea90747d68884cf0c01": {
+    "title": "NemesIIS exploitation: From reconnaissance to ransomware",
+    "cves": [],
+    "seen_at": "2026-12-17T16:21:54.022691"
+  },
+  "bcfd0a15806f221373c78f343443bb958bffe82a1e560a1b22e9a0f96ea769a2": {
+    "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+    "cves": [],
+    "seen_at": "2026-12-17T16:21:54.031038"
+  },
+  "f94b6f67edb7ccb1c80a4560a0a42134f983b094a839a23f323d664910cec10a": {
+    "title": "TikTok fined $2 bilion in Europe over addictive design",
+    "cves": [],
+    "seen_at": "2026-12-17T16:21:54.039478"
+  },
+  "446742e0178a87d4069ca8b3b4cf97eb68956a420fdd97abb0262a29777cda47": {
+    "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
+    "cves": [],
+    "seen_at": "2026-12-17T16:21:54.047873"
+  },
+  "0513193f93f38d26e8292e684aa98aea17353c2d6dab23a13d3eac374f05e056": {
+    "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+    "cves": [],
+    "seen_at": "2026-12-17T16:21:54.056293"
+  },
+  "d1b7b52dd7e7bb2149a76e50a65288359b13c6542f9605fd9d2903d9cab5dbc4": {
+    "title": "New GhostBroker Android malware uses 133 exploits to root devices",
+    "cves": [],
+    "seen_at": "2026-12-17T16:21:54.064741"
+  },
+  "4f096cee41b76989320b92de1520307a00891efa777f63b7bd535b54de5ba6b1": {
+    "title": "Poland\u2019s Energy Sector Faces Another Cyberattack, One Year After DynoWiper",
+    "cves": [],
+    "seen_at": "2026-12-17T16:21:54.779090"
+  },
+  "ffd7cab1f2bde20ec583d910729d1b2fb7afe9adc61923b7fb16aac0144060a6": {
+    "title": "What damage can you do with response header injection?",
+    "cves": [],
+    "seen_at": "2026-12-17T16:21:55.516721"
+  },
+  "3234076a895199f2349472f060a25e069c223f84ea5927dcc401441c2dd09936": {
+    "title": "Apple macOS Managed App Distribution persisted installation recovery authorization bypass vulnerability",
+    "cves": [],
+    "seen_at": "2026-12-17T16:21:55.525552"
+  },
+  "554a9adfcf8ae821c3326fc2b4204fdefa6036e3e6696b2e3d49b8f2a9e0feca": {
+    "title": "Econolite Cobalt asc3app Linux::USBMgmtMenu privilege escalation vulnerability",
+    "cves": [],
+    "seen_at": "2026-12-17T16:21:55.534289"
+  },
+  "31d51d781971aab50e3bc0a255dd0e3085f1c18980204ec9a848f58fc3c5c20e": {
+    "title": "Econolite Cobalt asc3app IsLocalhostCheck authorization bypass vulnerability",
+    "cves": [],
+    "seen_at": "2026-12-17T16:21:55.542943"
+  },
+  "04fd84a5412ea11e5a40ef3712a54b6f423f37f58276b050350afa5ccced3d09": {
+    "title": "NemesIIS Attacks: EtherSnake Backdoor Can Survive Patching on Microsoft IIS Servers",
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "seen_at": "2026-12-17T16:22:08.349937"
+  },
+  "8c069de9ed52c9883326043aef4371c69a24f2793c8f313b266a4e0f2950fd08": {
+    "title": "CTEM is Only as Good as the Intelligence Behind it",
+    "cves": [],
+    "seen_at": "2026-12-17T16:22:08.709343"
+  },
+  "13317ec11b2689fceaa58f1cac3345602cd5aeaa057ce5fe6d11c5d0710eb630": {
+    "title": "Crebri Technologies ERP",
+    "cves": [
+      "CVE-2026-147536"
+    ],
+    "seen_at": "2026-12-17T16:22:10.514505"
+  },
+  "7f18887c8e38f3285c3e19102fee6ba904c8b35f3a4b73f4b5294bd95002907e": {
+    "title": "OFFIS DCMTK",
+    "cves": [
+      "CVE-2026-125131",
+      "CVE-2026-44031"
+    ],
+    "seen_at": "2026-12-17T16:22:10.520618"
+  },
+  "c30d94c0e6d9304258719a1a76ddbbe102e3c05ee310097622deff8c0639e8c0": {
+    "title": "Oxford Instruments Imaris Viewer",
+    "cves": [
+      "CVE-2026-1234",
+      "CVE-2026-12345"
+    ],
+    "seen_at": "2026-12-17T16:22:10.761390"
+  },
+  "ecb5ea777fba748349847e026757d1e6c6228006e85e5856feb4f7663832b7b0": {
+    "title": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins &#x5b;Guest Diary&#x5d;, (Thu, Dec 17th)",
+    "cves": [],
+    "seen_at": "2026-12-17T16:22:14.857094"
+  },
+  "67d1fe499c8be5b1db6f7524e4d658d195c8d114618269ee359eb7e714a69d08": {
+    "title": "Outpacing a Zero-Day Outbreak: How Continuous Red Teaming Contained the NemesIIS Threat",
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "seen_at": "2026-12-17T16:22:15.221034"
+  },
+  "b6a06b46081130de386f0a1765466e3bb95d85b4118ba835ca608e6c8149c3fe": {
+    "title": "Your 2027 Security Priorities: A Plan for the First 90 Days",
+    "cves": [],
+    "seen_at": "2026-12-17T16:22:15.223661"
+  },
+  "009763505d317d4861df62eea65e74bde60dce19c90e8a6781c1d00d36df682f": {
+    "title": "Four Roads to Root: Local Privilege Escalation in Zimbra (Part 4)",
+    "cves": [
+      "CVE-2026-50056",
+      "CVE-2026-50057",
+      "CVE-2026-73571",
+      "CVE-2026-93640",
+      "CVE-2026-93643",
+      "CVE-2026-93645",
+      "CVE-2026-93647",
+      "CVE-2026-73571"
+    ],
+    "seen_at": "2026-12-17T16:22:15.231719"
   }
 }
