@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-16 21:35 UTC",
+  "updated_utc": "2026-12-17 02:07 UTC",
   "items": [
     {
       "source": "Google Threat Intelligence",
@@ -1457,6 +1457,22 @@
       "max_epss": 0.00353,
       "mitre": [],
       "detected_utc": "2026-11-02T15:52:37.623396"
+    },
+    {
+      "source": "Unit 42 (Palo Alto)",
+      "title": "The Future of OAuth Threats",
+      "link": "https://unit42.paloaltonetworks.com/future-of-oauth-threats/",
+      "score": 35,
+      "severity": "MEDIUM",
+      "stack_hits": [
+        "oauth"
+      ],
+      "exploit_hits": [],
+      "cves": [],
+      "in_kev": [],
+      "max_epss": 0.0,
+      "mitre": [],
+      "detected_utc": "2026-12-17T02:07:18.156855"
     },
     {
       "source": "The Hacker News",
@@ -3591,22 +3607,6 @@
       "max_epss": 0.0,
       "mitre": [],
       "detected_utc": "2026-11-19T13:14:48.451005"
-    },
-    {
-      "source": "The Hacker News",
-      "title": "CISA Warns of 4 Exploited Flaws Linked to Ransomware, Cryptomining, and LLMjacking Attacks",
-      "link": "https://thehackernews.com/2026/11/cisa-warns-of-4-exploited-flaws-linked.html",
-      "score": 25,
-      "severity": "LOW",
-      "stack_hits": [],
-      "exploit_hits": [
-        "ransomware"
-      ],
-      "cves": [],
-      "in_kev": [],
-      "max_epss": 0.0,
-      "mitre": [],
-      "detected_utc": "2026-11-19T10:59:48.603646"
     }
   ]
 }

@@ -13022,5 +13022,44 @@
     "title": "Test AI Systems from msfconsole: Metasploit Meets NVIDIA garak",
     "cves": [],
     "seen_at": "2026-12-16T21:35:42.116133"
+  },
+  "cf29145bf276d259f815c56ae32e1bf63da5e32dfa0e5471d634a112c567f04d": {
+    "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
+    "cves": [],
+    "seen_at": "2026-12-17T02:07:05.293685"
+  },
+  "499b4803d7dbe12a7e9f016c15815fbfec27e4e4f363736b7c334118c927eab5": {
+    "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+    "cves": [],
+    "seen_at": "2026-12-17T02:07:05.849427"
+  },
+  "de32152abf24672a8fa6c69add34ee8b0e4218c525d26f029c5cc5aeed2a6186": {
+    "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+    "cves": [],
+    "seen_at": "2026-12-17T02:07:05.858161"
+  },
+  "948311c9bf04f3ac15a2e5dd4a373f04d6fba6d79cb082bd020b62cd7a176637": {
+    "title": "Hostelworld data breach exposes guest bookings, contact details",
+    "cves": [],
+    "seen_at": "2026-12-17T02:07:05.866753"
+  },
+  "89e934e4732847e4bf467105176298301e91abf4bfda19ff96c782ee07cad7b2": {
+    "title": "AI-powered attack reportedly breached US Justice Department exploiting NemesIIS flaw",
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "seen_at": "2026-12-17T02:07:06.588077"
+  },
+  "0f5324342b9da666bf250057aad8a982dad16851f86e917b83280ffeef81acab": {
+    "title": "Meet Your NemesIIS (CVE-2026-142748): Resolving the Microsoft IIS Vulnerability",
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "seen_at": "2026-12-17T02:07:13.258541"
+  },
+  "9380bf95eb11e1dc38b163919e906ed8f9657e997e45d20fc0548f4da102449b": {
+    "title": "The Future of OAuth Threats",
+    "cves": [],
+    "seen_at": "2026-12-17T02:07:18.156861"
   }
 }
