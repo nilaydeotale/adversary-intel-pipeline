@@ -13061,5 +13061,61 @@
     "title": "The Future of OAuth Threats",
     "cves": [],
     "seen_at": "2026-12-17T02:07:18.156861"
+  },
+  "6617ee066ddda8ef0a036c3fd33391c00dc32a01b9297b880f87677ac527f436": {
+    "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
+    "cves": [],
+    "seen_at": "2026-12-17T09:27:42.789231"
+  },
+  "41cad9aac4cb33c92c47563a3bb7a38343e665981eb8c7267bef1bcb33928dfb": {
+    "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+    "cves": [],
+    "seen_at": "2026-12-17T09:27:42.790914"
+  },
+  "f12537406e839232167d8cfde497af4c1e7ab336393fb963d3f0fa6b18b4888f": {
+    "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
+    "cves": [],
+    "seen_at": "2026-12-17T09:27:42.797471"
+  },
+  "97e4cf81fa582f54f3fedf0996a136e89e3c3a8eda0cfb8ee2062aa9439669bd": {
+    "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+    "cves": [],
+    "seen_at": "2026-12-17T09:27:42.803659"
+  },
+  "ef1f930a2925c7852eacad12a6a6261195eff59c204647f7ac64428b247c371a": {
+    "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+    "cves": [],
+    "seen_at": "2026-12-17T09:27:42.807449"
+  },
+  "011fc99709900c6b78a923dda658ade43b8eab1c353e2a9acd90bde5c9381f68": {
+    "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+    "cves": [
+      "CVE-2026-142383"
+    ],
+    "seen_at": "2026-12-17T09:27:42.813439"
+  },
+  "6b60b30d42fd2347b1e04fe39d1654f412ec503de8326619cd4be6d6299367c5": {
+    "title": "UAE, Saudi Institutions Targeted by Hackers for Hire",
+    "cves": [],
+    "seen_at": "2026-12-17T09:27:44.678063"
+  },
+  "0008dcd7b610f5dcf4407363b2c465b6b20a2752099489eaef4a864a098fb565": {
+    "title": "Irregular Bags $200 Million at $1.5 Billion Valuation",
+    "cves": [],
+    "seen_at": "2026-12-17T09:27:44.743615"
+  },
+  "b9da448449e4b1d5c9b61b5817e4ebc9f9da9659fde913fcaf632586278c6507": {
+    "title": "U.S. CISA adds a record-breaking 22 vulnerabilities to its Known Exploited Vulnerabilities catalog",
+    "cves": [
+      "CVE-2022-0342",
+      "CVE-2022-26771",
+      "CVE-2022-32793"
+    ],
+    "seen_at": "2026-12-17T09:27:45.617375"
+  },
+  "1cf3e0616a7046fb797d836da5e6fde51d93b11b0d45aa800956efbe692f3c29": {
+    "title": "ISC Stormcast For Thursday, December 17th, 2026 https://isc.sans.edu/podcastdetail/10222, (Thu, Dec 17th)",
+    "cves": [],
+    "seen_at": "2026-12-17T09:30:11.164556"
   }
 }
