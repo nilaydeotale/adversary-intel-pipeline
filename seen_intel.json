@@ -13317,5 +13317,167 @@
       "CVE-2026-73571"
     ],
     "seen_at": "2026-12-17T16:22:15.231719"
+  },
+  "a009d0f333dad159dc0faa2e435ebc10747f553535d15c2d933f2b24bdfccaa4": {
+    "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+    "cves": [],
+    "seen_at": "2026-12-17T20:59:40.119367"
+  },
+  "e6b1c59a66201739635421daf92a4780a8614d2e13a3b18d0029497a172e9fb7": {
+    "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+    "cves": [],
+    "seen_at": "2026-12-17T20:59:40.128691"
+  },
+  "3ff672ea1db8624bfdf8de00272e4eaf813f4bae4d558be963163356bbd9ce84": {
+    "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
+    "cves": [],
+    "seen_at": "2026-12-17T20:59:40.137581"
+  },
+  "285ac6f01abc4ba76e45590afe95db49ca06c761135b2b3b34d1d83195b60be9": {
+    "title": "An American Accused of Hacking Motorola Vanished in a Plane. We Found It\u2014and Him",
+    "cves": [],
+    "seen_at": "2026-12-17T20:59:40.843548"
+  },
+  "9e441ff940bb7658655d98009ec57640661beeae98c24495aee1c9e3bfc93865": {
+    "title": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
+    "cves": [],
+    "seen_at": "2026-12-17T20:59:41.530944"
+  },
+  "95f11f3d8c98073e825cbbcc7725e42c9d36297a863ad80bd5b9f30042fb1432": {
+    "title": "Booking.com warns of third-party breach exposing ID verification data",
+    "cves": [],
+    "seen_at": "2026-12-17T20:59:41.942512"
+  },
+  "24f5eaeb162f54d414882352b291598ea6656161d1795d668d04483667eea024": {
+    "title": "Redis suffers security breach exposing customer database backups",
+    "cves": [],
+    "seen_at": "2026-12-17T20:59:41.944888"
+  },
+  "cce5b3dcdf949ccc151afa536b6acf03cbaadee91fda5c45804a7beeef80da08": {
+    "title": "Germany sends Android device alerts to Keenadu malware victims",
+    "cves": [],
+    "seen_at": "2026-12-17T20:59:41.953637"
+  },
+  "22fe3ff579824474384c2c09697f22e9ef1e546aa0bbe299f8f24eb645a94939": {
+    "title": "PHP fixes two critical RCE flaws in Apache mod_php",
+    "cves": [],
+    "seen_at": "2026-12-17T20:59:41.957725"
+  },
+  "17e7482ae40c69dc1d589aacd0d83e1490cd4d0bbac59f09513a0be1104531c8": {
+    "title": "Inductive Automation Ignition",
+    "cves": [
+      "CVE-2026-146833"
+    ],
+    "seen_at": "2026-12-17T20:59:56.613596"
+  },
+  "b1452237fb7ad1b21b46e05e144b301d9a54632cf6ea718f11058bca860bf0d9": {
+    "title": "Lantronix Inc. EDS5000",
+    "cves": [
+      "CVE-2026-147700"
+    ],
+    "seen_at": "2026-12-17T20:59:56.681435"
+  },
+  "b43b4f4925ee97a97b4605cd713cfbe7fbdcae3281a20a736ba7e4bc85ede6cf": {
+    "title": "DPS Telecom NetGuardian832-G5",
+    "cves": [
+      "CVE-2026-134590",
+      "CVE-2026-134906",
+      "CVE-2026-134911",
+      "CVE-2026-140328",
+      "CVE-2026-140438",
+      "CVE-2026-140439",
+      "CVE-2026-141678",
+      "CVE-2026-144494",
+      "CVE-2026-144495",
+      "CVE-2026-146742",
+      "CVE-2026-146745",
+      "CVE-2026-146852",
+      "CVE-2026-147462",
+      "CVE-2026-147468",
+      "CVE-2026-147469",
+      "CVE-2026-149190"
+    ],
+    "seen_at": "2026-12-17T20:59:56.834387"
+  },
+  "c41febcb3265daf0e47f9022b83efe979137090739cd9898bcfd14a7c6f2acc3": {
+    "title": "Tenda Technology Co. HG15",
+    "cves": [
+      "CVE-2026-134905",
+      "CVE-2026-146410"
+    ],
+    "seen_at": "2026-12-17T20:59:56.961070"
+  },
+  "8d0c5f0ebf3cc306d6143544b43c7f7c01f6b18295ccb86cb0431e728ff1109e": {
+    "title": "Tozed Kangwei ZLT X300 5G CPE Router",
+    "cves": [
+      "CVE-2026-147761"
+    ],
+    "seen_at": "2026-12-17T20:59:56.984044"
+  },
+  "b0a8b59310a8569ca5686cf397700c0754806fff3f13a704e388154941605688": {
+    "title": "Tycon Systems TPDIN-SC48-20",
+    "cves": [
+      "CVE-2026-149932",
+      "CVE-2026-149933",
+      "CVE-2026-149934",
+      "CVE-2026-149935",
+      "CVE-2026-149936",
+      "CVE-2026-149937"
+    ],
+    "seen_at": "2026-12-17T20:59:57.106331"
+  },
+  "321436f7ce5b1ba988360b7612d1c6ef76bb99161a7ccf4914c2aafe1c8c6ceb": {
+    "title": "Netis Systems MW5360",
+    "cves": [
+      "CVE-2026-144285"
+    ],
+    "seen_at": "2026-12-17T20:59:57.130210"
+  },
+  "ad9cbf23698904f7d40db9b2d4380e01aad077c9cb662325faebf2c8e54e00fd": {
+    "title": "LPD-MAX LPD-503",
+    "cves": [
+      "CVE-2026-123793"
+    ],
+    "seen_at": "2026-12-17T20:59:57.153690"
+  },
+  "1469d69a0162d551721be612e917c403133279c53df9c013e4834f35d0df31ed": {
+    "title": "Mitsubishi Electric GX Works3",
+    "cves": [
+      "CVE-2026-128787"
+    ],
+    "seen_at": "2026-12-17T20:59:57.301716"
+  },
+  "6161411422e276652aa7cd52a8f8b0e74127f93e98743304280302771e9e7c5f": {
+    "title": "CISA Malcolm",
+    "cves": [
+      "CVE-2026-140285",
+      "CVE-2026-140286",
+      "CVE-2026-140287",
+      "CVE-2026-140288",
+      "CVE-2026-140296",
+      "CVE-2026-140305",
+      "CVE-2026-140308",
+      "CVE-2026-140309",
+      "CVE-2026-140310",
+      "CVE-2026-140311"
+    ],
+    "seen_at": "2026-12-17T20:59:57.310369"
+  },
+  "ebcb0308ab2dda68a3b483692b370af47bd5c9e7a3286c5278ead6189c1d94bb": {
+    "title": "Siemens SICAM FCM Configurator",
+    "cves": [
+      "CVE-2026-121879"
+    ],
+    "seen_at": "2026-12-17T20:59:57.314555"
+  },
+  "a34595ac7745d525c56842ea63e95ac11fd4503495a9a8dc62e20e91721b755b": {
+    "title": "Pour one out for our incident response friends",
+    "cves": [],
+    "seen_at": "2026-12-17T20:59:59.700229"
+  },
+  "7964cb954cda66f77e7c75e81be854d716f5b0f1c7e7a0ef802ad24e9fa617a3": {
+    "title": "Defending Against a New Generation of AI-Powered Attacks",
+    "cves": [],
+    "seen_at": "2026-12-17T21:00:00.872806"
   }
 }
