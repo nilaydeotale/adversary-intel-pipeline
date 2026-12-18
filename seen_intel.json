@@ -13562,5 +13562,133 @@
     "title": "Meet the Threats that Inform your ISO/IEC 27001 Controls",
     "cves": [],
     "seen_at": "2026-12-18T06:22:07.131024"
+  },
+  "f2e1804f163c4757277dd9a5dd86b1f04b398eebe5e5f9d178361d22fae22ee1": {
+    "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+    "cves": [],
+    "seen_at": "2026-12-18T13:42:58.218385"
+  },
+  "c3d2e9478142d12dbf3278e369b137a37c18217ee59833f16cd0b828b1084a94": {
+    "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+    "cves": [],
+    "seen_at": "2026-12-18T13:42:58.224928"
+  },
+  "9ded3308532f224c4193ae1bec36fa0dab3c96eab75977993cbbedd069f7e570": {
+    "title": "How to Prove Your AI Guardrails Stop Real Attacks",
+    "cves": [],
+    "seen_at": "2026-12-18T13:42:58.231122"
+  },
+  "a0ca70bf9a21d8bb578ca9afa3f51cb93546405f2474692f53334ad811d9877c": {
+    "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+    "cves": [],
+    "seen_at": "2026-12-18T13:42:58.237491"
+  },
+  "db259ee2284254381552052de8c9c9d0074e5297429415e1ee91da94bffd059d": {
+    "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+    "cves": [
+      "CVE-2026-133146"
+    ],
+    "seen_at": "2026-12-18T13:42:58.243800"
+  },
+  "c0458ad7a35bb4320ba1efaae6bf9b5ab9439d0e6849be570dd2318839678c5f": {
+    "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+    "cves": [],
+    "seen_at": "2026-12-18T13:42:58.250250"
+  },
+  "2201c8a4c32aa6fd517d66da0eded5bcf289d2680b3415e49779d2561b5305f5": {
+    "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+    "cves": [],
+    "seen_at": "2026-12-18T13:42:58.256685"
+  },
+  "b5920912509e207850af031656e5a8f7e6260fe58338b1935f6663935a2dabe1": {
+    "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+    "cves": [
+      "CVE-2026-149556"
+    ],
+    "seen_at": "2026-12-18T13:42:58.263171"
+  },
+  "708cec22e2f3510719de952836e5e527729fe29f0b23c121e45fc1e391d1622e": {
+    "title": "Microsoft Security Scan Triggered Major Azure Outage",
+    "cves": [],
+    "seen_at": "2026-12-18T13:43:00.034612"
+  },
+  "e054e75ad4abfb9a6b45eca656b2fa9536918f32784be0f332df58a30b27dd1f": {
+    "title": "Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks",
+    "cves": [],
+    "seen_at": "2026-12-18T13:43:00.036252"
+  },
+  "42638775d54ba37f56f9028b8375c028730644d027d8a8060b946316c3b49ddc": {
+    "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
+    "cves": [],
+    "seen_at": "2026-12-18T13:43:00.040411"
+  },
+  "a8f3a984c91c61873da1a77e2932efac11d673bbafa0b12a4f44747fa460d87e": {
+    "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
+    "cves": [
+      "CVE-2026-154269"
+    ],
+    "seen_at": "2026-12-18T13:43:00.046727"
+  },
+  "684d7e2db07bb98a1b44de147fd307f31977a761ea1f9185b3f58f2b5995ac98": {
+    "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
+    "cves": [
+      "CVE-2026-151754"
+    ],
+    "seen_at": "2026-12-18T13:43:00.052841"
+  },
+  "64f59fa3c45cb213233bf9ccf79635b0c7492e9ed4b55ca8f5e921f1d414c3d8": {
+    "title": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
+    "cves": [],
+    "seen_at": "2026-12-18T13:43:00.059085"
+  },
+  "70b68aa3d7baf91bc750f3e0054dc0292c684387e62eda4fb5fd941099deffe9": {
+    "title": "AI Used to Recover Shredded Documents",
+    "cves": [],
+    "seen_at": "2026-12-18T13:43:00.246618"
+  },
+  "d4a50ac6e713c8409d888d7d608940b6dc6ba13bced59f3f3515093c51fc7c72": {
+    "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+    "cves": [],
+    "seen_at": "2026-12-18T13:43:00.299558"
+  },
+  "d22774a1533ae8c226c88e371cf508fdbb41401ba55a10869434c184872dde54": {
+    "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+    "cves": [],
+    "seen_at": "2026-12-18T13:43:00.306235"
+  },
+  "647136d1c4bc191d78db2b85ce534ed56c8f50a6fb1ddcb57449fbaecd72417f": {
+    "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+    "cves": [],
+    "seen_at": "2026-12-18T13:43:00.312511"
+  },
+  "4cc540072425e109e78e025de4d093e6a7f7e0ddd3f5b85d0ddca6bb7852f9ba": {
+    "title": "1Password links November security breach to fake job interview",
+    "cves": [],
+    "seen_at": "2026-12-18T13:43:00.314161"
+  },
+  "0bd0ef4bbe8cec4842a85f86fe9e00957538619b9b91e1091ca5655a67cee096": {
+    "title": "Commercial spyware vendor Candiru Used Zero-Click Exploit to Target WeChat Android Users",
+    "cves": [],
+    "seen_at": "2026-12-18T13:43:01.100661"
+  },
+  "4b78443d5b49f4d24541da66f073df07444b43a98d50ded52840ca0d9db663c9": {
+    "title": "PHP Fixes 15 Security Flaws, Including Bugs Dating Back More Than 20 Years",
+    "cves": [],
+    "seen_at": "2026-12-18T13:43:01.102370"
+  },
+  "5c25b92283605a152a55264c9c9c15b510922026fc63c822110df054b74ce329": {
+    "title": "Google Faces Record $1 Billion Penalty Over Gemini and Children\u2019s Privacy",
+    "cves": [],
+    "seen_at": "2026-12-18T13:43:01.106867"
+  },
+  "1de0446e889f2defefba40e57e9374d5e0f8d3f5865fc3419fa0e35b6daa1289": {
+    "title": "Hide and Sid: the packer that hides everything except its own name",
+    "cves": [],
+    "seen_at": "2026-12-18T13:43:01.867855"
+  },
+  "27c268c3c49c6dd40500af5c6d329d95f1daa66a5c31e61b3d618792db39c898": {
+    "title": "Lake CTF Quals 2026 \u2013 polygl0tVM \u2013 Writeup",
+    "cves": [],
+    "seen_at": "2026-12-18T13:43:01.874117"
   }
 }
