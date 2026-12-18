@@ -13690,5 +13690,77 @@
     "title": "Lake CTF Quals 2026 \u2013 polygl0tVM \u2013 Writeup",
     "cves": [],
     "seen_at": "2026-12-18T13:43:01.874117"
+  },
+  "95dd0b20194f46c17ece563e48eeaba73a1601ef8137c60ae46ac5c6df87c80e": {
+    "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+    "cves": [],
+    "seen_at": "2026-12-18T18:42:09.785903"
+  },
+  "038499dfa8bae02de57f3d1f419d53ba9574588261f5106a0c41d81a8341edf0": {
+    "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+    "cves": [
+      "CVE-2026-146888"
+    ],
+    "seen_at": "2026-12-18T18:42:09.878524"
+  },
+  "a413beb109658f30c71f8bf85bbca27ec66b96de43838bffc245a3ae90fd2c60": {
+    "title": "Time to Ownership Is Your Largest Hidden Delay in Reducing Risk",
+    "cves": [],
+    "seen_at": "2026-12-18T18:42:12.820082"
+  },
+  "e5f89368dde6d51655bde63c9cf83e205769afb692297e2d86cb07e11a9e495d": {
+    "title": "Amid Increasing Attacks, Small Businesses Need More Government Support",
+    "cves": [],
+    "seen_at": "2026-12-18T18:42:12.827126"
+  },
+  "5d9f0995f368ea2f4ca383d0497754a0b9d26a7abab5551fa223010270be86fb": {
+    "title": "LG \uc870\uc0ac\ub85c \uc778\ud574 \ud55c\uad6d\uc758 \uc0b0\uc5c5 \uc0ac\uc774\ubc84 \ubc29\uc5b4 \uccb4\uacc4\uac00 \uba74\ubc00\ud788 \uac80\ud1a0\ub418\uace0 \uc788\ub2e4",
+    "cves": [],
+    "seen_at": "2026-12-18T18:42:12.833019"
+  },
+  "4746aafc586fb523e56cbc9002762f3f9588bd43adbec4779cbcae38be196cbd": {
+    "title": "In Other News: Deloitte Breach Affects 390k, Google\u2019s Gemini Titanium, Record Crypto Theft",
+    "cves": [],
+    "seen_at": "2026-12-18T18:42:12.965158"
+  },
+  "0ff168057a392b95fd4e28a11b4436acc92bdd3822b24b82e5cd1ef62ff7b94a": {
+    "title": "Fake Job Interview Led to 1Password Data Breach",
+    "cves": [],
+    "seen_at": "2026-12-18T18:42:12.971921"
+  },
+  "be04ca4566aef40378dd9f96b4022684f6260011ddbc743968ac4027219334ff": {
+    "title": "Chatbots Are Your Frontline and Your Biggest Risk",
+    "cves": [],
+    "seen_at": "2026-12-18T18:42:13.429963"
+  },
+  "1220e7b180115c8dbbfaa3cce8cf239df2bca707fd5a4fae596cfdae485fff4d": {
+    "title": "Adding custom CodeQL queries to Code Scanning",
+    "cves": [],
+    "seen_at": "2026-12-18T18:42:14.992257"
+  },
+  "05c169d28e4d648da25f1b22a36a1fb14ab66be9b64b98cba524d86d28546e4c": {
+    "title": "G7 SME Cybersecurity: Fewer Questionnaires, More Defense",
+    "cves": [],
+    "seen_at": "2026-12-18T18:42:18.730298"
+  },
+  "da17395a531f37474a191c927093afd08b6b8582d0fde2839b8a94b29b1e8b01": {
+    "title": "Accelerating the transition to stronger cryptography",
+    "cves": [],
+    "seen_at": "2026-12-18T18:42:24.511916"
+  },
+  "22013598c5a686820cfde4da02c01ca82893feaad18569eac27fd88b0410de01": {
+    "title": "MDASH helps teams strengthen cryptography in source code",
+    "cves": [],
+    "seen_at": "2026-12-18T18:42:24.519002"
+  },
+  "db641231bca5de48e06ba69b9e18ee270bf7a650168727f792671b2a263ac168": {
+    "title": "The Com\u2019s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement",
+    "cves": [],
+    "seen_at": "2026-12-18T18:42:24.747771"
+  },
+  "a491e44280d41e6860870df4e23046f012442ca868a4f05c7b9698a32457341c": {
+    "title": "Metasploit Wrapup: NemesIIS, PHP2Shell, and a plugin to use NVIDIA\u2019s garak scanner straight from Metasploit",
+    "cves": [],
+    "seen_at": "2026-12-18T18:42:26.221101"
   }
 }

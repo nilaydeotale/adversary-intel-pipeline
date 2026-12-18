@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-18 13:43 UTC",
+  "updated_utc": "2026-12-18 18:42 UTC",
   "items": [
     {
       "source": "Google Threat Intelligence",
@@ -1080,6 +1080,24 @@
         "T1621"
       ],
       "detected_utc": "2026-11-17T16:57:33.471615"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+      "score": 40,
+      "severity": "MEDIUM",
+      "stack_hits": [],
+      "exploit_hits": [
+        "rce"
+      ],
+      "cves": [
+        "CVE-2026-146888"
+      ],
+      "in_kev": [],
+      "max_epss": 0.0,
+      "mitre": [],
+      "detected_utc": "2026-12-18T18:42:09.878516"
     },
     {
       "source": "The Hacker News",
@@ -3593,22 +3611,6 @@
       "max_epss": 0.0,
       "mitre": [],
       "detected_utc": "2026-11-19T19:59:21.184108"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Five warning signs of ransomware breach before encryption or data theft",
-      "link": "https://www.bleepingcomputer.com/news/security/five-warning-signs-of-ransomware-breach-before-encryption-or-data-theft/",
-      "score": 25,
-      "severity": "LOW",
-      "stack_hits": [],
-      "exploit_hits": [
-        "ransomware"
-      ],
-      "cves": [],
-      "in_kev": [],
-      "max_epss": 0.0,
-      "mitre": [],
-      "detected_utc": "2026-11-19T15:54:14.038210"
     }
   ]
 }
