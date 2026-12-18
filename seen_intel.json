@@ -13479,5 +13479,34 @@
     "title": "Defending Against a New Generation of AI-Powered Attacks",
     "cves": [],
     "seen_at": "2026-12-17T21:00:00.872806"
+  },
+  "829da446c9d9cab97041165410757379f0ebd8b53267242c89793f2407dd0f68": {
+    "title": "Abbott Suffers 14M+ Data Breach &amp; Class 1 Device Recall",
+    "cves": [],
+    "seen_at": "2026-12-18T00:25:34.466199"
+  },
+  "5fa87694ef777fa6b522750556eb4b3aec50493c8f1d7698c267b14c7b9f04ca": {
+    "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
+    "cves": [],
+    "seen_at": "2026-12-18T00:25:34.472508"
+  },
+  "725230e18955ad800dcd06b0bd22115445a71b79a9f5f348779c7e4a058dd531": {
+    "title": "EU Fines TikTok a Record \u20ac1.91 Billion Over Addictive Design",
+    "cves": [],
+    "seen_at": "2026-12-18T00:25:35.439838"
+  },
+  "2eaa1c91253811c33682267645e950d4ad1b7ef035e70878c0569d25e77574b8": {
+    "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+    "cves": [
+      "CVE-2026-133146",
+      "CVE-2026-151754",
+      "CVE-2026-154269"
+    ],
+    "seen_at": "2026-12-18T00:25:47.682284"
+  },
+  "a264457d03eb9f648f02f8fa4b8319d5b6708fdc76776aa1b6c5f5c5a40ada1a": {
+    "title": "How Project Hyenas found a missing reference in ksmbd",
+    "cves": [],
+    "seen_at": "2026-12-18T00:25:49.871059"
   }
 }
