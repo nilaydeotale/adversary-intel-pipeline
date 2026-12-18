@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-18 00:25 UTC",
+  "updated_utc": "2026-12-18 06:22 UTC",
   "items": [
     {
       "source": "Google Threat Intelligence",
@@ -1080,6 +1080,24 @@
         "T1621"
       ],
       "detected_utc": "2026-11-17T16:57:33.471615"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+      "link": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+      "score": 40,
+      "severity": "MEDIUM",
+      "stack_hits": [],
+      "exploit_hits": [
+        "in the wild"
+      ],
+      "cves": [
+        "CVE-2026-152654"
+      ],
+      "in_kev": [],
+      "max_epss": 0.0,
+      "mitre": [],
+      "detected_utc": "2026-12-18T06:21:52.363142"
     },
     {
       "source": "BleepingComputer",
@@ -3591,22 +3609,6 @@
       "max_epss": 0.0,
       "mitre": [],
       "detected_utc": "2026-11-19T15:54:14.038210"
-    },
-    {
-      "source": "SecurityWeek",
-      "title": "Nvidia Responds to Gentlemen Ransomware Claim",
-      "link": "https://www.securityweek.com/nvidia-responds-to-gentlemen-ransomware-claim/",
-      "score": 25,
-      "severity": "LOW",
-      "stack_hits": [],
-      "exploit_hits": [
-        "ransomware"
-      ],
-      "cves": [],
-      "in_kev": [],
-      "max_epss": 0.0,
-      "mitre": [],
-      "detected_utc": "2026-11-19T14:48:42.729079"
     }
   ]
 }

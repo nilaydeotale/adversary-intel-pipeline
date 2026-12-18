@@ -13508,5 +13508,59 @@
     "title": "How Project Hyenas found a missing reference in ksmbd",
     "cves": [],
     "seen_at": "2026-12-18T00:25:49.871059"
+  },
+  "1be06f87a8b52ff056bb0d269501adba1e3890c79d7ad02f6cf5eff7411d8da3": {
+    "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+    "cves": [
+      "CVE-2026-138442"
+    ],
+    "seen_at": "2026-12-18T06:21:52.301878"
+  },
+  "5a587445a838dc5ebc3f934be3e1b87c038c49ba9bc3cd1bbf3f4a79bab065f9": {
+    "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+    "cves": [
+      "CVE-2026-152654"
+    ],
+    "seen_at": "2026-12-18T06:21:52.363154"
+  },
+  "3f104441dfbd109a4f1741d85e0aef83553779486b1b903aacda9b087244c86d": {
+    "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+    "cves": [
+      "CVE-2026-149556"
+    ],
+    "seen_at": "2026-12-18T06:21:52.417227"
+  },
+  "2fb7f1217582b0f75ffae4b0ea73660f71d880e0b3692bb94c639bffdd9fd6b7": {
+    "title": "U.S. CISA adds Barracuda, Drupal and Ping Identity PingAM flaws to its Known Exploited Vulnerabilities catalog",
+    "cves": [
+      "CVE-2026-133146",
+      "CVE-2026-151754"
+    ],
+    "seen_at": "2026-12-18T06:21:55.845427"
+  },
+  "89acfb8fc175c2d9af3d9aa4b944e98f0839a6d8111c3d4b36dc9768d0d93732": {
+    "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+    "cves": [],
+    "seen_at": "2026-12-18T06:21:56.297012"
+  },
+  "137285c8937b66a59ee354b6c719fd2e2aa68e3baf06f54834eb313c38eb4cea": {
+    "title": "ISC Stormcast For Friday, December 18th, 2026 https://isc.sans.edu/podcastdetail/10224, (Fri, Dec 18th)",
+    "cves": [],
+    "seen_at": "2026-12-18T06:22:06.359127"
+  },
+  "b6472125bb546af8a01fa2a32645ad74cd55689d52b55477175859b1c1ccfc58": {
+    "title": "Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)",
+    "cves": [],
+    "seen_at": "2026-12-18T06:22:06.365701"
+  },
+  "4e4751c55f6f208b4f16a1d670dc0d21d0628ff4c3ab7e0cacf01f8a10bad75b": {
+    "title": "ISO/IEC 27001 Control Mappings",
+    "cves": [],
+    "seen_at": "2026-12-18T06:22:07.124607"
+  },
+  "e86542d8ca50a0106e9b6914b3c988a5546f0b5cdf3f567e15dac36cc48bbe38": {
+    "title": "Meet the Threats that Inform your ISO/IEC 27001 Controls",
+    "cves": [],
+    "seen_at": "2026-12-18T06:22:07.131024"
   }
 }
