@@ -13762,5 +13762,61 @@
     "title": "Metasploit Wrapup: NemesIIS, PHP2Shell, and a plugin to use NVIDIA\u2019s garak scanner straight from Metasploit",
     "cves": [],
     "seen_at": "2026-12-18T18:42:26.221101"
+  },
+  "ee14d6937188d4aca29a6d5854808da83f14869d0d8489ec9f678eeee54e8232": {
+    "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
+    "cves": [],
+    "seen_at": "2026-12-18T22:40:15.311966"
+  },
+  "1e2ea5c216005b93b1fbebc674d9e5e531ca7a97a674af5ab51a86dec0923ef8": {
+    "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
+    "cves": [],
+    "seen_at": "2026-12-18T22:40:15.317005"
+  },
+  "69ef83a72179f8c9d3cf1476524620ea97d0419a8844064a375f560db014a148": {
+    "title": "LG \uc870\uc0ac\ub85c \uc778\ud574 \ud55c\uad6d\uc758 \uc0b0\uc5c5 \uc0ac\uc774\ubc84 \ubc29\uc5b4 \uccb4\uacc4\uac00 \uba74\ubc00\ud788 \uac80\ud1a0\ub418\uace0 \uc788\ub2e4",
+    "cves": [],
+    "seen_at": "2026-12-18T22:40:15.321200"
+  },
+  "a7ab9ecb73dd0612c1298f390b924ad147708f40fe5141880ab9118d9fe61929": {
+    "title": "Friday Squid Blogging: Two Hours of Squid",
+    "cves": [],
+    "seen_at": "2026-12-18T22:40:15.810113"
+  },
+  "1aca6aef3adbaec0087f2520410210ac188fddb37cef295067bd93c5fd7886bb": {
+    "title": "FreshBooks takes accounting platform offline after security threat",
+    "cves": [],
+    "seen_at": "2026-12-18T22:40:15.920444"
+  },
+  "3aabd8105a18b0c643d2f98bae7df586976167b4eadeff9d155f5c98fd87b374": {
+    "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+    "cves": [],
+    "seen_at": "2026-12-18T22:40:15.925633"
+  },
+  "cf02807e29d1c2a53df037b784cb82335cc0f1aaefda936b1bf75881c3e6befd": {
+    "title": "Side-channel attack could leak 1Password vault data to any site",
+    "cves": [],
+    "seen_at": "2026-12-18T22:40:15.930822"
+  },
+  "64480181a6f8505fcdde3c04d90c642fbd80d1308ab7f30dc7636379ff70bfb7": {
+    "title": "Christmas Smart Lights Could Have Exposed 14.7 Million Govee Users to Hackers",
+    "cves": [],
+    "seen_at": "2026-12-18T22:40:16.584823"
+  },
+  "ba66cbd8bb7d1ca0fe53de3cec3dc03a9c33ad45ea6b77f748c9ec63696c6ea3": {
+    "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+    "cves": [
+      "CVE-2026-146857",
+      "CVE-2026-146859",
+      "CVE-2026-146868",
+      "CVE-2026-146879",
+      "CVE-2026-146888",
+      "CVE-2026-152070",
+      "CVE-2026-152079",
+      "CVE-2026-155111",
+      "CVE-2026-155112",
+      "CVE-2026-155117"
+    ],
+    "seen_at": "2026-12-18T22:40:24.883212"
   }
 }
