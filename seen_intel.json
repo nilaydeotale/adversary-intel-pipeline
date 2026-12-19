@@ -13867,5 +13867,20 @@
     "title": "ARTEX, CyberStrikeAI and More: Tracking the Rise of Offensive AI Frameworks",
     "cves": [],
     "seen_at": "2026-12-19T13:56:31.352662"
+  },
+  "c5dfa7b57a74c19ee48cdbc965e2ad04bf99d656f429b950c0d7d5c314874048": {
+    "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+    "cves": [],
+    "seen_at": "2026-12-19T18:12:03.639728"
+  },
+  "d3f2b3f89d4490044d3be6456ebbe79da57254181899723020d4c3f946c45501": {
+    "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+    "cves": [],
+    "seen_at": "2026-12-19T18:12:03.646248"
+  },
+  "c36f0697432ba38703805b83ec0ee20c9c35b05e91a08bd97258f0a0647ae230": {
+    "title": "Russian hacker sentenced to 100 months for attacks on US and European energy infrastructure",
+    "cves": [],
+    "seen_at": "2026-12-19T18:12:03.913067"
   }
 }
