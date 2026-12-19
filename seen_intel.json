@@ -13823,5 +13823,15 @@
     "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
     "cves": [],
     "seen_at": "2026-12-19T01:56:55.845092"
+  },
+  "45fc9f9ccb25071d0b9ee443cdd8a216d3ab20e8931f6f378bf0063e7d39216d": {
+    "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+    "cves": [],
+    "seen_at": "2026-12-19T07:43:05.458050"
+  },
+  "b1f9409c0b89ef8aea903c737de2456df355c8b41632dac5a489d87947b889d0": {
+    "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+    "cves": [],
+    "seen_at": "2026-12-19T07:43:05.467695"
   }
 }
