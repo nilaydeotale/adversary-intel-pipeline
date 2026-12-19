@@ -13833,5 +13833,39 @@
     "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
     "cves": [],
     "seen_at": "2026-12-19T07:43:05.467695"
+  },
+  "1da03597d85881ab7ce455b364007f19016c8d0c0b0b9a6bae00d3009b26e2f0": {
+    "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+    "cves": [],
+    "seen_at": "2026-12-19T13:56:28.440426"
+  },
+  "bcdf0c9252a4b38f226e4ba7b3fecd2f9e59d477cc80877ba5e78e9edc1b62d6": {
+    "title": "Celebrities Aren\u2019t the Worst Part of the Border Control Data Exposures",
+    "cves": [],
+    "seen_at": "2026-12-19T13:56:29.471918"
+  },
+  "e288c07410c51b3c4ebc7a328c25dfa7131f6e4b80f8dffd0337d7d8ba34a001": {
+    "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+    "cves": [],
+    "seen_at": "2026-12-19T13:56:30.080627"
+  },
+  "7eda316c48d3e67f405ba52475f760a41975c214264d987ad82705ff7a835607": {
+    "title": "Russian Jailed in US for Role in ICS Hacking Spree",
+    "cves": [],
+    "seen_at": "2026-12-19T13:56:30.082083"
+  },
+  "e591fc6e6773fa22fb39c486a52912dbe2f743a29a8b6d5ffca7dd3558607dd2": {
+    "title": "U.S. CISA adds Acronis and Mitel flaws to its Known Exploited Vulnerabilities catalog",
+    "cves": [
+      "CVE-2026-146857",
+      "CVE-2026-146859",
+      "CVE-2026-146868"
+    ],
+    "seen_at": "2026-12-19T13:56:31.343230"
+  },
+  "345dfa00e8cd844c7c1d0d36070b22d64a7f6ba0880d12934dc374605fb9754b": {
+    "title": "ARTEX, CyberStrikeAI and More: Tracking the Rise of Offensive AI Frameworks",
+    "cves": [],
+    "seen_at": "2026-12-19T13:56:31.352662"
   }
 }
