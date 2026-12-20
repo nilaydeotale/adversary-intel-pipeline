@@ -13882,5 +13882,52 @@
     "title": "Russian hacker sentenced to 100 months for attacks on US and European energy infrastructure",
     "cves": [],
     "seen_at": "2026-12-19T18:12:03.913067"
+  },
+  "9f182127c063a1b391c4e1f316431c91c4e39eca0fa1d3e5eedcdc9ba76eac9f": {
+    "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
+    "cves": [],
+    "seen_at": "2026-12-20T11:57:04.505444"
+  },
+  "ef180f449faf0fde217a4d11acf17b1185066f0c1b875ff5b8d9ffacc6544e0c": {
+    "title": "Bot Farm Used US Residential IPs to Run 330,000 Fake iPhone Giveaway Scams",
+    "cves": [],
+    "seen_at": "2026-12-20T11:57:05.807016"
+  },
+  "c7bf4793a9efa561b3eb72248eb5eff6df8435cbc1e7142d072f1e1264468bdd": {
+    "title": "Keep Calm and 'CyberArmor' On: the Key's in the Door",
+    "cves": [],
+    "seen_at": "2026-12-20T11:57:06.497996"
+  },
+  "a7e40102d60d09315152ce10ca924908a23c5015428e0c7cbf07baad0f591261": {
+    "title": "Concurrency in the Linux IP stack using RSS and IP fragmentation",
+    "cves": [
+      "CVE-2026-98432"
+    ],
+    "seen_at": "2026-12-20T11:57:06.499160"
+  },
+  "1c8150ac7a0f3929ad3852adcc9852877bec8c6b9a4a95b25d01b2b6401acb48": {
+    "title": "Windows Internals: Look, Ma, No Reboots! \u2014 Inside Driver Hot-Swap",
+    "cves": [],
+    "seen_at": "2026-12-20T11:57:06.507752"
+  },
+  "1c173143547951ef22b9dce3549324110ef0c9e7b8b89ea7c3d938403306af23": {
+    "title": "Apple macOS ramrod arbitrary argv[0] execution vulnerability",
+    "cves": [],
+    "seen_at": "2026-12-20T11:57:06.516189"
+  },
+  "a62b3ce7369f4662343a6896f6ff2ab96addda6aeae64eb98d84b081a4941dff": {
+    "title": "Apple Safari JavaScriptCore Yarr JIT Unicode out-of-bounds write vulnerability",
+    "cves": [],
+    "seen_at": "2026-12-20T11:57:06.518804"
+  },
+  "4c1b167d26f4a627c67b341076a7e1f74834810097393bcb2e977b182316b9e3": {
+    "title": "Apple macOS SMB filesystem readdir attribute packing out-of-bounds write vulnerability",
+    "cves": [],
+    "seen_at": "2026-12-20T11:57:06.521379"
+  },
+  "79f7d44568b8b6e545434fae4e6e982c42bdae51354445b6675fb8191e25aa00": {
+    "title": "Econolite Cobalt asc3app oer_decode stack-based buffer overflow vulnerability",
+    "cves": [],
+    "seen_at": "2026-12-20T11:57:06.530028"
   }
 }
