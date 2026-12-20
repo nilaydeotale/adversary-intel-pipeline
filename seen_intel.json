@@ -13929,5 +13929,37 @@
     "title": "Econolite Cobalt asc3app oer_decode stack-based buffer overflow vulnerability",
     "cves": [],
     "seen_at": "2026-12-20T11:57:06.530028"
+  },
+  "4279add5f0f40a15ddc30ec5f2a0d4c9215966b51ba0dd46fc2d013614e30a19": {
+    "title": "How CISOs Are Compressing Post-Quantum Migration Plans",
+    "cves": [],
+    "seen_at": "2026-12-20T17:08:58.386437"
+  },
+  "353ddcced222678e9b87934501698fc5a9d11927d00fa8beab8e46da4d7d9b3d": {
+    "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+    "cves": [],
+    "seen_at": "2026-12-20T17:08:58.944220"
+  },
+  "8fc6fee64ce7c0ba1cf8940582c18bccf50afbf7c8591d8547874ed5d802c3d8": {
+    "title": "SECURITY AFFAIRS AI-CYBERSECURITY NEWSLETTER ROUND 13",
+    "cves": [],
+    "seen_at": "2026-12-20T17:08:59.650176"
+  },
+  "0a36b5f37a0bee99b7ef358f5e4e0e8609afa47c3220c529176f1fec41fb491c": {
+    "title": "SECURITY AFFAIRS MALWARE NEWSLETTER ROUND 127",
+    "cves": [
+      "CVE-2026-140097"
+    ],
+    "seen_at": "2026-12-20T17:08:59.650456"
+  },
+  "1dc2ace24f123320225416d197b1952f07214617031d0ba9623aea3c47c1b499": {
+    "title": "Security Affairs newsletter Round 609 by Pierluigi Paganini \u2013 INTERNATIONAL EDITION",
+    "cves": [],
+    "seen_at": "2026-12-20T17:08:59.650746"
+  },
+  "fe1e0d679f3b84f594fe27ec2d1d270bc932e410777e9c18cd3f83e767facfcb": {
+    "title": "Commercial spyware vendor Candiru Used Zero-Click Exploit to Target WeChat Android Users",
+    "cves": [],
+    "seen_at": "2026-12-20T17:08:59.656977"
   }
 }
