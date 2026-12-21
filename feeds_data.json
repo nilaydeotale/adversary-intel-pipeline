@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-21 01:04 UTC",
+  "updated_utc": "2026-12-21 07:08 UTC",
   "items": [
     {
       "source": "Google Threat Intelligence",
@@ -1493,6 +1493,22 @@
       "max_epss": 0.00353,
       "mitre": [],
       "detected_utc": "2026-11-02T15:52:37.623396"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+      "link": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+      "score": 35,
+      "severity": "MEDIUM",
+      "stack_hits": [
+        "mfa"
+      ],
+      "exploit_hits": [],
+      "cves": [],
+      "in_kev": [],
+      "max_epss": 0.0,
+      "mitre": [],
+      "detected_utc": "2026-12-21T07:08:23.688625"
     },
     {
       "source": "Unit 42 (Palo Alto)",
@@ -3595,22 +3611,6 @@
       "max_epss": 0.0,
       "mitre": [],
       "detected_utc": "2026-11-19T21:49:09.288346"
-    },
-    {
-      "source": "SecurityWeek",
-      "title": "Newly Patched VMware vCenter Flaw Exploited as Zero-Day by Chinese APT",
-      "link": "https://www.securityweek.com/newly-patched-vmware-vcenter-flaw-exploited-as-zero-day-by-chinese-apt/",
-      "score": 25,
-      "severity": "LOW",
-      "stack_hits": [],
-      "exploit_hits": [
-        "zero-day"
-      ],
-      "cves": [],
-      "in_kev": [],
-      "max_epss": 0.0,
-      "mitre": [],
-      "detected_utc": "2026-11-19T19:59:21.184108"
     }
   ]
 }

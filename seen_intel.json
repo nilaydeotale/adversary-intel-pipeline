@@ -13961,5 +13961,15 @@
     "title": "Commercial spyware vendor Candiru Used Zero-Click Exploit to Target WeChat Android Users",
     "cves": [],
     "seen_at": "2026-12-20T17:08:59.656977"
+  },
+  "6b97dab5765c42e5a9fc239965706d0eec78ba4321db180f80be9d7774f7918f": {
+    "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+    "cves": [],
+    "seen_at": "2026-12-21T07:08:23.688640"
+  },
+  "246f60b219aa016e0a45e2fe2b61fd13c01de489cf2827315fbc9f4905e0179b": {
+    "title": "ISC Stormcast For Monday, December 21st, 2026 https://isc.sans.edu/podcastdetail/10226, (Mon, Dec 21st)",
+    "cves": [],
+    "seen_at": "2026-12-21T07:08:37.229802"
   }
 }
