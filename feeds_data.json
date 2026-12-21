@@ -1,6 +1,28 @@
 {
-  "updated_utc": "2026-12-21 07:08 UTC",
+  "updated_utc": "2026-12-21 17:45 UTC",
   "items": [
+    {
+      "source": "The DFIR Report",
+      "title": "CrushFTP Exploit Leads to Data Exfiltration and INC Ransomware",
+      "link": "https://thedfirreport.com/2026/12/14/crushftp-exploit-leads-to-data-exfiltration-and-inc-ransomware/",
+      "score": 100,
+      "severity": "CRITICAL",
+      "stack_hits": [],
+      "exploit_hits": [
+        "ransomware"
+      ],
+      "cves": [
+        "CVE-2020-1472",
+        "CVE-2025-54309"
+      ],
+      "in_kev": [
+        "CVE-2020-1472",
+        "CVE-2025-54309"
+      ],
+      "max_epss": 0.99389,
+      "mitre": [],
+      "detected_utc": "2026-12-21T17:45:36.640132"
+    },
     {
       "source": "Google Threat Intelligence",
       "title": "From Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Memory-Only Framework",
@@ -1496,6 +1518,39 @@
     },
     {
       "source": "BleepingComputer",
+      "title": "LastPass warns of new phishing attacks targeting master passwords",
+      "link": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+      "score": 35,
+      "severity": "MEDIUM",
+      "stack_hits": [
+        "mfa"
+      ],
+      "exploit_hits": [],
+      "cves": [],
+      "in_kev": [],
+      "max_epss": 0.0,
+      "mitre": [],
+      "detected_utc": "2026-12-21T17:43:18.609200"
+    },
+    {
+      "source": "Rapid7 Blog",
+      "title": "Inside an ARTEX Operator Workflow: How Automation Scales Credential Theft and Follow-on Access",
+      "link": "https://www.rapid7.com/blog/post/inside-an-artex-operator-workflow-how-automation-scales-credential-theft-and-follow-on-access",
+      "score": 35,
+      "severity": "MEDIUM",
+      "stack_hits": [
+        "aws",
+        "oauth"
+      ],
+      "exploit_hits": [],
+      "cves": [],
+      "in_kev": [],
+      "max_epss": 0.0,
+      "mitre": [],
+      "detected_utc": "2026-12-21T17:45:43.622260"
+    },
+    {
+      "source": "BleepingComputer",
       "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
       "link": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
       "score": 35,
@@ -2406,6 +2461,22 @@
       "max_epss": 0.0,
       "mitre": [],
       "detected_utc": "2026-11-02T15:52:46.553531"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
+      "link": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+      "score": 25,
+      "severity": "LOW",
+      "stack_hits": [],
+      "exploit_hits": [
+        "genesis"
+      ],
+      "cves": [],
+      "in_kev": [],
+      "max_epss": 0.0,
+      "mitre": [],
+      "detected_utc": "2026-12-21T17:43:16.208568"
     },
     {
       "source": "BleepingComputer",
@@ -3546,71 +3617,6 @@
       "max_epss": 0.0,
       "mitre": [],
       "detected_utc": "2026-11-20T11:00:27.530917"
-    },
-    {
-      "source": "The Hacker News",
-      "title": "New Unpatched Windows 0-Day FastUnlock Lets Someone Holding a Locked PC Run Programs on It",
-      "link": "https://thehackernews.com/2026/11/new-unpatched-windows-0-day-fastunlock.html",
-      "score": 25,
-      "severity": "LOW",
-      "stack_hits": [],
-      "exploit_hits": [
-        "0-day",
-        "zero-day"
-      ],
-      "cves": [],
-      "in_kev": [],
-      "max_epss": 0.0,
-      "mitre": [],
-      "detected_utc": "2026-11-20T05:57:57.170896"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "VMware patches vCenter zero-day exploited in attacks since September",
-      "link": "https://www.bleepingcomputer.com/news/security/vmware-patches-vcenter-zero-day-exploited-in-attacks-since-september/",
-      "score": 25,
-      "severity": "LOW",
-      "stack_hits": [],
-      "exploit_hits": [
-        "zero-day"
-      ],
-      "cves": [],
-      "in_kev": [],
-      "max_epss": 0.0,
-      "mitre": [],
-      "detected_utc": "2026-11-20T00:55:18.932400"
-    },
-    {
-      "source": "Security Affairs",
-      "title": "Chaotic Eclipse Releases FastUnlock, a New Windows Zero-Day Vulnerability",
-      "link": "https://securityaffairs.com/203537/hacking/chaotic-eclipse-releases-fastunlock-a-new-windows-zero-day-vulnerability.html",
-      "score": 25,
-      "severity": "LOW",
-      "stack_hits": [],
-      "exploit_hits": [
-        "zero-day"
-      ],
-      "cves": [],
-      "in_kev": [],
-      "max_epss": 0.0,
-      "mitre": [],
-      "detected_utc": "2026-11-19T22:45:04.736173"
-    },
-    {
-      "source": "Wiz Blog",
-      "title": "phpAfterShell and Critical PHP RCE Vulnerabilities: Everything You Need To Know",
-      "link": "https://www.wiz.io/blog/phpaftershell-critical-php-rce-vulnerabilities-cve-2026-126714",
-      "score": 25,
-      "severity": "LOW",
-      "stack_hits": [],
-      "exploit_hits": [
-        "rce"
-      ],
-      "cves": [],
-      "in_kev": [],
-      "max_epss": 0.0,
-      "mitre": [],
-      "detected_utc": "2026-11-19T21:49:09.288346"
     }
   ]
 }

@@ -13971,5 +13971,178 @@
     "title": "ISC Stormcast For Monday, December 21st, 2026 https://isc.sans.edu/podcastdetail/10226, (Mon, Dec 21st)",
     "cves": [],
     "seen_at": "2026-12-21T07:08:37.229802"
+  },
+  "17f36122d9eab042744aa0a4005da1cdfacab352d9b6b61fdc960f31e9a0cf7b": {
+    "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+    "cves": [],
+    "seen_at": "2026-12-21T17:43:16.195407"
+  },
+  "a034a012744f1cdb3c983c1e9c11282babc34c32b78f8dd9a8a174cae8420521": {
+    "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+    "cves": [],
+    "seen_at": "2026-12-21T17:43:16.202111"
+  },
+  "69526b172eb499c9816c102c62f705aa25ca668a84453632397215b1343b0a9f": {
+    "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
+    "cves": [],
+    "seen_at": "2026-12-21T17:43:16.208571"
+  },
+  "7754429dd6cad4e9efd69cb2b8c25f1fec758b194cdd0141325b75a58d550e79": {
+    "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
+    "cves": [],
+    "seen_at": "2026-12-21T17:43:16.215074"
+  },
+  "89c1957cd0e136bc8d9266e4cb02bb82d3d84cffbfbf130e4bba94ec423e6b6e": {
+    "title": "Your Post-Quantum Migration Needs Five Deadlines",
+    "cves": [],
+    "seen_at": "2026-12-21T17:43:16.221431"
+  },
+  "efe6b6cd750d0ad4943a3d596f3e475a3133e93192be39b6a107b6cf0a21e862": {
+    "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
+    "cves": [],
+    "seen_at": "2026-12-21T17:43:16.227863"
+  },
+  "cc0acf8090775098c8691d0d126fd483dc8c4bd9f82ad83a136e2103c0ea5623": {
+    "title": "Accused ShinyHunters Hacker Allegedly Tried to Have a Google Researcher Killed",
+    "cves": [],
+    "seen_at": "2026-12-21T17:43:17.783117"
+  },
+  "52fd9da41ae238635b45c1b9a7ec61fbb3bf9ada4fc2c6212aca8bae2c47b4a9": {
+    "title": "Credit Card Skimmer Attacks on Ecommerce Are Back in a Big Way",
+    "cves": [],
+    "seen_at": "2026-12-21T17:43:17.789618"
+  },
+  "e14e719d839757c04b73003115cd3a418fd9a022fa87bab64e8eb8ca5a2aed0b": {
+    "title": "How SelectQuote Turned Compliance Into Better Access Control",
+    "cves": [],
+    "seen_at": "2026-12-21T17:43:18.193156"
+  },
+  "a5e2c23103138a7fb4ec7966dcc815599dfe841ec9185724620554aa1b0c934d": {
+    "title": "America's Cybersecurity Wake-Up Call",
+    "cves": [],
+    "seen_at": "2026-12-21T17:43:18.199534"
+  },
+  "4bdd36f4c9972a9c580d8829abb318d17e58b13a0fd984c08aa29af7165a7f5a": {
+    "title": "Hollie Hennessy: OT has no air gap. Here's what leaders must fix",
+    "cves": [],
+    "seen_at": "2026-12-21T17:43:18.205837"
+  },
+  "31ac98aec67ff30d73eb377683edfde729037d13dcf3a6bdaca4ffbe22813c97": {
+    "title": "Theresa Lanowitz on AI-driven offensive security and cyber resilience",
+    "cves": [],
+    "seen_at": "2026-12-21T17:43:18.207494"
+  },
+  "cd186c78ce22b135746d6a57cb66555685581a6f563bd0557b21ef521e51c1b0": {
+    "title": "Rik Turner on AI's double-edged impact on cybersecurity and 2027 risks",
+    "cves": [],
+    "seen_at": "2026-12-21T17:43:18.213865"
+  },
+  "968c65acf2d03f78713286d9ea5add32320427f0a2446d4bb865729fa61fb66d": {
+    "title": "AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration",
+    "cves": [],
+    "seen_at": "2026-12-21T17:43:18.293622"
+  },
+  "395d3b5d9574cab1b3c3dc04c38e19a3246d0d9d59358a73b194a190f2b79b70": {
+    "title": "2026: The Year Cybersecurity Changed Speed",
+    "cves": [],
+    "seen_at": "2026-12-21T17:43:18.299852"
+  },
+  "2b146ec01db9acfd20f28f3fd96f971b896a19f7e3bcff3803461c7025d67882": {
+    "title": "Quest Diagnostics Data Breach Impacts 2.45 Million People",
+    "cves": [],
+    "seen_at": "2026-12-21T17:43:18.302283"
+  },
+  "4a5859ca402b1e999c4a3802b9c1b2bb8e1151dcea640314ca5977485f7e32c2": {
+    "title": "Max-Severity Vulnerabilities Patched in Apache Traffic Server",
+    "cves": [],
+    "seen_at": "2026-12-21T17:43:18.308518"
+  },
+  "03315896567592e93bedf11ce58f78bc200f255da0492e45fc24f1544015a65d": {
+    "title": "OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities",
+    "cves": [],
+    "seen_at": "2026-12-21T17:43:18.315034"
+  },
+  "2d69c6e662c681db4d01318eb2fe8f54824e371bfb9245b43a0898a540fbe7b9": {
+    "title": "British Tax Agency Data Breach Impacts 8.5 Million",
+    "cves": [],
+    "seen_at": "2026-12-21T17:43:18.321324"
+  },
+  "513fac9ae7b5e40d236a2866d2bf5bbeb3022d99397a43d2909d53a7ec6d54bc": {
+    "title": "Guitar Center Data Breach Hits Nearly 4.4 Million People",
+    "cves": [],
+    "seen_at": "2026-12-21T17:43:18.327821"
+  },
+  "1d24af009eadfbec81dc6cee68ea0844409a0b4234c1094ea0c33825641a8973": {
+    "title": "Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations",
+    "cves": [],
+    "seen_at": "2026-12-21T17:43:18.334287"
+  },
+  "1197ad7dc52a5ee74643bf746d8ef2f1e5778dc159c968708bae04538e7b2a50": {
+    "title": "Konami Data Breach May Affect 2.2 Million Records",
+    "cves": [],
+    "seen_at": "2026-12-21T17:43:18.340684"
+  },
+  "f1667cc57020e74a4af2d62244a5fa1a4e33fab5b8d5cde9deaae0a0b797dc14": {
+    "title": "Meta Spies on Muse Conversations",
+    "cves": [],
+    "seen_at": "2026-12-21T17:43:18.548467"
+  },
+  "efb0ff11872a6b44e7cc1a699271f0c1e9d1e7c9ff763e89d5584db6c4b6d555": {
+    "title": "LastPass warns of new phishing attacks targeting master passwords",
+    "cves": [],
+    "seen_at": "2026-12-21T17:43:18.609206"
+  },
+  "5c5799e7b6fe8a1b2a9fe79cfabce5cdf18b5a1987e450680d3d4527f152aa89": {
+    "title": "Coinbase data breach exposes customer KYC verification information",
+    "cves": [],
+    "seen_at": "2026-12-21T17:43:18.615440"
+  },
+  "edb219263109a627240fc7f947d300772b72c7e1bf2e9aaeb401c82ec5e20909": {
+    "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
+    "cves": [],
+    "seen_at": "2026-12-21T17:43:18.621682"
+  },
+  "943647a219e8267a32ae9b9bf93ff785c3df20a628505b090a125f35e738d8e8": {
+    "title": "Nestl\u00e9 data breach exposed information of 1 million accounts",
+    "cves": [],
+    "seen_at": "2026-12-21T17:43:18.627887"
+  },
+  "45ee7a9952731cb8a2952aeec3ffd3b7abc1ca7bfe363492343f9d01ffef0c72": {
+    "title": "European railway operator Eurostar discloses data breach",
+    "cves": [],
+    "seen_at": "2026-12-21T17:43:18.634226"
+  },
+  "699c437341c91613c81be303564f9c11e34a8983b49c2bf5650068ed9d109828": {
+    "title": "IoT and OT Systems: Europe\u2019s Critical Infrastructure Faces Growing Cyber Threats",
+    "cves": [],
+    "seen_at": "2026-12-21T17:43:19.441839"
+  },
+  "ff1b3fc11bf8a31a1cea567d9980d225b252dd259f95cf3767a1d60b8f4df3d2": {
+    "title": "DarkSword iPhone Exploit Kit Hid on Lavazza\u2019s Websites. Volvo May Be Next",
+    "cves": [],
+    "seen_at": "2026-12-21T17:43:19.448390"
+  },
+  "662465ceb1b3f48ea1336e9bc560a5c35581e02f135a81c9214e3a348b84f1cb": {
+    "title": "Fake Christmas invitations used to install remote control software ScreenConnect",
+    "cves": [],
+    "seen_at": "2026-12-21T17:43:19.454944"
+  },
+  "31d1785bccef9026f3e54fffdb7f5a06fbfc10f85ad705197a463e012984dc75": {
+    "title": "CrushFTP Exploit Leads to Data Exfiltration and INC Ransomware",
+    "cves": [
+      "CVE-2020-1472",
+      "CVE-2025-54309"
+    ],
+    "seen_at": "2026-12-21T17:45:37.180952"
+  },
+  "0f5b44cc5b20d1215dd0d1611061b458bd527e76e01cb4903be36061738dfbea": {
+    "title": "How One Script Turned Thousands of Honeypot Events Into Attack Observations &#x5b;Guest Diary&#x5d;, (Mon, Dec 21st)",
+    "cves": [],
+    "seen_at": "2026-12-21T17:45:43.256144"
+  },
+  "8a35e51bb7f63a08c1bd7e46dca6432eac33154ac98f6796c5e077859da3fc3e": {
+    "title": "Inside an ARTEX Operator Workflow: How Automation Scales Credential Theft and Follow-on Access",
+    "cves": [],
+    "seen_at": "2026-12-21T17:45:43.622268"
   }
 }
