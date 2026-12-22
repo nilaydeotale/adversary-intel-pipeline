@@ -14283,5 +14283,127 @@
     "title": "ISC Stormcast For Tuesday, December 22nd, 2026 https://isc.sans.edu/podcastdetail/10228, (Tue, Dec 22nd)",
     "cves": [],
     "seen_at": "2026-12-22T07:24:57.821130"
+  },
+  "eee3d4dac632a44ec65ba8296fb32e6b2f0223ed5855231620cded058342f754": {
+    "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+    "cves": [],
+    "seen_at": "2026-12-22T15:40:57.203975"
+  },
+  "f0bb06b9f4d202d5bce0f4c99ffaf3879722d515abe832dc293dcf28ff6ef359": {
+    "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+    "cves": [],
+    "seen_at": "2026-12-22T15:40:57.205380"
+  },
+  "bfa8db8fd13a42bc061d43fc45c5262e2f84600025cd2d102ea100478e5741b0": {
+    "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+    "cves": [],
+    "seen_at": "2026-12-22T15:40:57.210949"
+  },
+  "59ba1462abbff6ea768b953fec75e3cdbda05cefe43c0b6532ac2f45b3a3fea6": {
+    "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
+    "cves": [],
+    "seen_at": "2026-12-22T15:40:57.216589"
+  },
+  "15c926d52c9d434b461159ac14c2d5b6a5abed2a444f5a09288d41046948788a": {
+    "title": "AI Auditors Are Training Up to Find Proof of Governance In Action",
+    "cves": [],
+    "seen_at": "2026-12-22T15:40:58.238293"
+  },
+  "a994b12f40cac600a622157a5f519fdba0bc7d83d710dc9e517e04df5a7f5cda": {
+    "title": "Game Over: Continue?",
+    "cves": [],
+    "seen_at": "2026-12-22T15:40:58.455820"
+  },
+  "360b48edaf8178d8e1a502cee451a5de5ca9945205275608382ef7bfd3454772": {
+    "title": "OpenAI\u2019s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
+    "cves": [],
+    "seen_at": "2026-12-22T15:40:58.461474"
+  },
+  "e85d85e8fae398d91561d2b5e8b59c01aae5fe7d5f726c4d18c70f6717defa09": {
+    "title": "Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks",
+    "cves": [],
+    "seen_at": "2026-12-22T15:40:58.467119"
+  },
+  "9ea3c0f55550667c82453ad0ae1d9e034c037fabd45a18e46eaa14fad36397f5": {
+    "title": "1 Million Email Addresses Exposed in Nestle Data Breach",
+    "cves": [],
+    "seen_at": "2026-12-22T15:40:58.472598"
+  },
+  "4c0f0377bd3b39e66bd894ad1e0f1707d2453e573133d8e7c9e6711395a9560e": {
+    "title": "Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners",
+    "cves": [],
+    "seen_at": "2026-12-22T15:40:58.477950"
+  },
+  "5b2c36407eb47266efb2a38b437f1caa576eeb9d5cb045192df4a02538e8279a": {
+    "title": "US Charges Two Suspected ShinyHunters Hackers Held in France",
+    "cves": [],
+    "seen_at": "2026-12-22T15:40:58.483339"
+  },
+  "0b2355c3016bb0b6d8e51c3b42161e82e776b587b892b99ef2407984e4a44282": {
+    "title": "Microsoft CEO Satya Nadella Takes Aim at AI Labs\u2019 Pricing for Cyber Defense",
+    "cves": [],
+    "seen_at": "2026-12-22T15:40:58.488904"
+  },
+  "b9923a46bc94df10602315c61a1819989b737cd13f08a1f1ad4deb053be8ff7c": {
+    "title": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack",
+    "cves": [],
+    "seen_at": "2026-12-22T15:40:58.494330"
+  },
+  "5dbf5d725f1212a4f5e161dfd6cca8dd79af2b2ec48c12142d0b185ca61be4b3": {
+    "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+    "cves": [],
+    "seen_at": "2026-12-22T15:40:58.974464"
+  },
+  "ebeaf6baa38899217d202c234ff47032440d675a9b7037867adae75af7a8062d": {
+    "title": "Archetyp dark web marketplace admin gets nine years in prison",
+    "cves": [],
+    "seen_at": "2026-12-22T15:40:58.979931"
+  },
+  "007205dda68fe9113ed37420b945ee37f51335ddf197e3fde7eaef7c0d56cf70": {
+    "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+    "cves": [],
+    "seen_at": "2026-12-22T15:40:58.985346"
+  },
+  "bcb7d48d0d0efc3641afa95c49b2fd582e05ae32fed80028e44af795ebdca3c0": {
+    "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+    "cves": [],
+    "seen_at": "2026-12-22T15:40:58.990717"
+  },
+  "a729a5538d46b80ce1025d97f8a88c2a3e45d8a90a190ac2d774af694ba97217": {
+    "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
+    "cves": [],
+    "seen_at": "2026-12-22T15:40:58.996223"
+  },
+  "3377956cf2374ed41d283cedd5c72177f303036ea23c7fe91039d5cf5bf4a266": {
+    "title": "My New Book is out! THE CYBERCRIME FACTORY: The New Illegal Industry at the Crossroads of Cybercrime, Geopolitics and Artificial Intelligence",
+    "cves": [],
+    "seen_at": "2026-12-22T15:40:59.581342"
+  },
+  "ac0763d7751ca240ac6737f7f87d8c7a7d732760da3214e75ca79fdba61b263f": {
+    "title": "AI Agents Target Over 130 Defense and Aerospace Organizations in Hacking Campaign",
+    "cves": [],
+    "seen_at": "2026-12-22T15:40:59.582182"
+  },
+  "d60da136136f04b1126f80d90f920b15df4bfb6a3856b954f8a62d5176d146ef": {
+    "title": "Apple Fixes Exploited iPhone Zero-Day and Serious TLS Security Flaw",
+    "cves": [
+      "CVE-2026-145459"
+    ],
+    "seen_at": "2026-12-22T15:40:59.583515"
+  },
+  "d37b7801c36bb1247ab48e6f5413a9f4d4b326b7cefd936215fbbcd20d455c93": {
+    "title": "XSS golfing with AI",
+    "cves": [],
+    "seen_at": "2026-12-22T15:41:00.099084"
+  },
+  "850e5dd8c1470ddb059262e07ee0245fd2c5f0521e8f96e8abe682e803ff4cf7": {
+    "title": "Humans in the Loop, Agents on the Wire: AI in Cyber Operations",
+    "cves": [],
+    "seen_at": "2026-12-22T15:41:03.835342"
+  },
+  "a5b63dee8a2e59978026a21a99e4853d960d320b6241f236958fc277fac79c47": {
+    "title": "5 Cybersecurity Challenges That Could Hold Your SOC Back in 2027",
+    "cves": [],
+    "seen_at": "2026-12-22T15:41:04.927048"
   }
 }

@@ -1,7 +1,7 @@
 # 🗞️ Daily Adversary Intelligence Briefing
-*Last Updated: 2026-12-22 07:24 UTC | TLP:AMBER*
+*Last Updated: 2026-12-22 15:41 UTC | TLP:AMBER*
 
 | Severity | Score | Source | Headline | CVEs / KEV | Stack Tags |
 |---|---|---|---|---|---|
-| **MEDIUM** | `40` | The Hacker News | [Apple Patches iPhone Zero-Day Vulnerability Suspected o...](https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html) | CVE-2026-145459 | `Threat` |
-| **MEDIUM** | `35` | The Hacker News | [Microsoft Links Ivanti Credential Abuse to Suspected AI...](https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html) | - | `ENTRA` |
+| **MEDIUM** | `35` | SecurityWeek | [1 Million Email Addresses Exposed in Nestle Data Breach...](https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/) | - | `ENTRA` |
+| **LOW** | `25` | BleepingComputer | [Apple patches MobileBackup zero-day flaw exploited in a...](https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/) | - | `Threat` |

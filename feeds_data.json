@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-22 07:24 UTC",
+  "updated_utc": "2026-12-22 15:41 UTC",
   "items": [
     {
       "source": "The DFIR Report",
@@ -1535,6 +1535,22 @@
       "detected_utc": "2026-11-02T15:52:37.623396"
     },
     {
+      "source": "SecurityWeek",
+      "title": "1 Million Email Addresses Exposed in Nestle Data Breach",
+      "link": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/",
+      "score": 35,
+      "severity": "MEDIUM",
+      "stack_hits": [
+        "entra"
+      ],
+      "exploit_hits": [],
+      "cves": [],
+      "in_kev": [],
+      "max_epss": 0.0,
+      "mitre": [],
+      "detected_utc": "2026-12-22T15:40:58.472594"
+    },
+    {
       "source": "The Hacker News",
       "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
       "link": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
@@ -2495,6 +2511,22 @@
       "max_epss": 0.0,
       "mitre": [],
       "detected_utc": "2026-11-02T15:52:46.553531"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+      "score": 25,
+      "severity": "LOW",
+      "stack_hits": [],
+      "exploit_hits": [
+        "zero-day"
+      ],
+      "cves": [],
+      "in_kev": [],
+      "max_epss": 0.0,
+      "mitre": [],
+      "detected_utc": "2026-12-22T15:40:58.990713"
     },
     {
       "source": "The Hacker News",
@@ -3587,38 +3619,6 @@
       "max_epss": 0.0,
       "mitre": [],
       "detected_utc": "2026-11-21T11:41:41.704662"
-    },
-    {
-      "source": "Krebs on Security",
-      "title": "CTO of \u2018RansomwareHelp\u2019 Indicted for Wire Fraud",
-      "link": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
-      "score": 25,
-      "severity": "LOW",
-      "stack_hits": [],
-      "exploit_hits": [
-        "ransomware"
-      ],
-      "cves": [],
-      "in_kev": [],
-      "max_epss": 0.0,
-      "mitre": [],
-      "detected_utc": "2026-11-21T00:58:10.308800"
-    },
-    {
-      "source": "Dark Reading",
-      "title": "China's 'Armory Castle' Lays Siege to VMware vCenter Zero-Day",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/china-armory-castle-vmware-vcenter-zero-day",
-      "score": 25,
-      "severity": "LOW",
-      "stack_hits": [],
-      "exploit_hits": [
-        "zero-day"
-      ],
-      "cves": [],
-      "in_kev": [],
-      "max_epss": 0.0,
-      "mitre": [],
-      "detected_utc": "2026-11-20T21:43:46.043221"
     }
   ]
 }
