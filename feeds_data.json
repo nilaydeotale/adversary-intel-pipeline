@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-22 15:41 UTC",
+  "updated_utc": "2026-12-22 21:18 UTC",
   "items": [
     {
       "source": "The DFIR Report",
@@ -1104,6 +1104,26 @@
       "detected_utc": "2026-11-17T16:57:33.471615"
     },
     {
+      "source": "Rapid7 Blog",
+      "title": "CVE-2026-113805, CVE-2026-113806, CVE-2026-113807: Cloud Inventory / ScanWorkX / Multiple CVEs",
+      "link": "https://www.rapid7.com/blog/post/ve-cve-2026-113805-cve-2026-113806-cve-2026-113807-cloud-inventory-scanworkx",
+      "score": 40,
+      "severity": "MEDIUM",
+      "stack_hits": [],
+      "exploit_hits": [
+        "rce"
+      ],
+      "cves": [
+        "CVE-2026-113805",
+        "CVE-2026-113806",
+        "CVE-2026-113807"
+      ],
+      "in_kev": [],
+      "max_epss": 0.0,
+      "mitre": [],
+      "detected_utc": "2026-12-22T21:18:25.115825"
+    },
+    {
       "source": "The Hacker News",
       "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
       "link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
@@ -1533,6 +1553,22 @@
       "max_epss": 0.00353,
       "mitre": [],
       "detected_utc": "2026-11-02T15:52:37.623396"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+      "link": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+      "score": 35,
+      "severity": "MEDIUM",
+      "stack_hits": [
+        "mfa"
+      ],
+      "exploit_hits": [],
+      "cves": [],
+      "in_kev": [],
+      "max_epss": 0.0,
+      "mitre": [],
+      "detected_utc": "2026-12-22T21:18:08.762062"
     },
     {
       "source": "SecurityWeek",
@@ -2511,6 +2547,22 @@
       "max_epss": 0.0,
       "mitre": [],
       "detected_utc": "2026-11-02T15:52:46.553531"
+    },
+    {
+      "source": "Dark Reading",
+      "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
+      "link": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
+      "score": 25,
+      "severity": "LOW",
+      "stack_hits": [],
+      "exploit_hits": [
+        "rce"
+      ],
+      "cves": [],
+      "in_kev": [],
+      "max_epss": 0.0,
+      "mitre": [],
+      "detected_utc": "2026-12-22T21:18:10.923542"
     },
     {
       "source": "BleepingComputer",
@@ -3571,54 +3623,6 @@
       "max_epss": 0.0,
       "mitre": [],
       "detected_utc": "2026-11-22T06:59:09.690762"
-    },
-    {
-      "source": "Security Affairs",
-      "title": "Cairn AI Framework Used in Autonomous Zero-Day Exploitation",
-      "link": "https://securityaffairs.com/203664/ai/cairn-ai-framework-used-in-autonomous-zero-day-exploitation.html",
-      "score": 25,
-      "severity": "LOW",
-      "stack_hits": [],
-      "exploit_hits": [
-        "zero-day"
-      ],
-      "cves": [],
-      "in_kev": [],
-      "max_epss": 0.0,
-      "mitre": [],
-      "detected_utc": "2026-11-21T17:38:27.112958"
-    },
-    {
-      "source": "SecurityWeek",
-      "title": "Amazon: China-Linked Hackers\u2019 AI Agents Exploited Medical Software Zero-Day",
-      "link": "https://www.securityweek.com/amazon-china-linked-hackers-ai-agents-exploited-medical-software-zero-day/",
-      "score": 25,
-      "severity": "LOW",
-      "stack_hits": [],
-      "exploit_hits": [
-        "zero-day"
-      ],
-      "cves": [],
-      "in_kev": [],
-      "max_epss": 0.0,
-      "mitre": [],
-      "detected_utc": "2026-11-21T12:48:47.279596"
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Attackers' AI Agents Found a Zero-Day in Medical-Imaging Software and Gained Root Access",
-      "link": "https://thehackernews.com/2026/11/attackers-ai-agents-found-zero-day-in.html",
-      "score": 25,
-      "severity": "LOW",
-      "stack_hits": [],
-      "exploit_hits": [
-        "zero-day"
-      ],
-      "cves": [],
-      "in_kev": [],
-      "max_epss": 0.0,
-      "mitre": [],
-      "detected_utc": "2026-11-21T11:41:41.704662"
     }
   ]
 }

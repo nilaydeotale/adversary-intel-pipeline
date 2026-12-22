@@ -14405,5 +14405,77 @@
     "title": "5 Cybersecurity Challenges That Could Hold Your SOC Back in 2027",
     "cves": [],
     "seen_at": "2026-12-22T15:41:04.927048"
+  },
+  "8b2c285a32985f97b4c53d5e40d2bed9b2b8f105ac3e70c7acebe86e13c1139a": {
+    "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+    "cves": [],
+    "seen_at": "2026-12-22T21:18:08.754550"
+  },
+  "3c09dc6f6bf41da7c17e2cce589563f7482f0d726b0b8065c5a811381ea09f9a": {
+    "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+    "cves": [],
+    "seen_at": "2026-12-22T21:18:08.762066"
+  },
+  "02f0b74b81d6fc133c660d8463b20e56b9e570ea00f990877ea9cfac044a64ed": {
+    "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+    "cves": [],
+    "seen_at": "2026-12-22T21:18:08.769780"
+  },
+  "76b3f41897b0cef4b8038ae11a913915f09a0de8f6d60564847c88ed6737c548": {
+    "title": "There\u2019s Good News and Bad News in Anthropic\u2019s New Open-Source Patch Report",
+    "cves": [],
+    "seen_at": "2026-12-22T21:18:09.831168"
+  },
+  "a40187be3fe8974cff22ca8496e422ad2e388be87ea348245f5c3a66c5133c52": {
+    "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
+    "cves": [],
+    "seen_at": "2026-12-22T21:18:10.923552"
+  },
+  "a763d70c59b9d360379aa73c73a522d903eaefcece3a8fdf6ef08cb0f6e15c1c": {
+    "title": "Hackers Accessed Data of 26.5 Million Yazio Users",
+    "cves": [],
+    "seen_at": "2026-12-22T21:18:11.037284"
+  },
+  "00b17c4d945757ec785b3ccfdc83bc2831183ca93ab7f5049c09f6b9faa441e4": {
+    "title": "German police investigate teen behind AI-built Prime Market drug platform",
+    "cves": [],
+    "seen_at": "2026-12-22T21:18:11.497995"
+  },
+  "da0fcb110f82d7d845140f54732c8fa416359f8dee13c1a5b29c364a236288ec": {
+    "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+    "cves": [],
+    "seen_at": "2026-12-22T21:18:11.505253"
+  },
+  "1b1547c54cddaeac7c6262535d3ddde00798e128f9b0c2cd15f4b5a4648bd021": {
+    "title": "Yazio Data Breach Impacts 26.5 Million Users",
+    "cves": [],
+    "seen_at": "2026-12-22T21:18:12.169454"
+  },
+  "1cdf733b478c41638280922b11020a39910f79dc1170756000de1dd2e6ea3dc6": {
+    "title": "ShinyHunters: US Unmasks Two Suspects Behind Major Data Theft Campaigns",
+    "cves": [],
+    "seen_at": "2026-12-22T21:18:12.176803"
+  },
+  "c1bd5c46dcd1997a8386a9ddf76d593a13722e7134b70e87547ad20621118852": {
+    "title": "What if your data analytics agent can learn in between requests?",
+    "cves": [],
+    "seen_at": "2026-12-22T21:18:12.957911"
+  },
+  "07dcac8f8ba0b5305aa4b43b73a1474ff61e9dc56c975f332bac4efc3fef254e": {
+    "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+    "cves": [
+      "CVE-2026-138442",
+      "CVE-2026-145459"
+    ],
+    "seen_at": "2026-12-22T21:18:19.828678"
+  },
+  "6076647e1d37033f3bb73825be932b98ba8da721482c6b28d779be87819f6994": {
+    "title": "CVE-2026-113805, CVE-2026-113806, CVE-2026-113807: Cloud Inventory / ScanWorkX / Multiple CVEs",
+    "cves": [
+      "CVE-2026-113805",
+      "CVE-2026-113806",
+      "CVE-2026-113807"
+    ],
+    "seen_at": "2026-12-22T21:18:25.115835"
   }
 }

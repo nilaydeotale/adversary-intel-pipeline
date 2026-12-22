@@ -1,7 +1,8 @@
 # 🗞️ Daily Adversary Intelligence Briefing
-*Last Updated: 2026-12-22 15:41 UTC | TLP:AMBER*
+*Last Updated: 2026-12-22 21:18 UTC | TLP:AMBER*
 
 | Severity | Score | Source | Headline | CVEs / KEV | Stack Tags |
 |---|---|---|---|---|---|
-| **MEDIUM** | `35` | SecurityWeek | [1 Million Email Addresses Exposed in Nestle Data Breach...](https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/) | - | `ENTRA` |
-| **LOW** | `25` | BleepingComputer | [Apple patches MobileBackup zero-day flaw exploited in a...](https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/) | - | `Threat` |
+| **MEDIUM** | `40` | Rapid7 Blog | [CVE-2026-113805, CVE-2026-113806, CVE-2026-113807: Clou...](https://www.rapid7.com/blog/post/ve-cve-2026-113805-cve-2026-113806-cve-2026-113807-cloud-inventory-scanworkx) | CVE-2026-113805, CVE-2026-113806, CVE-2026-113807 | `Threat` |
+| **MEDIUM** | `35` | The Hacker News | [New Demon Cookies Phishing Kit Enables Microsoft 365 Ac...](https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html) | - | `MFA` |
+| **LOW** | `25` | Dark Reading | [Zero-Click RCE Chain Opens Devices to Takeover via Goog...](https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages) | - | `Threat` |
