@@ -14234,5 +14234,54 @@
     "title": "MITRE F3: One Year in with One Fraud Framework",
     "cves": [],
     "seen_at": "2026-12-22T00:14:33.082112"
+  },
+  "a9d06fa104e9fdfaa0a5c86a7d7afbdfce3211ff191b89672b88e69604eb0619": {
+    "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+    "cves": [
+      "CVE-2026-145459"
+    ],
+    "seen_at": "2026-12-22T07:24:41.889416"
+  },
+  "3478e736cf6cf5afa7736671f73d4eaed7656f2c3ce66baa9f4c24dd9b1eadc4": {
+    "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+    "cves": [],
+    "seen_at": "2026-12-22T07:24:41.899055"
+  },
+  "2cf552bad3e0b926a7b4bbc4127196384e6c5ecf7a4e6344690d376e7c717876": {
+    "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+    "cves": [],
+    "seen_at": "2026-12-22T07:24:41.908359"
+  },
+  "30db7cdc606240e1f76382693db5f4537b7de8a6f656f6306c6f5d827959b9cc": {
+    "title": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+    "cves": [],
+    "seen_at": "2026-12-22T07:24:41.917481"
+  },
+  "5948d5bd23199b3232676ced30ab83caaf877970f5c2890304695f9d65ffef3e": {
+    "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
+    "cves": [
+      "CVE-2026-145459"
+    ],
+    "seen_at": "2026-12-22T07:24:43.765792"
+  },
+  "0e4c22743f19dbe6e6e2b104665841f6b4824662468ab37a2c72f33b42449b31": {
+    "title": "Konami Warns of Data Breach Affecting Up to 2.24 Million Customers",
+    "cves": [],
+    "seen_at": "2026-12-22T07:24:44.974267"
+  },
+  "222b770197f22bf528e179ac09cdf2d7e65a992542fb1d311d26a26f011ce07b": {
+    "title": "Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX",
+    "cves": [],
+    "seen_at": "2026-12-22T07:24:56.721908"
+  },
+  "2c94f50f9e3347119372d7e2595e2efa6a3dd20092c2f62fae78b59f47e97d70": {
+    "title": "1.1.1.1 Leaves Belgium: What About Your IoT Devices&#x3f;, (Tue, Dec 22nd)",
+    "cves": [],
+    "seen_at": "2026-12-22T07:24:57.819524"
+  },
+  "9e7f020b7d8603d30c4bc3c0e6d5e1ca9da84899f3c7c2de0feb11ba23b7cda2": {
+    "title": "ISC Stormcast For Tuesday, December 22nd, 2026 https://isc.sans.edu/podcastdetail/10228, (Tue, Dec 22nd)",
+    "cves": [],
+    "seen_at": "2026-12-22T07:24:57.821130"
   }
 }
