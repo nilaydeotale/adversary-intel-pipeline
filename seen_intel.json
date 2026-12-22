@@ -14144,5 +14144,95 @@
     "title": "Inside an ARTEX Operator Workflow: How Automation Scales Credential Theft and Follow-on Access",
     "cves": [],
     "seen_at": "2026-12-21T17:45:43.622268"
+  },
+  "134b710e4c355995f11ccaa166c9d7cb703d5830daf11e05304cb903d5e41c9c": {
+    "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+    "cves": [],
+    "seen_at": "2026-12-22T00:14:16.849753"
+  },
+  "87eaa0ff8d17bb742393ee4cb6051147c0517949603cd405ea7ecdf6c26273f7": {
+    "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
+    "cves": [],
+    "seen_at": "2026-12-22T00:14:16.859552"
+  },
+  "688dda1ee275060b121f8b8624cc0dcb4e73b873ee94a3a8f28b2140eab69c7f": {
+    "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
+    "cves": [],
+    "seen_at": "2026-12-22T00:14:16.869242"
+  },
+  "5f8f9d6f64ec7432987250ed1092f25367e925227c514ad735fcd91bb22733f6": {
+    "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
+    "cves": [],
+    "seen_at": "2026-12-22T00:14:16.878986"
+  },
+  "22512068ce32f5c0a27364db110755ce26c2dac899b0f594e52de9794b246094": {
+    "title": "1Password Breach Illustrates the Dangers of Fake Interviews",
+    "cves": [],
+    "seen_at": "2026-12-22T00:14:17.559109"
+  },
+  "64f603e08755ab8d82e4c4f36e9f0ebc14facd07774c8043aee44c547bd825f9": {
+    "title": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
+    "cves": [],
+    "seen_at": "2026-12-22T00:14:17.568563"
+  },
+  "3e244c922ab9112ce8af0da3c868c909c2af66a6508a9d3994fe1a2a2bdcaa8b": {
+    "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+    "cves": [],
+    "seen_at": "2026-12-22T00:14:17.812272"
+  },
+  "674cc3bda60cc041f07d223544574e454012aba7301993595ed9b48fd88d0cd9": {
+    "title": "Yazio data breach exposes personal data of 26.5 million users",
+    "cves": [],
+    "seen_at": "2026-12-22T00:14:18.002373"
+  },
+  "6a84a566007b63e656da36da4ef790e689df420e91fed1969596a9f19661a7d1": {
+    "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
+    "cves": [],
+    "seen_at": "2026-12-22T00:14:18.011928"
+  },
+  "699924de745b9d775df8fcfcdae60e1e4f18a9d7fea3f8e4e08542b803171ccb": {
+    "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
+    "cves": [],
+    "seen_at": "2026-12-22T00:14:18.021220"
+  },
+  "0eaf2b688625d676505d04a1bcc57473e0b2977938408f85bb9f2e4b29924952": {
+    "title": "Coinbase discloses vendor data breach exposing KYC verification info",
+    "cves": [],
+    "seen_at": "2026-12-22T00:14:18.030569"
+  },
+  "a7839b65dd726f2d3f5cf4b3e4a1b7b273b38d3c4781ec6281c0cd1e711e4d8a": {
+    "title": "Apache patches max-severity Traffic Server bugs that could expose protected resources",
+    "cves": [],
+    "seen_at": "2026-12-22T00:14:18.903384"
+  },
+  "719c16f1573e9cd08f58e3fa8ab60bb013b0ec6522dd54e763794a138e077c2c": {
+    "title": "Highlights from Git 2.98",
+    "cves": [],
+    "seen_at": "2026-12-22T00:14:19.317697"
+  },
+  "7b402c7fe9f044c0f6901afbd773d574bcdc77d5b22512b3bf3c88539b63908c": {
+    "title": "These are the Copilot skills GitHub employees use every day",
+    "cves": [],
+    "seen_at": "2026-12-22T00:14:19.327103"
+  },
+  "c674847e7e35db52364ac1ceaead1b4a0950edb8aa5ee17a87b519dc5ca88da8": {
+    "title": "From RGB to RCE: Hacking a Wireless Keyboard Over the Air",
+    "cves": [],
+    "seen_at": "2026-12-22T00:14:19.328561"
+  },
+  "995fbca0b11ecab998d794f2755fba2d8247dc4cba2b36d7c7edaa5b6db93fef": {
+    "title": "Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks",
+    "cves": [],
+    "seen_at": "2026-12-22T00:14:30.450990"
+  },
+  "69163f67592f7f5893fa1289c0475284f4ca2a7175e3172919ed7a40947b9bf9": {
+    "title": "Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks",
+    "cves": [],
+    "seen_at": "2026-12-22T00:14:30.569189"
+  },
+  "deee3809ddde8787844f4a68207ba22fbea2a74e8f0784a1368ee6d94b3e02f0": {
+    "title": "MITRE F3: One Year in with One Fraud Framework",
+    "cves": [],
+    "seen_at": "2026-12-22T00:14:33.082112"
   }
 }
