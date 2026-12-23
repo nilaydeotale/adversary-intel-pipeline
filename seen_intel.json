@@ -14567,5 +14567,122 @@
     "title": "Wireshark's Process Metadata Capture, (Wed, Dec 23rd)",
     "cves": [],
     "seen_at": "2026-12-23T09:42:38.764477"
+  },
+  "e059ca7c48853a23e10b558d95efbc3b1881b4699b39215a3833245f66204945": {
+    "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+    "cves": [],
+    "seen_at": "2026-12-23T17:06:35.274027"
+  },
+  "0bdf0f26a6aae1394956cdd661b2ef5768e5b7b6cbdfbbc282e9872c87caa72e": {
+    "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+    "cves": [
+      "CVE-2026-155101"
+    ],
+    "seen_at": "2026-12-23T17:06:35.307007"
+  },
+  "3d3548dd807d2b57df43be0b2aef7b3ca7059fb49a087b0bfb714208ac6d595c": {
+    "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+    "cves": [],
+    "seen_at": "2026-12-23T17:06:35.316816"
+  },
+  "f6d1a4b25151cec9d4380d9392352c9e619952d6103f55bd52dd3b68673c25ce": {
+    "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+    "cves": [],
+    "seen_at": "2026-12-23T17:06:35.326417"
+  },
+  "368b6fbf4637fc99a0fd6a2d014854172c2d857892d92cf7b6f38b121e06323b": {
+    "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+    "cves": [],
+    "seen_at": "2026-12-23T17:06:35.336015"
+  },
+  "b21343b22c57f598f2e6dddc77d8292b10539dc6a918551717b0fbb8a921121d": {
+    "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+    "cves": [],
+    "seen_at": "2026-12-23T17:06:35.345624"
+  },
+  "169bb93a7c93b4bbda06701e709ce5ea65a0503a52ce513efc2ad4cd72a29596": {
+    "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+    "cves": [],
+    "seen_at": "2026-12-23T17:06:35.355258"
+  },
+  "b84041b3050f9d5331a65a0042e8e224906fdc58b861a6aecff30dba370130c1": {
+    "title": "Why Helpdesk Verification Has to Work Both Ways",
+    "cves": [],
+    "seen_at": "2026-12-23T17:06:35.364631"
+  },
+  "48734e9db94e874ac59e7707a088bd1acf0e92c73b795f0800b51df744b05ff4": {
+    "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+    "cves": [],
+    "seen_at": "2026-12-23T17:06:35.374351"
+  },
+  "c4e11ca4db66e753cbef2aad09d34ed21a4017a95f092e58e1f9d7e2d0c3cf18": {
+    "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+    "cves": [],
+    "seen_at": "2026-12-23T17:06:35.384050"
+  },
+  "3d8f5f9e60158b7bbddddbd7c73d0f9b0ee881e158d2ed220c1ac791c3ac5670": {
+    "title": "The Internet Is Barreling Toward Cyber-Conflict \u2018Hell\u2019",
+    "cves": [],
+    "seen_at": "2026-12-23T17:06:36.301036"
+  },
+  "1f61d022e4dc87efdf6c4bbb7664a6dff297f439d49ced58614520c837bc4cbb": {
+    "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
+    "cves": [],
+    "seen_at": "2026-12-23T17:06:37.004686"
+  },
+  "8e0862f7f26516c00d1e887c60bb9c585a7040049243de7beeebb088295ec2e4": {
+    "title": "Identity Security 2027: Four Predictions and Recommendations",
+    "cves": [],
+    "seen_at": "2026-12-23T17:06:37.007055"
+  },
+  "3204c9a79763b072a57be1a64b28122f21e293e0d2c894149878b95bd4ec0097": {
+    "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
+    "cves": [],
+    "seen_at": "2026-12-23T17:06:37.220671"
+  },
+  "6cbc5e9a8ff47678992812c2ef4904bf81d7ee837fe6a06754a8ea6c313333ea": {
+    "title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
+    "cves": [],
+    "seen_at": "2026-12-23T17:06:37.230476"
+  },
+  "3a47e6e1e68a364d21043daad8c5f3729fade10ecd38e52a6327f059d3667ddc": {
+    "title": "Anthropic\u2019s Offer to Fund Biology Research",
+    "cves": [],
+    "seen_at": "2026-12-23T17:06:37.433697"
+  },
+  "defa0e3d12d06428e369f9d70536172345188b1a8514959ce23b1b5a826252d3": {
+    "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+    "cves": [],
+    "seen_at": "2026-12-23T17:06:37.558299"
+  },
+  "b5000ef088a224935257abbb3ac9aab3119738ddd8367f919a149936cb96bf6a": {
+    "title": "Game marketplace itch.io discloses data breach affecting early users",
+    "cves": [],
+    "seen_at": "2026-12-23T17:06:37.567917"
+  },
+  "42edd41aeb8b5b84f11caacd16ff6c5e500b60a05a215e9c0abd309661cac436": {
+    "title": "Financial services giant Voya discloses data breach affecting advisors",
+    "cves": [],
+    "seen_at": "2026-12-23T17:06:37.577353"
+  },
+  "f6a7e29cde60715518e34084ddf3eb6f92df3f6bb639f7ca4f40ab11c2c9ad59": {
+    "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+    "cves": [],
+    "seen_at": "2026-12-23T17:06:37.586594"
+  },
+  "22e0d3aa406fa771248cd53a96b6617c701b413697d04c3b48964cbd1207c963": {
+    "title": "German Police Investigate Teen Who Ran AI-Powered darknet drug market",
+    "cves": [],
+    "seen_at": "2026-12-23T17:06:38.290700"
+  },
+  "4ad6da148538052e2fd3e3db674018433bb99a11112ecb889b34b80307b8c085": {
+    "title": "Cyber Incident Velocity in the Age of AI-Enabled Attackers",
+    "cves": [],
+    "seen_at": "2026-12-23T17:06:50.272983"
+  },
+  "ba9fa9d586faffd1326f6e099de21bb1f19ce89ea7bb9e95e3a33f98c73a8cea": {
+    "title": "Santa\u2019s Second List: Which AI Agents Are Naughty or Nice?",
+    "cves": [],
+    "seen_at": "2026-12-23T17:06:50.282565"
   }
 }

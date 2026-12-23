@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-23 09:42 UTC",
+  "updated_utc": "2026-12-23 17:06 UTC",
   "items": [
     {
       "source": "The DFIR Report",
@@ -2565,6 +2565,23 @@
       "detected_utc": "2026-11-02T15:52:46.553531"
     },
     {
+      "source": "BleepingComputer",
+      "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+      "score": 25,
+      "severity": "LOW",
+      "stack_hits": [],
+      "exploit_hits": [
+        "in the wild",
+        "zero-day"
+      ],
+      "cves": [],
+      "in_kev": [],
+      "max_epss": 0.0,
+      "mitre": [],
+      "detected_utc": "2026-12-23T17:06:37.586590"
+    },
+    {
       "source": "SecurityWeek",
       "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
       "link": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
@@ -3607,22 +3624,6 @@
       "max_epss": 0.0,
       "mitre": [],
       "detected_utc": "2026-11-23T17:55:09.435814"
-    },
-    {
-      "source": "Dark Reading",
-      "title": "AI Agents Zip From Flaw Discovery to Root Access in 11 Minutes",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/ai-agents-flaw-discovery-root-access-11-minutes",
-      "score": 25,
-      "severity": "LOW",
-      "stack_hits": [],
-      "exploit_hits": [
-        "zero-day"
-      ],
-      "cves": [],
-      "in_kev": [],
-      "max_epss": 0.0,
-      "mitre": [],
-      "detected_utc": "2026-11-23T17:55:10.196122"
     }
   ]
 }
