@@ -1,8 +1,8 @@
 # 🗞️ Daily Adversary Intelligence Briefing
-*Last Updated: 2026-12-22 21:18 UTC | TLP:AMBER*
+*Last Updated: 2026-12-23 09:42 UTC | TLP:AMBER*
 
 | Severity | Score | Source | Headline | CVEs / KEV | Stack Tags |
 |---|---|---|---|---|---|
-| **MEDIUM** | `40` | Rapid7 Blog | [CVE-2026-113805, CVE-2026-113806, CVE-2026-113807: Clou...](https://www.rapid7.com/blog/post/ve-cve-2026-113805-cve-2026-113806-cve-2026-113807-cloud-inventory-scanworkx) | CVE-2026-113805, CVE-2026-113806, CVE-2026-113807 | `Threat` |
-| **MEDIUM** | `35` | The Hacker News | [New Demon Cookies Phishing Kit Enables Microsoft 365 Ac...](https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html) | - | `MFA` |
-| **LOW** | `25` | Dark Reading | [Zero-Click RCE Chain Opens Devices to Takeover via Goog...](https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages) | - | `Threat` |
+| **MEDIUM** | `35` | Microsoft Security | [Storm-3429 uses AOFs and targets Ivanti integration cre...](https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/) | - | `ENTRA` |
+| **LOW** | `25` | SecurityWeek | [CISA Calls for Urgent Patching of ServiceNow Flaw Explo...](https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/) | - | `Threat` |
+| **LOW** | `25` | SecurityWeek | [Critical Trellix Vulnerabilities Linked to Zero-Day Att...](https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/) | - | `Threat` |

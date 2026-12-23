@@ -14502,5 +14502,70 @@
     "title": "ISC Stormcast For Wednesday, December 23rd, 2026 https://isc.sans.edu/podcastdetail/10230, (Wed, Dec 23rd)",
     "cves": [],
     "seen_at": "2026-12-23T02:00:46.113014"
+  },
+  "5eb7586188fc76a8294594b540bcbf0c1049e79fa88de4f32eda954c908583d0": {
+    "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
+    "cves": [],
+    "seen_at": "2026-12-23T09:42:25.519347"
+  },
+  "6b45dc545f76b3f5c31201defa7eb6c0d3ea1156bf78a2f58d68cc13a861146f": {
+    "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+    "cves": [],
+    "seen_at": "2026-12-23T09:42:25.529112"
+  },
+  "5db731e478ad27940d17df76df2c0a3a6e9d41224d3482488101ff29ed1a41aa": {
+    "title": "Meet the EU\u2019s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
+    "cves": [],
+    "seen_at": "2026-12-23T09:42:25.832211"
+  },
+  "eb49c350660ea3b2798053622bf9615900983e013191b897b7fb9c2ba871a404": {
+    "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
+    "cves": [],
+    "seen_at": "2026-12-23T09:42:26.604455"
+  },
+  "946d19bdec71f1bed8f8c8cfa03ebbe94ae4b993c438dd59f2b66f1127a7ea00": {
+    "title": "Voya Financial Discloses Data Breach Impacting Thousands",
+    "cves": [],
+    "seen_at": "2026-12-23T09:42:26.614267"
+  },
+  "477097a9e1b974717cccece83c4173670cc3d66798cb791c7c0b674820968ac8": {
+    "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
+    "cves": [],
+    "seen_at": "2026-12-23T09:42:26.623952"
+  },
+  "192a8aa32d3f1ca23ac6c98739dd8727b905a240808511749ff06412a1a17663": {
+    "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
+    "cves": [],
+    "seen_at": "2026-12-23T09:42:26.870166"
+  },
+  "d912d1b966d58d3dd1363223bfc106b7acb8c217f35f3ba10d76dbb78c8fa161": {
+    "title": "U.S. CISA adds ServiceNow and Apple flaws to its Known Exploited Vulnerabilities catalog",
+    "cves": [
+      "CVE-2026-138442",
+      "CVE-2026-145459"
+    ],
+    "seen_at": "2026-12-23T09:42:27.336784"
+  },
+  "42d045e87fa0f1655391c61a473ada148a7a6e3a3a52e68f58e6b13c72b62780": {
+    "title": "ANY.RUN in 2026: Key Milestones in Building More Efficient SOC Workflows",
+    "cves": [],
+    "seen_at": "2026-12-23T09:42:32.802414"
+  },
+  "b96fbb3ec3057532749272360b729e95d50c377fd904cc187be1bb60a55fb888": {
+    "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
+    "cves": [],
+    "seen_at": "2026-12-23T09:42:37.484825"
+  },
+  "556a165779edbc30781de2a196e32b24a13834ba3ed0e3ff6db8bb5c794bf18a": {
+    "title": "Defending against a critical JSON.parse vulnerability in Node.js",
+    "cves": [
+      "CVE-2026-143945"
+    ],
+    "seen_at": "2026-12-23T09:42:37.568819"
+  },
+  "ba53a524e17d8e2247a64ada5f55acc86d4884671a4253a41a373ce429f5282e": {
+    "title": "Wireshark's Process Metadata Capture, (Wed, Dec 23rd)",
+    "cves": [],
+    "seen_at": "2026-12-23T09:42:38.764477"
   }
 }

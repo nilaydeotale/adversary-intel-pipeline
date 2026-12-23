@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-23 02:00 UTC",
+  "updated_utc": "2026-12-23 09:42 UTC",
   "items": [
     {
       "source": "The DFIR Report",
@@ -1555,6 +1555,22 @@
       "detected_utc": "2026-11-02T15:52:37.623396"
     },
     {
+      "source": "Microsoft Security",
+      "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
+      "score": 35,
+      "severity": "MEDIUM",
+      "stack_hits": [
+        "entra"
+      ],
+      "exploit_hits": [],
+      "cves": [],
+      "in_kev": [],
+      "max_epss": 0.0,
+      "mitre": [],
+      "detected_utc": "2026-12-23T09:42:37.484817"
+    },
+    {
       "source": "The Hacker News",
       "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
       "link": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
@@ -2547,6 +2563,38 @@
       "max_epss": 0.0,
       "mitre": [],
       "detected_utc": "2026-11-02T15:52:46.553531"
+    },
+    {
+      "source": "SecurityWeek",
+      "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
+      "link": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
+      "score": 25,
+      "severity": "LOW",
+      "stack_hits": [],
+      "exploit_hits": [
+        "zero-day"
+      ],
+      "cves": [],
+      "in_kev": [],
+      "max_epss": 0.0,
+      "mitre": [],
+      "detected_utc": "2026-12-23T09:42:26.604450"
+    },
+    {
+      "source": "SecurityWeek",
+      "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
+      "link": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
+      "score": 25,
+      "severity": "LOW",
+      "stack_hits": [],
+      "exploit_hits": [
+        "zero-day"
+      ],
+      "cves": [],
+      "in_kev": [],
+      "max_epss": 0.0,
+      "mitre": [],
+      "detected_utc": "2026-12-23T09:42:26.623949"
     },
     {
       "source": "Dark Reading",
@@ -3575,54 +3623,6 @@
       "max_epss": 0.0,
       "mitre": [],
       "detected_utc": "2026-11-23T17:55:10.196122"
-    },
-    {
-      "source": "SecurityWeek",
-      "title": "phpAfterShell Vulnerability Revives PHP2Shell\u2019s Attack Path",
-      "link": "https://www.securityweek.com/phpaftershell-vulnerability-revives-php2shells-attack-path/",
-      "score": 25,
-      "severity": "LOW",
-      "stack_hits": [],
-      "exploit_hits": [
-        "rce"
-      ],
-      "cves": [],
-      "in_kev": [],
-      "max_epss": 0.0,
-      "mitre": [],
-      "detected_utc": "2026-11-23T14:57:40.351731"
-    },
-    {
-      "source": "Wiz Blog",
-      "title": "Agentic Attacks: In The Wild",
-      "link": "https://www.wiz.io/blog/agentic-attacks-artex-offensive-ai-frameworks",
-      "score": 25,
-      "severity": "LOW",
-      "stack_hits": [],
-      "exploit_hits": [
-        "in the wild"
-      ],
-      "cves": [],
-      "in_kev": [],
-      "max_epss": 0.0,
-      "mitre": [],
-      "detected_utc": "2026-11-23T14:57:51.151458"
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Researchers Demonstrate Ghostscript Sandbox-Escape RCE via Crafted File Uploads in Popular Apps",
-      "link": "https://thehackernews.com/2026/11/researchers-demonstrate-ghostscript.html",
-      "score": 25,
-      "severity": "LOW",
-      "stack_hits": [],
-      "exploit_hits": [
-        "rce"
-      ],
-      "cves": [],
-      "in_kev": [],
-      "max_epss": 0.0,
-      "mitre": [],
-      "detected_utc": "2026-11-22T06:59:09.690762"
     }
   ]
 }
