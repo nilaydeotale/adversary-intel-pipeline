@@ -14684,5 +14684,60 @@
     "title": "Santa\u2019s Second List: Which AI Agents Are Naughty or Nice?",
     "cves": [],
     "seen_at": "2026-12-23T17:06:50.282565"
+  },
+  "a9ac1045ae7c047e6cf3f498a73f410db3f2189a3a8c2782dd85fcb4f96f56ee": {
+    "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+    "cves": [],
+    "seen_at": "2026-12-23T22:42:42.090234"
+  },
+  "7bf11e32bd02db27b45c97ef8799c598352d2cc1301ed6178f6de2ef7b4fcae5": {
+    "title": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
+    "cves": [],
+    "seen_at": "2026-12-23T22:42:43.212166"
+  },
+  "66db7766fee5287ca5f5e97eca962c07f5b048475744bb63ae73ca4c834340e7": {
+    "title": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza",
+    "cves": [],
+    "seen_at": "2026-12-23T22:42:43.220351"
+  },
+  "505ad87048ccbf0b81debe7df6b43e211b3fa51b50aa1da7794cb33ffed7baad": {
+    "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+    "cves": [],
+    "seen_at": "2026-12-23T22:42:43.753861"
+  },
+  "683cef3a712fcc4167e1bb81b2e8c77158719cea9e0d7be60e0ee3496a2b8212": {
+    "title": "Australian agencies pause online services over holidays to thwart hackers",
+    "cves": [],
+    "seen_at": "2026-12-23T22:42:43.762054"
+  },
+  "79c171acd1ccbecd81034d3ce07e21dec05fdf53b6a09c9c6d1ec27d0d9a11b5": {
+    "title": "W3C resets all account passwords after hackers breach its systems",
+    "cves": [],
+    "seen_at": "2026-12-23T22:42:43.770310"
+  },
+  "3f7484411fde3796c8fb6e5eb3bfaf39e894ecde697692ca49e08aee61f873e7": {
+    "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+    "cves": [],
+    "seen_at": "2026-12-23T22:42:43.778567"
+  },
+  "1b64813946ae23e45b1015dde67f740627f0f8ec5f2bbf4b57b9b4b7daa63201": {
+    "title": "Anthropic Says Its OSS Scanner Helped Fix More Than 21,000 Vulnerabilities",
+    "cves": [],
+    "seen_at": "2026-12-23T22:42:44.373714"
+  },
+  "d697e8e5932598ce5cccdee0b134168774dcc83a4eb14a867c5e19c24442645c": {
+    "title": "Attackers Exploit Critical Trellix HX Vulnerabilities Before Patches",
+    "cves": [],
+    "seen_at": "2026-12-23T22:42:44.377594"
+  },
+  "cb82aa12a2366335b6da7d93b1fb250fa086f135b5bfbba938493234fed372a6": {
+    "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+    "cves": [
+      "CVE-2026-125615",
+      "CVE-2026-144980",
+      "CVE-2026-156441",
+      "CVE-2026-156442"
+    ],
+    "seen_at": "2026-12-23T22:42:51.907845"
   }
 }
