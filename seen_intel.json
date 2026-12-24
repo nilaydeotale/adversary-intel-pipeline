@@ -14801,5 +14801,80 @@
       "CVE-2026-144980"
     ],
     "seen_at": "2026-12-24T11:15:49.840817"
+  },
+  "934b3a01a667268b5c797c1935a6a66590e6eb478f59e9bb1602a76092b2745b": {
+    "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+    "cves": [],
+    "seen_at": "2026-12-24T18:30:20.963243"
+  },
+  "36529e4476024f4ba168a19a088daff4418606f553d38336dca644b104b8e990": {
+    "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+    "cves": [],
+    "seen_at": "2026-12-24T18:30:20.965580"
+  },
+  "c05e7dff7e0348ab40f182f4ecf00bc979a851f2aeb8c10b47c8d30fc4445f07": {
+    "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+    "cves": [],
+    "seen_at": "2026-12-24T18:30:20.975144"
+  },
+  "0650d85106cf692375132b23f197b43b6c35a224ae72941b499629f4340f1c82": {
+    "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
+    "cves": [],
+    "seen_at": "2026-12-24T18:30:22.083416"
+  },
+  "e09de9f8d3b73cae4e77707c222b0bffae44dbbe8f813e53b03474bd6bea9b20": {
+    "title": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
+    "cves": [],
+    "seen_at": "2026-12-24T18:30:22.092160"
+  },
+  "1450dd25545f6f6a0241ab78c9769d2284cc5e795d7b7ac94b462f8f78b5a8cd": {
+    "title": "F5 Bets Agent Intent Will Become a Critical Security Control",
+    "cves": [],
+    "seen_at": "2026-12-24T18:30:22.094268"
+  },
+  "866fd9635893f67cb0b233042c0e64ec04e954bcfeff95cb47b02e77122bcd45": {
+    "title": "Healthcare Gets New AI-Focused Playbooks",
+    "cves": [],
+    "seen_at": "2026-12-24T18:30:22.102636"
+  },
+  "6afc2b29be48a2ec8baaf40249c19292d5872c863c0380740bbe05e9fb7df188": {
+    "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
+    "cves": [],
+    "seen_at": "2026-12-24T18:30:22.217869"
+  },
+  "7c345fc6b159ad3c135340a96a93cbf1fa3997a934c9156ec21ad771c08c03ac": {
+    "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
+    "cves": [],
+    "seen_at": "2026-12-24T18:30:22.226691"
+  },
+  "521966dd3e16da0dc5d4667517da876b18a619a80474073ebc760438228bdcdd": {
+    "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+    "cves": [],
+    "seen_at": "2026-12-24T18:30:22.231537"
+  },
+  "58e9b43f7a49adffdd2d8ce13dc6145cae8fc05e9c91429ee102dc97b1e92c05": {
+    "title": "Anthropic\u2019s 222 Cryptography Research Results",
+    "cves": [],
+    "seen_at": "2026-12-24T18:30:22.416144"
+  },
+  "fcb3c66577a05f6c6519d24382f83e767cd6f4ae58c3883fd60e23e9341a119f": {
+    "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+    "cves": [],
+    "seen_at": "2026-12-24T18:30:22.511136"
+  },
+  "48e1040ce0a518b0027d10e5af5de1cbd4c60c0c18db447bb2145169d0789997": {
+    "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+    "cves": [],
+    "seen_at": "2026-12-24T18:30:22.519946"
+  },
+  "2d86478a56f10b85e4cd0466d7dba22ccdf5215c44c811cb33cfa8b96550543f": {
+    "title": "Meta Ray-Ban Glasses Face Sales Ban in the Netherlands",
+    "cves": [],
+    "seen_at": "2026-12-24T18:30:22.989565"
+  },
+  "31d39d40e2280ed0cb77d7322fb70876cdb144705075b40bac43037a8de0d3a6": {
+    "title": "Cyberattack on France\u2019s Interior Ministry Exposes Sensitive Police Data",
+    "cves": [],
+    "seen_at": "2026-12-24T18:30:22.998732"
   }
 }

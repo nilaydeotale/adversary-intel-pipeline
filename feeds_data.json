@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-24 11:16 UTC",
+  "updated_utc": "2026-12-24 18:30 UTC",
   "items": [
     {
       "source": "The DFIR Report",
@@ -2566,6 +2566,22 @@
     },
     {
       "source": "BleepingComputer",
+      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+      "score": 25,
+      "severity": "LOW",
+      "stack_hits": [],
+      "exploit_hits": [
+        "zero-day"
+      ],
+      "cves": [],
+      "in_kev": [],
+      "max_epss": 0.0,
+      "mitre": [],
+      "detected_utc": "2026-12-24T18:30:22.519939"
+    },
+    {
+      "source": "BleepingComputer",
       "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
       "link": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
       "score": 25,
@@ -3608,22 +3624,6 @@
       "max_epss": 0.0,
       "mitre": [],
       "detected_utc": "2026-11-23T18:55:14.486344"
-    },
-    {
-      "source": "The Hacker News",
-      "title": "\u26a1 Weekly Recap: VMware 0-Day, Java4Shell, NGINX2Root, Ruby2Shell, and a Whole Lot of Shell Trouble",
-      "link": "https://thehackernews.com/2026/11/weekly-recap-vmware-0-day-java4shell.html",
-      "score": 25,
-      "severity": "LOW",
-      "stack_hits": [],
-      "exploit_hits": [
-        "0-day"
-      ],
-      "cves": [],
-      "in_kev": [],
-      "max_epss": 0.0,
-      "mitre": [],
-      "detected_utc": "2026-11-23T17:55:09.435814"
     }
   ]
 }
