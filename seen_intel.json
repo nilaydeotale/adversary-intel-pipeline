@@ -14739,5 +14739,15 @@
       "CVE-2026-156442"
     ],
     "seen_at": "2026-12-23T22:42:51.907845"
+  },
+  "c62915e8f874528753a2565e303c65f9d2533688cb37e8a12edefb79aff90fe5": {
+    "title": "Behind the prompts: What agentic attackers\u2019 own conversations reveal",
+    "cves": [],
+    "seen_at": "2026-12-24T03:03:32.573706"
+  },
+  "69dc961ad7a15330b790fab16be3f32d38d05860e6d46979fa282d286bfd16e4": {
+    "title": "2026 Wrapped: Unit 42 Insights Edition",
+    "cves": [],
+    "seen_at": "2026-12-24T03:03:32.713070"
   }
 }
