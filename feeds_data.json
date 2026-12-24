@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-24 18:30 UTC",
+  "updated_utc": "2026-12-24 23:22 UTC",
   "items": [
     {
       "source": "The DFIR Report",
@@ -2565,6 +2565,22 @@
       "detected_utc": "2026-11-02T15:52:46.553531"
     },
     {
+      "source": "The Hacker News",
+      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+      "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+      "score": 25,
+      "severity": "LOW",
+      "stack_hits": [],
+      "exploit_hits": [
+        "zero-day"
+      ],
+      "cves": [],
+      "in_kev": [],
+      "max_epss": 0.0,
+      "mitre": [],
+      "detected_utc": "2026-12-24T23:22:39.728769"
+    },
+    {
       "source": "BleepingComputer",
       "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
       "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
@@ -3608,22 +3624,6 @@
       "max_epss": 0.0,
       "mitre": [],
       "detected_utc": "2026-11-25T10:14:08.921165"
-    },
-    {
-      "source": "Dark Reading",
-      "title": "Behind the Alias: How One Researcher Unmasked a Decade of Ransomware Actors",
-      "link": "https://www.darkreading.com/cybersecurity-operations/alias-researcher-unmasked-ransomware-actors",
-      "score": 25,
-      "severity": "LOW",
-      "stack_hits": [],
-      "exploit_hits": [
-        "ransomware"
-      ],
-      "cves": [],
-      "in_kev": [],
-      "max_epss": 0.0,
-      "mitre": [],
-      "detected_utc": "2026-11-23T18:55:14.486344"
     }
   ]
 }

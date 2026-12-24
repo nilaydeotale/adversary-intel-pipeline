@@ -14876,5 +14876,20 @@
     "title": "Cyberattack on France\u2019s Interior Ministry Exposes Sensitive Police Data",
     "cves": [],
     "seen_at": "2026-12-24T18:30:22.998732"
+  },
+  "7b48bf42e49fc9d45ab6449060d0c9aeae4cafe9b948a4e91f26f153c6a7af23": {
+    "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+    "cves": [],
+    "seen_at": "2026-12-24T23:22:39.728776"
+  },
+  "6ab7034b2e4454813cf410547e7e6158a3495e61b9ef2b7dc5c4781ad9bf91dc": {
+    "title": "Singapore healthcare data breach impacts 1.1 million people",
+    "cves": [],
+    "seen_at": "2026-12-24T23:22:41.666809"
+  },
+  "c03795f600763b26756374d246807af99ed3d39f4ffbeb8fff504f23425b36ca": {
+    "title": "KFC Japan Data Breach May Expose Personal Information of 17.45 Million Users",
+    "cves": [],
+    "seen_at": "2026-12-24T23:22:42.203051"
   }
 }
