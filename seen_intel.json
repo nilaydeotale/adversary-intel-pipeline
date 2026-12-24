@@ -14749,5 +14749,57 @@
     "title": "2026 Wrapped: Unit 42 Insights Edition",
     "cves": [],
     "seen_at": "2026-12-24T03:03:32.713070"
+  },
+  "7fee7a3bb90887356ff7f650d49dd86c5121117774aea572d75526486f3bb363": {
+    "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+    "cves": [],
+    "seen_at": "2026-12-24T11:15:45.512746"
+  },
+  "ef86281b4de65c6c1f77c5a77cf16c7593a8227fa574551fb701b687121cf1d8": {
+    "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+    "cves": [
+      "CVE-2026-107101"
+    ],
+    "seen_at": "2026-12-24T11:15:45.604344"
+  },
+  "5c6375c252dc7c5b75e036ef117d395d5016421d1e8963e7125ce5f7260fa4df": {
+    "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+    "cves": [],
+    "seen_at": "2026-12-24T11:15:45.614168"
+  },
+  "f749eee1171d3ca60ebec1ecafaee8379944b55f55e03b725c04bce614591172": {
+    "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+    "cves": [
+      "CVE-2026-156441"
+    ],
+    "seen_at": "2026-12-24T11:15:45.623705"
+  },
+  "850b258683e5b8001a3420b1f69b82fddab55a4aedfdbcdd9e85c503066a2c6d": {
+    "title": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
+    "cves": [],
+    "seen_at": "2026-12-24T11:15:48.502163"
+  },
+  "b267fa9d97b14d46e51bfe8e77966fbca3586ead570e94c8413ce08bd341cb6c": {
+    "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic\u2019s AI Scanner",
+    "cves": [],
+    "seen_at": "2026-12-24T11:15:48.511288"
+  },
+  "1454b3fb02e791116d4f23558a7ea0da472047af29b75d8c532ff391873b1c98": {
+    "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+    "cves": [],
+    "seen_at": "2026-12-24T11:15:48.983232"
+  },
+  "50c9b611b0f84b9a985e3b12e268f86cf932e1aa3a42e11667c5a42becb5480c": {
+    "title": "MongoDB warns of critical flaw enabling admin password resets",
+    "cves": [],
+    "seen_at": "2026-12-24T11:15:48.992459"
+  },
+  "3f7cd599a05a902277e8be2e668e5bba604ae9582eb350f34a3ac012a6666dc5": {
+    "title": "U.S. CISA adds Quantum CatDV Server and Six Apart Movable Type flaws to its Known Exploited Vulnerabilities catalog",
+    "cves": [
+      "CVE-2026-125615",
+      "CVE-2026-144980"
+    ],
+    "seen_at": "2026-12-24T11:15:49.840817"
   }
 }
