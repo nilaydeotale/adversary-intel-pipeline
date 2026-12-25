@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-25 19:38 UTC",
+  "updated_utc": "2026-12-25 23:50 UTC",
   "items": [
     {
       "source": "The DFIR Report",
@@ -2565,6 +2565,22 @@
       "detected_utc": "2026-11-02T15:52:46.553531"
     },
     {
+      "source": "Security Affairs",
+      "title": "From the Russian Business Network to Modern Cybercrime Empires",
+      "link": "https://securityaffairs.com/206387/cyber-crime/from-the-russian-business-network-to-modern-cybercrime-empires.html",
+      "score": 25,
+      "severity": "LOW",
+      "stack_hits": [],
+      "exploit_hits": [
+        "ransomware"
+      ],
+      "cves": [],
+      "in_kev": [],
+      "max_epss": 0.0,
+      "mitre": [],
+      "detected_utc": "2026-12-25T23:47:37.613450"
+    },
+    {
       "source": "The Hacker News",
       "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
       "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
@@ -3607,22 +3623,6 @@
       "max_epss": 0.0,
       "mitre": [],
       "detected_utc": "2026-11-25T11:57:27.322685"
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Hackers Exploited CVSS 10.0 Hex.pm RCE Flaw to Compromise 6 Package Registry Servers",
-      "link": "https://thehackernews.com/2026/11/hackers-exploited-cvss-100-hexpm-rce.html",
-      "score": 25,
-      "severity": "LOW",
-      "stack_hits": [],
-      "exploit_hits": [
-        "rce"
-      ],
-      "cves": [],
-      "in_kev": [],
-      "max_epss": 0.0,
-      "mitre": [],
-      "detected_utc": "2026-11-25T10:14:07.049514"
     }
   ]
 }
