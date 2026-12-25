@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-25 13:22 UTC",
+  "updated_utc": "2026-12-25 19:38 UTC",
   "items": [
     {
       "source": "The DFIR Report",
@@ -2566,6 +2566,22 @@
     },
     {
       "source": "The Hacker News",
+      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+      "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+      "score": 25,
+      "severity": "LOW",
+      "stack_hits": [],
+      "exploit_hits": [
+        "rce"
+      ],
+      "cves": [],
+      "in_kev": [],
+      "max_epss": 0.0,
+      "mitre": [],
+      "detected_utc": "2026-12-25T19:38:46.384528"
+    },
+    {
+      "source": "The Hacker News",
       "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
       "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
       "score": 25,
@@ -3607,23 +3623,6 @@
       "max_epss": 0.0,
       "mitre": [],
       "detected_utc": "2026-11-25T10:14:07.049514"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Hackers now exploit critical Drupal RCE flaw to hijack sites",
-      "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-critical-drupal-rce-flaw-to-hijack-sites/",
-      "score": 25,
-      "severity": "LOW",
-      "stack_hits": [],
-      "exploit_hits": [
-        "actively exploited",
-        "rce"
-      ],
-      "cves": [],
-      "in_kev": [],
-      "max_epss": 0.0,
-      "mitre": [],
-      "detected_utc": "2026-11-25T10:14:08.921165"
     }
   ]
 }

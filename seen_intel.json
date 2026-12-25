@@ -14933,5 +14933,35 @@
     "title": "Wireshark's Distribution Feature, (Fri, Dec 25th)",
     "cves": [],
     "seen_at": "2026-12-25T13:22:59.327636"
+  },
+  "92973aa9aa1468038771a837ba238bb986fd4d0eb0b002446784da2ac94fd4ff": {
+    "title": "Attacker Abuses University\u2019s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+    "cves": [],
+    "seen_at": "2026-12-25T19:38:46.365505"
+  },
+  "e7c7f322701049ba089ca91622aabbe01c3c7646704ff1d988d2e783e62e58d7": {
+    "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+    "cves": [],
+    "seen_at": "2026-12-25T19:38:46.374997"
+  },
+  "758772dcc6762378373115b7f01726fba18c4d34cde73bef64ab79a7fe90b25b": {
+    "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+    "cves": [],
+    "seen_at": "2026-12-25T19:38:46.384532"
+  },
+  "9f32f182c640a614d84aa26cee8e4cb8f5cdac4503f623338dcc52cd7984df60": {
+    "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+    "cves": [],
+    "seen_at": "2026-12-25T19:38:47.716608"
+  },
+  "37228870d531c350baf37c66a565f01b88c96956aaf257fd5261946c6143bfd3": {
+    "title": "Nexi Confirms Data Breach Involving Payment Card Details and Some CVVs",
+    "cves": [],
+    "seen_at": "2026-12-25T19:38:48.189510"
+  },
+  "1bb3475c0d14ff7211c705ba6d6070cb12b7d3eae9d2ed2ae4a4ae9cf482dd41": {
+    "title": "PaperCut Warns of Exploit Chains Targeting Internet-Exposed Servers",
+    "cves": [],
+    "seen_at": "2026-12-25T19:38:48.198925"
   }
 }
