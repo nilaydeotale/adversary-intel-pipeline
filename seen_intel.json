@@ -14896,5 +14896,42 @@
     "title": "Singapore Healthcare Breach: Attackers Accessed Data of 1.1 Million People",
     "cves": [],
     "seen_at": "2026-12-25T05:17:50.810856"
+  },
+  "937398e15bbc68b1fc76064658c1762fb17c01fac6d624d700beb9274d7f43b3": {
+    "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+    "cves": [],
+    "seen_at": "2026-12-25T13:22:45.965427"
+  },
+  "73ab9763438e4071845503560b0f6c60589475d4af47b5ee3291d4758d5bb26d": {
+    "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+    "cves": [],
+    "seen_at": "2026-12-25T13:22:45.973254"
+  },
+  "2bf7e81763ca8d725ede33bde983cbee040043d2dd802571e95164ed76b2a42c": {
+    "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+    "cves": [
+      "CVE-2026-114015"
+    ],
+    "seen_at": "2026-12-25T13:22:46.050923"
+  },
+  "62d36ebc66ba68f462d2b21ac578c015e126790f8906ce2ed2869dd33d815b33": {
+    "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+    "cves": [],
+    "seen_at": "2026-12-25T13:22:46.058790"
+  },
+  "550706040e9682a9e85d418f53609d70cee116fde0f1fafa72057ab33d8b8dc7": {
+    "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+    "cves": [],
+    "seen_at": "2026-12-25T13:22:46.066398"
+  },
+  "28ca13547d76577ff9bfd210882702f0f3f866f70d8c71dadb64a7c573e1dc32": {
+    "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
+    "cves": [],
+    "seen_at": "2026-12-25T13:22:47.352799"
+  },
+  "274d06f1f05cab116e89af9ee592720ac7f2662bb781f712e6352b879de6134d": {
+    "title": "Wireshark's Distribution Feature, (Fri, Dec 25th)",
+    "cves": [],
+    "seen_at": "2026-12-25T13:22:59.327636"
   }
 }
