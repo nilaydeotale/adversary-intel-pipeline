@@ -14891,5 +14891,10 @@
     "title": "KFC Japan Data Breach May Expose Personal Information of 17.45 Million Users",
     "cves": [],
     "seen_at": "2026-12-24T23:22:42.203051"
+  },
+  "d1c3a0fdcb895d49f7959f626b75743dea678144ce411756d34cfd03ed98986e": {
+    "title": "Singapore Healthcare Breach: Attackers Accessed Data of 1.1 Million People",
+    "cves": [],
+    "seen_at": "2026-12-25T05:17:50.810856"
   }
 }
