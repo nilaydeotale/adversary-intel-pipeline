@@ -14983,5 +14983,27 @@
     "title": "Attackers Exploit Coinbase Software Flaw to Steal $85 million",
     "cves": [],
     "seen_at": "2026-12-26T05:15:34.483447"
+  },
+  "e99f3a098ec0a8b17718c527e0adc7286e9c0c5edd1bed1ae89582cb6591e942": {
+    "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+    "cves": [],
+    "seen_at": "2026-12-26T12:41:19.221989"
+  },
+  "4d468d5da6682a17c4f5a01494af5d699dfe2dee028916b4743117d8b4e8292b": {
+    "title": "WebRTC Skimmer May Have Stolen 32,000+ Supr\u00e9 Customers\u2019 Credit Card Data",
+    "cves": [],
+    "seen_at": "2026-12-26T12:41:19.231668"
+  },
+  "f523a1ce36d0081e2835711dd284f1dbcb8ef15af6e3fe06c916ae08cd3b3a60": {
+    "title": "You\u2019ll Need to Update Your Phone More Often Now",
+    "cves": [],
+    "seen_at": "2026-12-26T12:41:20.853889"
+  },
+  "8d2c4775063fcedfeaceee3b44d1c08b16567760ac24c1c11d79b06993745d3e": {
+    "title": "CVE-2026-159651: Google Uncovers Hidden Root Backdoor in Linux Anacron",
+    "cves": [
+      "CVE-2026-159651"
+    ],
+    "seen_at": "2026-12-26T12:41:23.486236"
   }
 }
