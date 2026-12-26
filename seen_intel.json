@@ -15005,5 +15005,25 @@
       "CVE-2026-159651"
     ],
     "seen_at": "2026-12-26T12:41:23.486236"
+  },
+  "b5882e0bf1a565cd9ce2aeeea3ec614f36ffef167ba3445c6e81ca1b542f9389": {
+    "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+    "cves": [],
+    "seen_at": "2026-12-26T17:57:35.589886"
+  },
+  "c6b202e45e3a7086017192baac761dcf6f54c2a422959e506aaf45cb893e067a": {
+    "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+    "cves": [],
+    "seen_at": "2026-12-26T17:57:35.599103"
+  },
+  "3f333684a3a88edca315bf6af6ab9209037d22ab0a45b3c19275ca54726140ad": {
+    "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+    "cves": [],
+    "seen_at": "2026-12-26T17:57:35.608287"
+  },
+  "dbcac43745274989fb58b6792b8ce5f094e24cce101af1b3b645adc32c3d4b29": {
+    "title": "Lazarus Rewrites BLINDINGCAN Backdoor After Intrusion in Japan",
+    "cves": [],
+    "seen_at": "2026-12-26T17:57:36.631228"
   }
 }
