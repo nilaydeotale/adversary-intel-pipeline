@@ -15025,5 +15025,10 @@
     "title": "Lazarus Rewrites BLINDINGCAN Backdoor After Intrusion in Japan",
     "cves": [],
     "seen_at": "2026-12-26T17:57:36.631228"
+  },
+  "420e9c67a21bc08b3727f5e08f526e00a7adb1366caf77ec86bdc582a1cdf8d6": {
+    "title": "Linux TCP Exploit Chains Two Old Kernel Bugs to Gain Remote Root Access",
+    "cves": [],
+    "seen_at": "2026-12-26T21:39:23.270912"
   }
 }
