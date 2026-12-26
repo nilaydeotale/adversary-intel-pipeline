@@ -14978,5 +14978,10 @@
     "title": "From the Russian Business Network to Modern Cybercrime Empires",
     "cves": [],
     "seen_at": "2026-12-25T23:47:37.613457"
+  },
+  "4d62160f9118e1ecaf05b18ec7874cef350e665fc7821ba52099f7417992d823": {
+    "title": "Attackers Exploit Coinbase Software Flaw to Steal $85 million",
+    "cves": [],
+    "seen_at": "2026-12-26T05:15:34.483447"
   }
 }
