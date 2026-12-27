@@ -15030,5 +15030,10 @@
     "title": "Linux TCP Exploit Chains Two Old Kernel Bugs to Gain Remote Root Access",
     "cves": [],
     "seen_at": "2026-12-26T21:39:23.270912"
+  },
+  "81722b284439fc92dd8c16450f442041bce082555af4583220c8cfe4b49874b5": {
+    "title": "AI-Powered Cyberattacks Hit More Than 50 Chinese Payment Firms",
+    "cves": [],
+    "seen_at": "2026-12-27T01:16:57.464147"
   }
 }
