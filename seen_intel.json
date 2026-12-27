@@ -15035,5 +15035,35 @@
     "title": "AI-Powered Cyberattacks Hit More Than 50 Chinese Payment Firms",
     "cves": [],
     "seen_at": "2026-12-27T01:16:57.464147"
+  },
+  "a3aace69023d04c41874446b1b90dbec8ca8a09a18c521346fdcd39487036b06": {
+    "title": "Trump\u2019s Feds Have Been Overusing Specialized Subpoenas. Now Congress Gets Its Turn",
+    "cves": [],
+    "seen_at": "2026-12-27T15:57:32.842642"
+  },
+  "2f551bf09608d594da72cb3c4c6a6211e21bf60c39b9b77530c133811006edb7": {
+    "title": "Rogers warns of data breach impacting internet and TV customers",
+    "cves": [],
+    "seen_at": "2026-12-27T15:57:34.008558"
+  },
+  "9c7c590a12f41eaedad950f93d6d187ec41fadffa9a050234c90b40a7949cad8": {
+    "title": "Security Affairs newsletter Round 610 by Pierluigi Paganini \u2013 INTERNATIONAL EDITION",
+    "cves": [],
+    "seen_at": "2026-12-27T15:57:34.580514"
+  },
+  "c9fc32032b9e4f8a41fe76f9243750c0b91143f44517943d162d16bc0b8fe93f": {
+    "title": "Orlando Health Confirms Artex AI Cyberattack Behind Hospital IT Outage",
+    "cves": [],
+    "seen_at": "2026-12-27T15:57:34.588318"
+  },
+  "160350b82b2c8674abab7ff5b96fcd94e3bacb0d13c7803e9181bf370c3844b4": {
+    "title": "The Storm is Here to Stay: Applications of LLMs in Cybersecurity Tooling",
+    "cves": [],
+    "seen_at": "2026-12-27T15:57:34.924822"
+  },
+  "379ba07f44d176e523afea107ea19f5d95732750e5ee3dc54fa9c989821e7827": {
+    "title": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
+    "cves": [],
+    "seen_at": "2026-12-27T15:57:44.761156"
   }
 }
