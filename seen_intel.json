@@ -15065,5 +15065,25 @@
     "title": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
     "cves": [],
     "seen_at": "2026-12-27T15:57:44.761156"
+  },
+  "d695ad3f0c9688518abd22b0af68e5175bf213361e52799eafa1e93d3773f322": {
+    "title": "Vodafone data breach exposes banking details of some UK customers",
+    "cves": [],
+    "seen_at": "2026-12-27T20:31:51.225418"
+  },
+  "391fdbc65a7f001991c1236c979510aa7639f5138682a5a018a86e5ef73bace9": {
+    "title": "SECURITY AFFAIRS AI-CYBERSECURITY NEWSLETTER ROUND 14",
+    "cves": [],
+    "seen_at": "2026-12-27T20:31:51.884603"
+  },
+  "497375d8693e4fe2f4054bf6241da1927130c5886819c078b98523ff52a62b29": {
+    "title": "Russia Suspected of GPS Spoofing Against Thousands of British Flights",
+    "cves": [],
+    "seen_at": "2026-12-27T20:31:51.893627"
+  },
+  "18f1a9d63c85d5c101721b0b869ea618a17a0d3594695f83d049fce998bb7904": {
+    "title": "SECURITY AFFAIRS MALWARE NEWSLETTER ROUND 128",
+    "cves": [],
+    "seen_at": "2026-12-27T20:31:51.894006"
   }
 }
