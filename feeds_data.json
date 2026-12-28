@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-28 00:47 UTC",
+  "updated_utc": "2026-12-28 07:52 UTC",
   "items": [
     {
       "source": "The DFIR Report",
@@ -2565,6 +2565,22 @@
       "detected_utc": "2026-11-02T15:52:46.553531"
     },
     {
+      "source": "The Hacker News",
+      "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+      "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+      "score": 25,
+      "severity": "LOW",
+      "stack_hits": [],
+      "exploit_hits": [
+        "rce"
+      ],
+      "cves": [],
+      "in_kev": [],
+      "max_epss": 0.0,
+      "mitre": [],
+      "detected_utc": "2026-12-28T07:52:31.439903"
+    },
+    {
       "source": "Security Affairs",
       "title": "From the Russian Business Network to Modern Cybercrime Empires",
       "link": "https://securityaffairs.com/206387/cyber-crime/from-the-russian-business-network-to-modern-cybercrime-empires.html",
@@ -3607,22 +3623,6 @@
       "max_epss": 0.0,
       "mitre": [],
       "detected_utc": "2026-11-25T14:58:31.126772"
-    },
-    {
-      "source": "Cisco Talos",
-      "title": "The Great Escape: Tradecraft insights from an agentic swarm",
-      "link": "https://blog.talosintelligence.com/the-great-escape-tradecraft-insights-from-an-agentic-swarm/",
-      "score": 25,
-      "severity": "LOW",
-      "stack_hits": [],
-      "exploit_hits": [
-        "in the wild"
-      ],
-      "cves": [],
-      "in_kev": [],
-      "max_epss": 0.0,
-      "mitre": [],
-      "detected_utc": "2026-11-25T11:57:27.322685"
     }
   ]
 }

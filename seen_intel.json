@@ -15090,5 +15090,42 @@
     "title": "Vodafone UK Contacts 25,000 Customers After Cyberattack",
     "cves": [],
     "seen_at": "2026-12-28T00:47:04.821007"
+  },
+  "16249f21de8772e91981e8048cba2fbfcb66c617c501eedb23190c8f0ef4c501": {
+    "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+    "cves": [],
+    "seen_at": "2026-12-28T07:52:31.419041"
+  },
+  "1f31c2c5899c2fcbcd4dda6e9c1725996963fdf4ec1fba44965f3a31a8486200": {
+    "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+    "cves": [],
+    "seen_at": "2026-12-28T07:52:31.429785"
+  },
+  "48596a3a6d87a8ddf32b03a6726da276105bbd375d088e6575b1a7b7481cab50": {
+    "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+    "cves": [],
+    "seen_at": "2026-12-28T07:52:31.439907"
+  },
+  "d7db1bb14cd877ddfd1e5c9d04724e04b49fa2182b93dab3387596691845c7c0": {
+    "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+    "cves": [],
+    "seen_at": "2026-12-28T07:52:31.449926"
+  },
+  "d93cf64eeac126c8035dadf1a2705306750534d4f81746ec04c653166bb5cd17": {
+    "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+    "cves": [
+      "CVE-2026-160591"
+    ],
+    "seen_at": "2026-12-28T07:52:31.596305"
+  },
+  "59fbef7690352707f21e5c0414b1875249529fda3fd0fd8bccaa75e0140cf944": {
+    "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+    "cves": [],
+    "seen_at": "2026-12-28T07:52:33.097999"
+  },
+  "6cadb21e7c48947ba644e3dfc284643344bd8ae52c918bfec75a7a1f03000230": {
+    "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
+    "cves": [],
+    "seen_at": "2026-12-28T07:52:33.108345"
   }
 }
