@@ -15085,5 +15085,10 @@
     "title": "SECURITY AFFAIRS MALWARE NEWSLETTER ROUND 128",
     "cves": [],
     "seen_at": "2026-12-27T20:31:51.894006"
+  },
+  "4b5b7aa196f7daff28b75a2e16cabbbbc09e5fea8baef4e94c398d98ec482da9": {
+    "title": "Vodafone UK Contacts 25,000 Customers After Cyberattack",
+    "cves": [],
+    "seen_at": "2026-12-28T00:47:04.821007"
   }
 }
