@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-28 07:52 UTC",
+  "updated_utc": "2026-12-28 18:46 UTC",
   "items": [
     {
       "source": "The DFIR Report",
@@ -2566,6 +2566,22 @@
     },
     {
       "source": "The Hacker News",
+      "title": "\u26a1 Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+      "link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+      "score": 25,
+      "severity": "LOW",
+      "stack_hits": [],
+      "exploit_hits": [
+        "0-day"
+      ],
+      "cves": [],
+      "in_kev": [],
+      "max_epss": 0.0,
+      "mitre": [],
+      "detected_utc": "2026-12-28T18:46:20.450699"
+    },
+    {
+      "source": "The Hacker News",
       "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
       "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
       "score": 25,
@@ -3607,22 +3623,6 @@
       "max_epss": 0.0,
       "mitre": [],
       "detected_utc": "2026-11-25T16:07:04.500506"
-    },
-    {
-      "source": "Rapid7 Blog",
-      "title": "Our 2026 Cybersecurity Predictions: What We Got Right, What We Got Wrong, and What Changed",
-      "link": "https://www.rapid7.com/blog/post/it-2026-cybersecurity-predictions-wrong-or-right",
-      "score": 25,
-      "severity": "LOW",
-      "stack_hits": [],
-      "exploit_hits": [
-        "ransomware"
-      ],
-      "cves": [],
-      "in_kev": [],
-      "max_epss": 0.0,
-      "mitre": [],
-      "detected_utc": "2026-11-25T14:58:31.126772"
     }
   ]
 }

@@ -15127,5 +15127,135 @@
     "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
     "cves": [],
     "seen_at": "2026-12-28T07:52:33.108345"
+  },
+  "a2171a9d8581449d6388c87737339538347cc21e147bbf4b31f73034b78f3473": {
+    "title": "\u26a1 Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+    "cves": [],
+    "seen_at": "2026-12-28T18:46:20.450707"
+  },
+  "2ccc45b08b2a35e595d6da0d07963f3d24ff2141c6b6ee85c7d04668b1e569be": {
+    "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+    "cves": [],
+    "seen_at": "2026-12-28T18:46:20.460064"
+  },
+  "786866ad86f7bf477dc101180e420cd58b7355a91922567a2319e3e61028f3dc": {
+    "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+    "cves": [],
+    "seen_at": "2026-12-28T18:46:20.469497"
+  },
+  "92bb782d7bdd274c5f88ae6acfe05678eb60f14a83f974d05937ad523b691eef": {
+    "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+    "cves": [],
+    "seen_at": "2026-12-28T18:46:20.478677"
+  },
+  "4c97260c82414d71758c5daa77905e01ba84c3b9f432ec458124a950cefa791c": {
+    "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+    "cves": [],
+    "seen_at": "2026-12-28T18:46:20.487977"
+  },
+  "eb4633948e1f10a8b5ce69d8009e9bb8ec22a482ca9a35ac3576050dc38fd4e9": {
+    "title": "The Most Dangerous People on the Internet in 2026",
+    "cves": [],
+    "seen_at": "2026-12-28T18:46:20.715796"
+  },
+  "82fab394e3f5381e64f2365e120e17ea8c428d54a3b389896148d899862dd3ff": {
+    "title": "Re-Evaluating the Cyber Crystal Ball: Did 2026 Live Up to Expectations?",
+    "cves": [],
+    "seen_at": "2026-12-28T18:46:21.310875"
+  },
+  "03462cf869c35c87bc1c44ce4f450b183442d74b33bae57773ab86edf49c3beb": {
+    "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
+    "cves": [],
+    "seen_at": "2026-12-28T18:46:21.389186"
+  },
+  "8f28ddf3af60e88cd04c00f3a2374376f683e56eb5151d4ccea2443d14e2a4ec": {
+    "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
+    "cves": [],
+    "seen_at": "2026-12-28T18:46:21.398772"
+  },
+  "a3616a1faa86bf9ada0bc42ca7c7f1a036ab8ef9f881d9e5fe113fcc0e18d27e": {
+    "title": "Blackboard Breach Triggers Global Learning Platform Outage",
+    "cves": [],
+    "seen_at": "2026-12-28T18:46:21.408271"
+  },
+  "e22113794a00b54a6b756b1552bff4f4e27fd4161629fd1634fd6cd32f2a6694": {
+    "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
+    "cves": [],
+    "seen_at": "2026-12-28T18:46:21.414545"
+  },
+  "92d105c77478725e377de2edf7df288799da4bdb831d97f3f7656be9727a9073": {
+    "title": "Backdoor in Debian Linux",
+    "cves": [],
+    "seen_at": "2026-12-28T18:46:21.620740"
+  },
+  "78f43a4b01f78bb2d77c8d84b21f0adbb1457cb7c0b55bf6f46e4ba84061f4cb": {
+    "title": "Mistral AI discloses breach, asks users to rotate credentials",
+    "cves": [],
+    "seen_at": "2026-12-28T18:46:21.705427"
+  },
+  "68a2c27f256615c17ac8c67c5f4258eb4ad04845029830f8873ad931e166b13a": {
+    "title": "Anthropic removes Claude app system scanner after privacy backlash",
+    "cves": [],
+    "seen_at": "2026-12-28T18:46:21.711465"
+  },
+  "a9880aca2e29132f636a6c7b2eb6b12b4ac8bc04df7c6a80f9072861384446a7": {
+    "title": "Microsoft to disable Exchange Online basic auth by default in January",
+    "cves": [],
+    "seen_at": "2026-12-28T18:46:21.720605"
+  },
+  "027e895dc670c583fba5fa715e81502d7f19fb031da3b6ff92d243015b85182b": {
+    "title": "Microsoft Teams now lets admins block custom file extensions",
+    "cves": [],
+    "seen_at": "2026-12-28T18:46:21.729836"
+  },
+  "9e6c062ae3ff1647e3e75df6e24f897ccf9525dd4db8701a88ace85028f54bdb": {
+    "title": "Academic publishing giant Springer Nature hit by cyberattack",
+    "cves": [],
+    "seen_at": "2026-12-28T18:46:21.738750"
+  },
+  "b750675e16ff07a88c2cf9b845bb2f5f09a269a60a76a84a8344c10ccd3bbde4": {
+    "title": "The Hidden Links Between Dataflow Security, Mossad Veterans and Israel\u2019s Cyber Industry",
+    "cves": [],
+    "seen_at": "2026-12-28T18:46:22.298830"
+  },
+  "92d3d829f16787ca7fc741df7222d89356c8ec6cccc046f2e6a71560138dcb53": {
+    "title": "INTERPOL \u2018s Operation HAECHI VII Seizes USD 142 Million, Identifies 5,760 Suspects",
+    "cves": [],
+    "seen_at": "2026-12-28T18:46:22.307843"
+  },
+  "1e4b6e7065a1296a0687682f1f930eebf7ff77a939c33e16af6c5b2156769106": {
+    "title": "Cyberattacks Put Banks on Alert as AI Accelerates Threats Against Financial Institutions",
+    "cves": [],
+    "seen_at": "2026-12-28T18:46:22.317164"
+  },
+  "a881e149b3d435b6f131915724d9d47aa41410919ffc5b0bf30e0a4843342ef3": {
+    "title": "EZTV Hacked: Hundreds of TV Downloads Swapped for Windows Malware",
+    "cves": [],
+    "seen_at": "2026-12-28T18:46:22.326351"
+  },
+  "12e69df1f44c3396c728c59242a8b8fe099885bcbe598e3ac51baff6f615b2e6": {
+    "title": "Re-architecting GitHub\u2019s DNS: Building a simpler, more resilient stack",
+    "cves": [],
+    "seen_at": "2026-12-28T18:46:22.734272"
+  },
+  "bf60c9d49d48827a162a3d69f1c2b857bbc89d77aef848e7fbc37a9aa51ebfbb": {
+    "title": "SENIOR THESIS @ UIUC",
+    "cves": [],
+    "seen_at": "2026-12-28T18:46:22.743202"
+  },
+  "5436eb6e17ba3cae346a84180d901987cee69a16e28f241807bde2ef9af0d5fd": {
+    "title": "MASTER THESIS @ MIT",
+    "cves": [],
+    "seen_at": "2026-12-28T18:46:22.752588"
+  },
+  "9d10496804b2e871bd502b6bad78911617177c98b50b60ed9caf4d69b38f07f9": {
+    "title": "FUZZING MACOS GRAPHICS DRIVERS",
+    "cves": [],
+    "seen_at": "2026-12-28T18:46:22.761543"
+  },
+  "626cc34d4083fbb0ff37ebbb5f58ed746541664c557f64aa26c7222427dc0c83": {
+    "title": "Abuse With RMMs: The Needle in a Haystack",
+    "cves": [],
+    "seen_at": "2026-12-28T18:46:33.330387"
   }
 }
