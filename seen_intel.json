@@ -15400,5 +15400,130 @@
     "title": "Threat Coverage Digest: 800+ New Detection Rules and New In-Depth Malware Reports",
     "cves": [],
     "seen_at": "2026-12-29T10:38:12.902897"
+  },
+  "d69dc3ee23e59fc0a23d29e0c03d1cff319cf4ef8f21c44f2651c66073b5d561": {
+    "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+    "cves": [],
+    "seen_at": "2026-12-29T18:39:14.272902"
+  },
+  "e39830749b3bdf9a6dee2dc113574efef1aefff9dc0b1716c3e47338e4002d82": {
+    "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+    "cves": [],
+    "seen_at": "2026-12-29T18:39:14.279448"
+  },
+  "925274b81b9c8b3f5e0119ed9053db65c5fa0beb10de0a21b5309f6d9c62a7ca": {
+    "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
+    "cves": [],
+    "seen_at": "2026-12-29T18:39:14.285555"
+  },
+  "8bda1f27020f8eb2e108223235dd6c63bfe1394f8ce2f07bb1c42df4d6d89bb8": {
+    "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+    "cves": [
+      "CVE-2026-157642"
+    ],
+    "seen_at": "2026-12-29T18:39:14.356144"
+  },
+  "6ca03ec2467e5d266064e5936c4a50704fe99f8d5643e31a288840e79318df6b": {
+    "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+    "cves": [],
+    "seen_at": "2026-12-29T18:39:14.362505"
+  },
+  "c17c6eca1ebc60a669c4fc298c0f96b5d491ca006a610ae8d826f719364dd234": {
+    "title": "A Defensive Framework to Mitigate Agentic Attacks",
+    "cves": [],
+    "seen_at": "2026-12-29T18:39:14.368358"
+  },
+  "4ce8cd1225d4d3213d965f1313be47235d4b4b7c4263f824750d132a711da3e6": {
+    "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
+    "cves": [],
+    "seen_at": "2026-12-29T18:39:14.375456"
+  },
+  "1be5942e8038a7352a0acdda7672d711307eac8685d64ada8ececdcf33e01ae8": {
+    "title": "3 AI Adoption Risks That Can Be Corrected \u2014 If You Act Now",
+    "cves": [],
+    "seen_at": "2026-12-29T18:39:16.453546"
+  },
+  "899f5938b35a954bfc452abb7e314b167f9b206a6d3cb03b9416c6f2d2a65265": {
+    "title": "Panic, Prepare &amp; Nothing Happens: The Paradox of Crisis Prevention",
+    "cves": [],
+    "seen_at": "2026-12-29T18:39:16.459518"
+  },
+  "26bd647accb30ee9fb8d623331624101973761c42fb975ad10070526f6457c37": {
+    "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
+    "cves": [],
+    "seen_at": "2026-12-29T18:39:16.597517"
+  },
+  "10b8da36ad913e003d6010aeac95f0bc631be61362617dec2e005c46fccece89": {
+    "title": "CISO Conversations: James Blake, CISO of CISOs",
+    "cves": [],
+    "seen_at": "2026-12-29T18:39:16.603507"
+  },
+  "e5d04fd2f5746530ab4b7de66d3b1d83e96e10da8b124568390d68b15f42384c": {
+    "title": "Red Hat Investigating Ansible Galaxy Hack",
+    "cves": [],
+    "seen_at": "2026-12-29T18:39:16.609511"
+  },
+  "1ea6f7730199084c6451329ae282874d79a1c377fe72d741bffa7614cd2c058d": {
+    "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
+    "cves": [],
+    "seen_at": "2026-12-29T18:39:16.615715"
+  },
+  "87d7fd9a6c5a86620268334acb5e240a9c58ea9d4af660986ee6fdf8d70b266c": {
+    "title": "On the AI Cryptography \u201cCrisis\u201d",
+    "cves": [],
+    "seen_at": "2026-12-29T18:39:17.034580"
+  },
+  "8481d12ca6342fb8081c975d22e65da0bd62df1ae6d523faeeffaf4d16b9a568": {
+    "title": "Wyoming declares state of emergency after flood of cyberattacks",
+    "cves": [],
+    "seen_at": "2026-12-29T18:39:17.165653"
+  },
+  "9b71977b9ca26e4e5bfd258fdbf4428a808bdfb7fbde67d1ac7c225a62eb8e4b": {
+    "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+    "cves": [],
+    "seen_at": "2026-12-29T18:39:17.171570"
+  },
+  "b60d8db478527bf57fd581159b1980fcaf6c66937be940b879997739b96487d3": {
+    "title": "Hidden Claude Code data collector used on less than 10% of users",
+    "cves": [],
+    "seen_at": "2026-12-29T18:39:17.182218"
+  },
+  "b6cedd43e46ccdc604991a783ef9cee4ef2f2acb0799099d767247a470d224a5": {
+    "title": "Red Hat takes Ansible Galaxy offline following security breach",
+    "cves": [],
+    "seen_at": "2026-12-29T18:39:17.184064"
+  },
+  "acda496536bffecebc497b348c8156020c71d42e8d50d43716c5b2b0c91334fc": {
+    "title": "Microsoft Defender fails to block malicious sites on iPhones",
+    "cves": [],
+    "seen_at": "2026-12-29T18:39:17.190637"
+  },
+  "fbf7693742b884cf044fc2ac600508ac7a609a950e38a42d17eb9fdc44cafc66": {
+    "title": "U.S. CISA adds SonicWall SMA1000, Six Apart Movable Type, and Rocket flaws to its Known Exploited Vulnerabilities catalog",
+    "cves": [
+      "CVE-2026-139968",
+      "CVE-2026-152654"
+    ],
+    "seen_at": "2026-12-29T18:39:18.191845"
+  },
+  "9a97c4cf5abd15341be9ca72cf591cc47d0650b777245b354d4525078ddcd12f": {
+    "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+    "cves": [],
+    "seen_at": "2026-12-29T18:39:18.666504"
+  },
+  "5dcbafd63cd414ac712139f32e2d0eab888d19764016ec4915155151e033bf07": {
+    "title": "Vendor Data Breach Early Detection Guide | Recorded Future",
+    "cves": [],
+    "seen_at": "2026-12-29T18:39:23.879970"
+  },
+  "ddf2a3410c751ad9f2ac62708752d1c23ff382409fa880ba5658a3584bbbd76b": {
+    "title": "ISC Stormcast For Tuesday, December 29th, 2026 https://isc.sans.edu/podcastdetail/10232, (Tue, Dec 29th)",
+    "cves": [],
+    "seen_at": "2026-12-29T18:39:28.785460"
+  },
+  "dbd28b0d7f3334f9ba1a5fd900400e537f478c1a4f5e37fadeccd7d7ababbca3": {
+    "title": "Scan or Attack&#x3f; 51 ToolShell Requests Hit My Honeypot &#x5b;Guest Diary&#x5d;, (Tue, Dec 29th)",
+    "cves": [],
+    "seen_at": "2026-12-29T18:39:28.791857"
   }
 }
