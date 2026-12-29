@@ -15299,5 +15299,106 @@
       "CVE-2026-155261"
     ],
     "seen_at": "2026-12-29T02:14:56.189707"
+  },
+  "75ae6cb657bdf3f32c63ecad9d775b3073ba01afb85882101699a98454fe518f": {
+    "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+    "cves": [
+      "CVE-2026-81735"
+    ],
+    "seen_at": "2026-12-29T10:38:04.770141"
+  },
+  "d543c11457bcdc3aa01105b2a82286e1ac0787816ba01726c4f42696b50b1347": {
+    "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+    "cves": [],
+    "seen_at": "2026-12-29T10:38:04.777474"
+  },
+  "c69fc35794df53a826592e30c2130132d6ee7a51102422b26aa012d7913f2e09": {
+    "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+    "cves": [],
+    "seen_at": "2026-12-29T10:38:04.784373"
+  },
+  "94203544a7db8b6ba4c77ad675a90f9c8b9710c96835a220455d7476558d6ba5": {
+    "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+    "cves": [],
+    "seen_at": "2026-12-29T10:38:04.791246"
+  },
+  "785b879f94640cc7f946209d1e7a6bf00a15bd84b5a1038458acdbe6d8cce293": {
+    "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+    "cves": [],
+    "seen_at": "2026-12-29T10:38:04.798132"
+  },
+  "2d61e29e5dca9f7dd82f41905802f1132085ce3ae08f36b6e2c811f367bf55ff": {
+    "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+    "cves": [],
+    "seen_at": "2026-12-29T10:38:04.799767"
+  },
+  "7689e746870f65aebfb5009f3a8790ca938c94edae5b76aabdd47793ec895260": {
+    "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users\u2019 GitHub OAuth Tokens",
+    "cves": [],
+    "seen_at": "2026-12-29T10:38:04.806805"
+  },
+  "5952a982e8e8bb89306092d7a62e28134c4e1275e23e1592cbdc51046fd8ffb1": {
+    "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+    "cves": [],
+    "seen_at": "2026-12-29T10:38:04.813719"
+  },
+  "5c4ce535f4e85f5fd81edf323b48022c08793a8487d054f04eb1299fabdded82": {
+    "title": "\u26a1 Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
+    "cves": [],
+    "seen_at": "2026-12-29T10:38:04.820376"
+  },
+  "a9ce93ed36f173f9c2fcac7cb666f654cc456ad92bc600158e5b92b4b92c8bab": {
+    "title": "The Worst Hacks of 2026",
+    "cves": [],
+    "seen_at": "2026-12-29T10:38:05.628761"
+  },
+  "1868a9434ede4659d2d78459d6e87d44de8f0c21314a076a5c4f7ad4ceb19d26": {
+    "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
+    "cves": [],
+    "seen_at": "2026-12-29T10:38:06.187920"
+  },
+  "0840823cbe6b4d377e2599bcf95446d352a384a02a324b5bf9cae42865c7a370": {
+    "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+    "cves": [],
+    "seen_at": "2026-12-29T10:38:06.195426"
+  },
+  "33b7eb9914442d50c048d75ce57855340fb01f33210492b86799ba54acca6a7e": {
+    "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
+    "cves": [],
+    "seen_at": "2026-12-29T10:38:06.202651"
+  },
+  "858aec2f8f16d36ca9fbf93c3602cd949d3db8ae1290cc25452520fb080aecbf": {
+    "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+    "cves": [],
+    "seen_at": "2026-12-29T10:38:06.513943"
+  },
+  "af28e13b3cea25879b3a6767ac5362492ca0f05156a0c53c441377f5e4092102": {
+    "title": "Citrix discloses breach, urges customers to rotate credentials",
+    "cves": [],
+    "seen_at": "2026-12-29T10:38:06.521616"
+  },
+  "44afd7a90243c50a97484b10cbaf11ee0642d1dcc4ab73bb10a0e4a477fefb37": {
+    "title": "Vim Flaw Allows Command Execution When Opening Text Files",
+    "cves": [
+      "CVE-2026-160591"
+    ],
+    "seen_at": "2026-12-29T10:38:06.975543"
+  },
+  "b016bfa8653ab5184c0a20bcf375c7228af8878f03987d109fe2ef1416651d1f": {
+    "title": "Hackers Breached Samsung Through a Vendor, South Korean Lawmaker Says",
+    "cves": [],
+    "seen_at": "2026-12-29T10:38:06.983519"
+  },
+  "c60c3bcf28e19aa4ecd41fcc50c787b6b3b62ed4c6436d3ca187e271add83deb": {
+    "title": "Elevation of Privilege Vulnerability in Azure Arc SQL Server (CVE-2026-62895)",
+    "cves": [
+      "CVE-2026-62895"
+    ],
+    "seen_at": "2026-12-29T10:38:07.767006"
+  },
+  "c330c1447b1231ae7a710db65260ea5c77cc16fa7de8962bea72fb56b7c2ffa1": {
+    "title": "Threat Coverage Digest: 800+ New Detection Rules and New In-Depth Malware Reports",
+    "cves": [],
+    "seen_at": "2026-12-29T10:38:12.902897"
   }
 }

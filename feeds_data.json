@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-29 02:15 UTC",
+  "updated_utc": "2026-12-29 10:38 UTC",
   "items": [
     {
       "source": "The DFIR Report",
@@ -952,6 +952,24 @@
       "detected_utc": "2026-11-05T07:04:54.627394"
     },
     {
+      "source": "0day Fans",
+      "title": "Elevation of Privilege Vulnerability in Azure Arc SQL Server (CVE-2026-62895)",
+      "link": "https://embracethered.com/blog/posts/2026/hacking-azure-arc-sql-server-extension-with-claude/",
+      "score": 50,
+      "severity": "HIGH",
+      "stack_hits": [
+        "azure"
+      ],
+      "exploit_hits": [],
+      "cves": [
+        "CVE-2026-62895"
+      ],
+      "in_kev": [],
+      "max_epss": 0.00891,
+      "mitre": [],
+      "detected_utc": "2026-12-29T10:38:07.282038"
+    },
+    {
       "source": "CISA Cyber Alerts",
       "title": "Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition",
       "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01",
@@ -1102,6 +1120,24 @@
         "T1621"
       ],
       "detected_utc": "2026-11-17T16:57:33.471615"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+      "score": 40,
+      "severity": "MEDIUM",
+      "stack_hits": [],
+      "exploit_hits": [
+        "in the wild"
+      ],
+      "cves": [
+        "CVE-2026-81735"
+      ],
+      "in_kev": [],
+      "max_epss": 0.00534,
+      "mitre": [],
+      "detected_utc": "2026-12-29T10:38:04.770132"
     },
     {
       "source": "Rapid7 Blog",
@@ -1553,6 +1589,22 @@
       "max_epss": 0.00353,
       "mitre": [],
       "detected_utc": "2026-11-02T15:52:37.623396"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users\u2019 GitHub OAuth Tokens",
+      "link": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+      "score": 35,
+      "severity": "MEDIUM",
+      "stack_hits": [
+        "oauth"
+      ],
+      "exploit_hits": [],
+      "cves": [],
+      "in_kev": [],
+      "max_epss": 0.0,
+      "mitre": [],
+      "detected_utc": "2026-12-29T10:38:04.806802"
     },
     {
       "source": "Microsoft Security",
@@ -2565,6 +2617,54 @@
       "detected_utc": "2026-11-02T15:52:46.553531"
     },
     {
+      "source": "The Hacker News",
+      "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+      "link": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+      "score": 25,
+      "severity": "LOW",
+      "stack_hits": [],
+      "exploit_hits": [
+        "zero-day"
+      ],
+      "cves": [],
+      "in_kev": [],
+      "max_epss": 0.0,
+      "mitre": [],
+      "detected_utc": "2026-12-29T10:38:04.777470"
+    },
+    {
+      "source": "SecurityWeek",
+      "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
+      "link": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
+      "score": 25,
+      "severity": "LOW",
+      "stack_hits": [],
+      "exploit_hits": [
+        "zero-day"
+      ],
+      "cves": [],
+      "in_kev": [],
+      "max_epss": 0.0,
+      "mitre": [],
+      "detected_utc": "2026-12-29T10:38:06.187910"
+    },
+    {
+      "source": "SecurityWeek",
+      "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
+      "link": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/",
+      "score": 25,
+      "severity": "LOW",
+      "stack_hits": [],
+      "exploit_hits": [
+        "ransomware"
+      ],
+      "cves": [],
+      "in_kev": [],
+      "max_epss": 0.0,
+      "mitre": [],
+      "detected_utc": "2026-12-29T10:38:06.202647"
+    },
+    {
       "source": "BleepingComputer",
       "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
       "link": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
@@ -3526,103 +3626,6 @@
       "max_epss": 0.0,
       "mitre": [],
       "detected_utc": "2026-12-01T15:03:20.332557"
-    },
-    {
-      "source": "Recorded Future",
-      "title": "When Digital Risk Becomes Organizational Risk: Connecting Brand and Network Intelligence",
-      "link": "https://www.recordedfuture.com/blog/digital-organizational-risk",
-      "score": 25,
-      "severity": "LOW",
-      "stack_hits": [],
-      "exploit_hits": [
-        "ransomware"
-      ],
-      "cves": [],
-      "in_kev": [],
-      "max_epss": 0.0,
-      "mitre": [],
-      "detected_utc": "2026-11-30T16:58:15.731629"
-    },
-    {
-      "source": "Security Affairs",
-      "title": "Hex.pm Attack Exposes a Flaw Dating Back to 2016",
-      "link": "https://securityaffairs.com/204298/uncategorized/hex-pm-attack-exposes-a-flaw-dating-back-to-2016.html",
-      "score": 25,
-      "severity": "LOW",
-      "stack_hits": [],
-      "exploit_hits": [
-        "rce"
-      ],
-      "cves": [],
-      "in_kev": [],
-      "max_epss": 0.0,
-      "mitre": [],
-      "detected_utc": "2026-11-30T08:41:25.675775"
-    },
-    {
-      "source": "Security Affairs",
-      "title": "Booba Ransomware Attack on Water Plant Reveals Monitoring Blind Spot",
-      "link": "https://securityaffairs.com/204166/cyber-crime/booba-ransomware-attack-on-water-plant-reveals-monitoring-blind-spot.html",
-      "score": 25,
-      "severity": "LOW",
-      "stack_hits": [],
-      "exploit_hits": [
-        "ransomware"
-      ],
-      "cves": [],
-      "in_kev": [],
-      "max_epss": 0.0,
-      "mitre": [],
-      "detected_utc": "2026-11-28T11:45:18.931785"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
-      "link": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/",
-      "score": 25,
-      "severity": "LOW",
-      "stack_hits": [],
-      "exploit_hits": [
-        "zero-day"
-      ],
-      "cves": [],
-      "in_kev": [],
-      "max_epss": 0.0,
-      "mitre": [],
-      "detected_utc": "2026-11-27T18:52:20.177541"
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access",
-      "link": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html",
-      "score": 25,
-      "severity": "LOW",
-      "stack_hits": [],
-      "exploit_hits": [
-        "rce",
-        "zero-day"
-      ],
-      "cves": [],
-      "in_kev": [],
-      "max_epss": 0.0,
-      "mitre": [],
-      "detected_utc": "2026-11-27T07:09:35.082378"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Remus malware steals Gmail messages via fake Google Sheets extension",
-      "link": "https://www.bleepingcomputer.com/news/security/remus-malware-steals-gmail-messages-via-fake-google-sheets-extension/",
-      "score": 25,
-      "severity": "LOW",
-      "stack_hits": [],
-      "exploit_hits": [
-        "zero-day"
-      ],
-      "cves": [],
-      "in_kev": [],
-      "max_epss": 0.0,
-      "mitre": [],
-      "detected_utc": "2026-11-26T15:56:59.140877"
     }
   ]
 }
