@@ -15257,5 +15257,47 @@
     "title": "Abuse With RMMs: The Needle in a Haystack",
     "cves": [],
     "seen_at": "2026-12-28T18:46:33.330387"
+  },
+  "b3fcbc60e2e353a2ed74ea5bd1857bca9e600efaa454edb8a921257d2c4ba89f": {
+    "title": "The Truth About Cuba\u2019s \u2018Dangerous\u2019 Drone Program",
+    "cves": [],
+    "seen_at": "2026-12-29T02:14:46.670267"
+  },
+  "eb9adc38bb2fff6276bd762c8997f139aeb910c8e8f6953789fdaa5e371b9e47": {
+    "title": "A Tour of Hacktivism in the United States",
+    "cves": [],
+    "seen_at": "2026-12-29T02:14:47.192703"
+  },
+  "094fd50922763ec6ed5d2a8bfb09d26127bb5522c8fa2e59eb0840976fe21fe3": {
+    "title": "Japan suspends some online services after My Number Portal breach",
+    "cves": [],
+    "seen_at": "2026-12-29T02:14:47.828716"
+  },
+  "60f5144a7da5af5a2d43faebe44eb1c306ad4ef15d2cca637c923fe21e3cda71": {
+    "title": "Blackboard confirms security breach behind global LMS outage",
+    "cves": [],
+    "seen_at": "2026-12-29T02:14:47.830569"
+  },
+  "91ea2bf307553cd3240e77dbfa66486cc738138316199872f673e321f6ca6ee5": {
+    "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+    "cves": [],
+    "seen_at": "2026-12-29T02:14:47.838510"
+  },
+  "a03bfb55776bbe3ee954ef09104c23e8b7eeba6e89d044f4a50ebd6291acbcda": {
+    "title": "Claude Desktop Secretly Collected 136 Device Data Fields, Researchers Find",
+    "cves": [],
+    "seen_at": "2026-12-29T02:14:48.591110"
+  },
+  "ae7138614f00d9ca1e574cc5cde05adbdab490222df135dd0dd450e14a1cb05d": {
+    "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+    "cves": [
+      "CVE-2026-139968",
+      "CVE-2026-152654",
+      "CVE-2026-155261",
+      "CVE-2026-139968",
+      "CVE-2026-152654",
+      "CVE-2026-155261"
+    ],
+    "seen_at": "2026-12-29T02:14:56.189707"
   }
 }
