@@ -15708,5 +15708,59 @@
     "title": "People Remember how you Make them Feel, (Wed, Dec 30th)",
     "cves": [],
     "seen_at": "2026-12-30T15:54:32.559901"
+  },
+  "9ea799439ef07503676f11ae01f6c2a8ea8bdf3db83d30648ebc1ddb42dba99f": {
+    "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
+    "cves": [],
+    "seen_at": "2026-12-30T21:54:55.409995"
+  },
+  "a2d8ceedde7c62e92e2de0c473ca66cee49b1ffa8052187fa0590066b75bb48a": {
+    "title": "Princess Cruises phishing emails use real customer booking data",
+    "cves": [],
+    "seen_at": "2026-12-30T21:54:55.903751"
+  },
+  "ffbef0332851c192ad70b37e1ec3ba3d86b22cb61ef611147d9ef3b3805f4abb": {
+    "title": "Wyoming Declares Cyber Emergency After Wave of Attacks on State Systems",
+    "cves": [],
+    "seen_at": "2026-12-30T21:54:56.916365"
+  },
+  "1ee0ed0e39fb9100ed364b109a91aa8744eb5b53cf409cae884ebe1964969e9d": {
+    "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+    "cves": [],
+    "seen_at": "2026-12-30T21:54:57.448786"
+  },
+  "2511792aa146f85fc51e4b803570fbb0a683e4fc784dab9a0e6a8ba1240d5517": {
+    "title": "AI Counter-Strike: How an Amateur Pulled a 10x Return with an Off-the-Shelf AI Agent",
+    "cves": [],
+    "seen_at": "2026-12-30T21:54:57.454532"
+  },
+  "3033827976a7bc11b81d767f689e7de8798e4e9d50ef39fd89f380d481149ff4": {
+    "title": "Exploiting LibreOffice once again: a dozen more logic bugs",
+    "cves": [],
+    "seen_at": "2026-12-30T21:54:57.460265"
+  },
+  "c064167fec37b59bdabaef6f2c2c7204a2e52f6d3d2c18828a758ed28ab54845": {
+    "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+    "cves": [
+      "CVE-2026-107101",
+      "CVE-2026-107105",
+      "CVE-2026-13403",
+      "CVE-2026-149566",
+      "CVE-2026-160616",
+      "CVE-2026-160618",
+      "CVE-2026-160619",
+      "CVE-2026-94182"
+    ],
+    "seen_at": "2026-12-30T21:55:04.126062"
+  },
+  "6964956538c1210ce5cf683345c4285b7849f912bbd41221812384c2d03071be": {
+    "title": "Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks",
+    "cves": [],
+    "seen_at": "2026-12-30T21:55:06.647148"
+  },
+  "f2e12d6db6916dab80a8e08166c5ebcf2c71927b11d5688f3994071e389d057e": {
+    "title": "Clear Rules, Creative Excuses: What Using ARTEX Teaches Us About Guardrails",
+    "cves": [],
+    "seen_at": "2026-12-30T21:55:06.780347"
   }
 }

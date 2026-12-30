@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-30 15:54 UTC",
+  "updated_utc": "2026-12-30 21:55 UTC",
   "items": [
     {
       "source": "The DFIR Report",
@@ -2651,6 +2651,22 @@
       "detected_utc": "2026-11-02T15:52:46.553531"
     },
     {
+      "source": "0day Fans",
+      "title": "Exploiting LibreOffice once again: a dozen more logic bugs",
+      "link": "https://codean.io/2026/12/libreoffice-attack-paths/",
+      "score": 25,
+      "severity": "LOW",
+      "stack_hits": [],
+      "exploit_hits": [
+        "rce"
+      ],
+      "cves": [],
+      "in_kev": [],
+      "max_epss": 0.0,
+      "mitre": [],
+      "detected_utc": "2026-12-30T21:54:57.460262"
+    },
+    {
       "source": "Security Affairs",
       "title": "Cybercrime in 2026: An Industry That Keeps Breaking Records",
       "link": "https://securityaffairs.com/206911/cyber-crime/cybercrime-in-2026-an-industry-that-keeps-breaking-records.html",
@@ -3612,22 +3628,6 @@
       "max_epss": 0.0,
       "mitre": [],
       "detected_utc": "2026-12-04T08:54:19.440914"
-    },
-    {
-      "source": "SecurityWeek",
-      "title": "Django Patches \u2018Django4Shell\u2019 Flaw Leading to RCE",
-      "link": "https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/",
-      "score": 25,
-      "severity": "LOW",
-      "stack_hits": [],
-      "exploit_hits": [
-        "rce"
-      ],
-      "cves": [],
-      "in_kev": [],
-      "max_epss": 0.0,
-      "mitre": [],
-      "detected_utc": "2026-12-03T12:16:01.736967"
     }
   ]
 }
