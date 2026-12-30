@@ -15562,5 +15562,32 @@
       "CVE-2026-52728"
     ],
     "seen_at": "2026-12-30T00:16:01.547558"
+  },
+  "0e4278266a5f9cd42dfe71bf65b4ecbea9573bef7c5bff8452d3522201a55763": {
+    "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+    "cves": [
+      "CVE-2020-15175"
+    ],
+    "seen_at": "2026-12-30T07:44:15.492048"
+  },
+  "5d90472ac8feb40d2bc9ade9d33e5bb7a47e5f2e761d0169d7f848258872d89e": {
+    "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+    "cves": [],
+    "seen_at": "2026-12-30T07:44:15.500515"
+  },
+  "a6ff8d2676c33fa811b34059ebfbc8e7b583a2074871f36c07f66aafbbe4e1ee": {
+    "title": "Why One-Size-Fits-All AI Governance Fails in APAC",
+    "cves": [],
+    "seen_at": "2026-12-30T07:44:17.536242"
+  },
+  "49ee85d5c5e6f7a32a4abfe94c28d61eb27e69266f0f251e5ba6fd7f92ff8e7d": {
+    "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
+    "cves": [],
+    "seen_at": "2026-12-30T07:44:17.684962"
+  },
+  "b5fa5ed445befa9d7942bc3971c70c7c8230595f812914432cd2b93016148e34": {
+    "title": "Building an AI-Ready MSSP: 4 Foundations for Scalable Security Operations",
+    "cves": [],
+    "seen_at": "2026-12-30T07:44:24.235206"
   }
 }
