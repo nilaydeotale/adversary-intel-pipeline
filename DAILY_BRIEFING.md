@@ -1,6 +1,6 @@
 # 🗞️ Daily Adversary Intelligence Briefing
-*Last Updated: 2026-12-29 18:39 UTC | TLP:AMBER*
+*Last Updated: 2026-12-30 00:16 UTC | TLP:AMBER*
 
 | Severity | Score | Source | Headline | CVEs / KEV | Stack Tags |
 |---|---|---|---|---|---|
-| **LOW** | `25` | SecurityWeek | [Red Hat Investigating Ansible Galaxy Hack...](https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/) | - | `Threat` |
+| **LOW** | `25` | BleepingComputer | [PaperCut patches seven flaws exploited in zero-day atta...](https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/) | - | `Threat` |

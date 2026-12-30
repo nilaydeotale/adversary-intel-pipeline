@@ -15525,5 +15525,42 @@
     "title": "Scan or Attack&#x3f; 51 ToolShell Requests Hit My Honeypot &#x5b;Guest Diary&#x5d;, (Tue, Dec 29th)",
     "cves": [],
     "seen_at": "2026-12-29T18:39:28.791857"
+  },
+  "fe9fc6545231df9ea959aedb1441ab2770a5df752ff6b0fffa4a093900c9c573": {
+    "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+    "cves": [],
+    "seen_at": "2026-12-30T00:15:53.660197"
+  },
+  "15f622c32f09706e44044f8c3907642580752a183a25c24d112140ac88cdf711": {
+    "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+    "cves": [],
+    "seen_at": "2026-12-30T00:15:53.788932"
+  },
+  "39c6e69a8b48fd1d2d61b0891a45d0b0e239e2ab907eb05b1b7621dbbf1d0947": {
+    "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+    "cves": [
+      "CVE-2026-81735"
+    ],
+    "seen_at": "2026-12-30T00:15:53.799051"
+  },
+  "7fe463cc04e422f01eae9e17eb3cfc5f275e91ae01b09f3efbd408d2904bbd98": {
+    "title": "Hackers Breach Google Testing Environment and Steal Gemini Code",
+    "cves": [],
+    "seen_at": "2026-12-30T00:15:54.366581"
+  },
+  "e735926464cc2e4a2216abb6342da4992e71be7edf0efff38361240ec83e8097": {
+    "title": "Dutch Banks Face Cyber Threats as Customers Lose Online Access",
+    "cves": [],
+    "seen_at": "2026-12-30T00:15:54.377005"
+  },
+  "b920ab5482f71091a0e269ae40fdc0d0ebb764d8fd671140f83ab624f21af5b5": {
+    "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+    "cves": [
+      "CVE-2020-15175",
+      "CVE-2026-149358",
+      "CVE-2026-161211",
+      "CVE-2026-52728"
+    ],
+    "seen_at": "2026-12-30T00:16:01.547558"
   }
 }

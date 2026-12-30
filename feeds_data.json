@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-29 18:39 UTC",
+  "updated_utc": "2026-12-30 00:16 UTC",
   "items": [
     {
       "source": "The DFIR Report",
@@ -2617,6 +2617,22 @@
       "detected_utc": "2026-11-02T15:52:46.553531"
     },
     {
+      "source": "BleepingComputer",
+      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+      "score": 25,
+      "severity": "LOW",
+      "stack_hits": [],
+      "exploit_hits": [
+        "zero-day"
+      ],
+      "cves": [],
+      "in_kev": [],
+      "max_epss": 0.0,
+      "mitre": [],
+      "detected_utc": "2026-12-30T00:15:53.788922"
+    },
+    {
       "source": "SecurityWeek",
       "title": "Red Hat Investigating Ansible Galaxy Hack",
       "link": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
@@ -3610,22 +3626,6 @@
       "max_epss": 0.0,
       "mitre": [],
       "detected_utc": "2026-12-02T18:52:13.092660"
-    },
-    {
-      "source": "Unit 42 (Palo Alto)",
-      "title": "Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems",
-      "link": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/",
-      "score": 25,
-      "severity": "LOW",
-      "stack_hits": [],
-      "exploit_hits": [
-        "ransomware"
-      ],
-      "cves": [],
-      "in_kev": [],
-      "max_epss": 0.0,
-      "mitre": [],
-      "detected_utc": "2026-12-02T16:13:58.522477"
     }
   ]
 }
