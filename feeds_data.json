@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-30 07:44 UTC",
+  "updated_utc": "2026-12-30 15:54 UTC",
   "items": [
     {
       "source": "The DFIR Report",
@@ -502,6 +502,24 @@
       "max_epss": 0.273,
       "mitre": [],
       "detected_utc": "2026-11-02T15:52:47.763745"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+      "link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+      "score": 75,
+      "severity": "CRITICAL",
+      "stack_hits": [],
+      "exploit_hits": [],
+      "cves": [
+        "CVE-2026-19490"
+      ],
+      "in_kev": [
+        "CVE-2026-19490"
+      ],
+      "max_epss": 0.74238,
+      "mitre": [],
+      "detected_utc": "2026-12-30T15:54:18.445285"
     },
     {
       "source": "CISA Cyber Alerts",
@@ -1591,6 +1609,22 @@
       "detected_utc": "2026-11-02T15:52:37.623396"
     },
     {
+      "source": "Doyensec Blog",
+      "title": "Ten Years of Doyensec",
+      "link": "https://blog.doyensec.com/2026/12/30/doyensec-ten-years.html",
+      "score": 35,
+      "severity": "MEDIUM",
+      "stack_hits": [
+        "sso"
+      ],
+      "exploit_hits": [],
+      "cves": [],
+      "in_kev": [],
+      "max_epss": 0.0,
+      "mitre": [],
+      "detected_utc": "2026-12-30T15:54:25.168784"
+    },
+    {
       "source": "The Hacker News",
       "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users\u2019 GitHub OAuth Tokens",
       "link": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
@@ -2617,6 +2651,22 @@
       "detected_utc": "2026-11-02T15:52:46.553531"
     },
     {
+      "source": "Security Affairs",
+      "title": "Cybercrime in 2026: An Industry That Keeps Breaking Records",
+      "link": "https://securityaffairs.com/206911/cyber-crime/cybercrime-in-2026-an-industry-that-keeps-breaking-records.html",
+      "score": 25,
+      "severity": "LOW",
+      "stack_hits": [],
+      "exploit_hits": [
+        "ransomware"
+      ],
+      "cves": [],
+      "in_kev": [],
+      "max_epss": 0.0,
+      "mitre": [],
+      "detected_utc": "2026-12-30T15:54:22.680603"
+    },
+    {
       "source": "BleepingComputer",
       "title": "PaperCut patches seven flaws exploited in zero-day attacks",
       "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
@@ -3578,54 +3628,6 @@
       "max_epss": 0.0,
       "mitre": [],
       "detected_utc": "2026-12-03T12:16:01.736967"
-    },
-    {
-      "source": "SecurityWeek",
-      "title": "Accenture Responds to INC Ransomware Group\u2019s Data Theft Claims",
-      "link": "https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/",
-      "score": 25,
-      "severity": "LOW",
-      "stack_hits": [],
-      "exploit_hits": [
-        "ransomware"
-      ],
-      "cves": [],
-      "in_kev": [],
-      "max_epss": 0.0,
-      "mitre": [],
-      "detected_utc": "2026-12-03T12:16:01.741938"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "UK announces ransomware payment ban for public sector orgs",
-      "link": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
-      "score": 25,
-      "severity": "LOW",
-      "stack_hits": [],
-      "exploit_hits": [
-        "ransomware"
-      ],
-      "cves": [],
-      "in_kev": [],
-      "max_epss": 0.0,
-      "mitre": [],
-      "detected_utc": "2026-12-03T12:16:02.247649"
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
-      "link": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
-      "score": 25,
-      "severity": "LOW",
-      "stack_hits": [],
-      "exploit_hits": [
-        "rce"
-      ],
-      "cves": [],
-      "in_kev": [],
-      "max_epss": 0.0,
-      "mitre": [],
-      "detected_utc": "2026-12-02T18:52:13.092660"
     }
   ]
 }

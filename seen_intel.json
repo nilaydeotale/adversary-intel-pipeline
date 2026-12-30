@@ -15589,5 +15589,124 @@
     "title": "Building an AI-Ready MSSP: 4 Foundations for Scalable Security Operations",
     "cves": [],
     "seen_at": "2026-12-30T07:44:24.235206"
+  },
+  "6aee9123f09f8c3ea7ccf0f59f2914de2b27dd3eb9c3418095bb6a4c926f6d3f": {
+    "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+    "cves": [
+      "CVE-2026-19490"
+    ],
+    "seen_at": "2026-12-30T15:54:18.993545"
+  },
+  "851769239a21533852f9f5ac009280015475c91e51e7a4135a0961a6a9916a08": {
+    "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+    "cves": [
+      "CVE-2026-162355"
+    ],
+    "seen_at": "2026-12-30T15:54:19.028134"
+  },
+  "4dcfd29a75e93229bcfaf84feebec4aa5fe6ea1241055f6a4b9285801756c0fe": {
+    "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+    "cves": [],
+    "seen_at": "2026-12-30T15:54:19.035844"
+  },
+  "706771aabaf26e28ef8846105066891e7cf28978711bc2ffcf03075d6146b6de": {
+    "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+    "cves": [],
+    "seen_at": "2026-12-30T15:54:19.043188"
+  },
+  "5b205945072b371f44bc6f5c399ede7c07c0f2626a32ab3046368adffa1332f0": {
+    "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+    "cves": [],
+    "seen_at": "2026-12-30T15:54:21.084012"
+  },
+  "f70d40ee6df534cedfa121b0cecf9c131bed52afb6086dba1eb9c80460cbfcf4": {
+    "title": "Africa, Latin America Face Cyber-Risks as Digital Transformation Accelerates",
+    "cves": [],
+    "seen_at": "2026-12-30T15:54:21.540822"
+  },
+  "7548ddd2e81dda78ffa240ba566f50e0b43ddd5d20b9687e9224357f23f343a0": {
+    "title": "Oscar Health Data Breaches Impact 8.1 Million People",
+    "cves": [],
+    "seen_at": "2026-12-30T15:54:21.600845"
+  },
+  "748eb4e22b3717f06f85331ce843fdf788e2753f157a23fa0b1e7ddfcfc57ec5": {
+    "title": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December",
+    "cves": [],
+    "seen_at": "2026-12-30T15:54:21.608229"
+  },
+  "b9d74342ab2549ce55ac22624a2cd8ab7c5bcc3c6172d55f01400d09b562557c": {
+    "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
+    "cves": [],
+    "seen_at": "2026-12-30T15:54:21.612376"
+  },
+  "afaae130337a10233af406b73615b87d7cca925582a26a763b63508c8c6fc9e4": {
+    "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+    "cves": [],
+    "seen_at": "2026-12-30T15:54:21.844088"
+  },
+  "52042813b5d31ffff148df19ef5aaf5aa30f31b387d1eea15e55c5e2e2b26ad4": {
+    "title": "Apache Software Foundation discloses breach, resets credentials",
+    "cves": [],
+    "seen_at": "2026-12-30T15:54:21.851220"
+  },
+  "afc02a6455be812a44ec7c4d92dc212404a5716409599609542cd4951b640378": {
+    "title": "Webinar: Why protecting passwords is no longer enough",
+    "cves": [],
+    "seen_at": "2026-12-30T15:54:21.858202"
+  },
+  "005931fb3e618252f3fbad9a7d896c10a2674b790319e0f9a14f5993db8a4580": {
+    "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+    "cves": [],
+    "seen_at": "2026-12-30T15:54:21.865350"
+  },
+  "4d69f76ad54d04b842a1e0b5d3dfcc4e6cd4d7152fdae13ca30b0958f86a83a2": {
+    "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+    "cves": [],
+    "seen_at": "2026-12-30T15:54:21.872463"
+  },
+  "9c7a3ebc35f754e537f52eae16944e4e878450c21ceda21132c5e550c15fbaf4": {
+    "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+    "cves": [],
+    "seen_at": "2026-12-30T15:54:21.876867"
+  },
+  "cf7ac6e0d4e863300304319860dbcf7e22e94cefe2b347b28e9cccdebb6b2356": {
+    "title": "Cybercrime in 2026: An Industry That Keeps Breaking Records",
+    "cves": [],
+    "seen_at": "2026-12-30T15:54:22.680612"
+  },
+  "dcf8a8014d6bd912be962a3e3011ccead8f16371cdd59216a161fb1c85018bec": {
+    "title": "Two Students Hack Starlink Dishes Without Physical Access",
+    "cves": [],
+    "seen_at": "2026-12-30T15:54:22.687962"
+  },
+  "a997422508d48fc35b0419c0eed9433553947aecbcdbf70aeedc8d626028b392": {
+    "title": "P7 iPhone Stealer Hides C2 Servers Inside Nike, Facebook and Telegram Logos",
+    "cves": [],
+    "seen_at": "2026-12-30T15:54:22.695162"
+  },
+  "29c323de4d90ace021339b96593ab0132ccbbf76a2bdc0744c5de0279f8c4919": {
+    "title": "Leaked.cx shuts down after massive data breach exposed 325,000 accounts",
+    "cves": [],
+    "seen_at": "2026-12-30T15:54:22.702569"
+  },
+  "5eb2c621e4a5499b2ac51811c2639f9a08f8c239c85c577f424cc48ba40fec1f": {
+    "title": "Ten Years of Doyensec",
+    "cves": [],
+    "seen_at": "2026-12-30T15:54:25.168794"
+  },
+  "593e7fa57114d80d463fd6c8a0428620f4dbcc860985f8d243a535cf23d1e941": {
+    "title": "Your SOC Closed the Alert. Did It Close the Risk?",
+    "cves": [],
+    "seen_at": "2026-12-30T15:54:27.956528"
+  },
+  "81f3a10ed0a9adf71a24a1c01f905c6885a9e7536891bd4314e93dff4cb324d6": {
+    "title": "Major Cyber Attacks in December 2026: AI-Assisted Attacks and Phishing in the US and EU",
+    "cves": [],
+    "seen_at": "2026-12-30T15:54:27.964132"
+  },
+  "50d1351ec127dbb2547258cb87e1ed4d9377aca764a319a7011cb4212acb0a38": {
+    "title": "People Remember how you Make them Feel, (Wed, Dec 30th)",
+    "cves": [],
+    "seen_at": "2026-12-30T15:54:32.559901"
   }
 }
