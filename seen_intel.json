@@ -15762,5 +15762,23 @@
     "title": "Clear Rules, Creative Excuses: What Using ARTEX Teaches Us About Guardrails",
     "cves": [],
     "seen_at": "2026-12-30T21:55:06.780347"
+  },
+  "b101ddc41a1e363c9ddb6c1eff9072a0f1764f861ebcd2bbf41942ebaafd4a04": {
+    "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+    "cves": [],
+    "seen_at": "2026-12-31T02:19:13.072660"
+  },
+  "75ca153e0ff8355ec069b1cc3244a16f63d3d0559ec440720ea7da7c152c26a8": {
+    "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+    "cves": [],
+    "seen_at": "2026-12-31T02:19:14.989077"
+  },
+  "5a6135fe965f613657b6e2daa05bea46bc7eb59878b80c6abf41d4577aa14132": {
+    "title": "U.S. CISA adds Validator, pluginsGLPI GenericObject, CAREL boss supervisors, and Teclib GLPI flaws to its Known Exploited Vulnerabilities catalog",
+    "cves": [
+      "CVE-2020-15175",
+      "CVE-2026-52728"
+    ],
+    "seen_at": "2026-12-31T02:19:15.881737"
   }
 }
