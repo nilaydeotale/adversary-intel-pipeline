@@ -15780,5 +15780,52 @@
       "CVE-2026-52728"
     ],
     "seen_at": "2026-12-31T02:19:15.881737"
+  },
+  "377de772f1f1483649587e31345898e20d281be4cbdb08f8db932e16b94667da": {
+    "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google\u2019s Gemini 4 Code Theft",
+    "cves": [],
+    "seen_at": "2026-12-31T10:25:08.492009"
+  },
+  "3ce6685e445e486086cea5b9c664040f406dc42818f3a98b92bc3467bc02f0a1": {
+    "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+    "cves": [
+      "CVE-2026-107101"
+    ],
+    "seen_at": "2026-12-31T10:25:08.498619"
+  },
+  "c909a23fc93001475398f6419cc32368bbb71180f3f5c6705947fb6718127d49": {
+    "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+    "cves": [],
+    "seen_at": "2026-12-31T10:25:08.505659"
+  },
+  "93dd69b51acd953f33942d6257fae6bcc82c6c03d0181522b91b2ec034ff6111": {
+    "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+    "cves": [],
+    "seen_at": "2026-12-31T10:25:08.512384"
+  },
+  "d109eb1269ce33bce5a7d3e68f1d983511df3983a6b5e1688a359dd908531a5d": {
+    "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+    "cves": [],
+    "seen_at": "2026-12-31T10:25:08.519141"
+  },
+  "91e47fa6faa478abd7ac54773ec7bc8cbeed388f25e24d7b10364832f0d6be27": {
+    "title": "The QR Code Backlash Is Back",
+    "cves": [],
+    "seen_at": "2026-12-31T10:25:09.553578"
+  },
+  "a6c11d15c610785aec9ffe39ce4678ecee8555d1ea1b678461624a4e09a2a65f": {
+    "title": "Zoho Customer Data Exfiltrated in Social Engineering Attack",
+    "cves": [],
+    "seen_at": "2026-12-31T10:25:10.402647"
+  },
+  "ee2787fd993dfd0e72f18ebd9ca4a2eeba8bb60018be224d18824ecf2b696078": {
+    "title": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
+    "cves": [],
+    "seen_at": "2026-12-31T10:25:10.409433"
+  },
+  "dbc450bbd0bd03e22e7c11d8880ee16eae94835e7bd2608c6bf2e2bfd0e06e87": {
+    "title": "Vim flaw lets a crafted text file run commands when opened",
+    "cves": [],
+    "seen_at": "2026-12-31T10:25:10.946630"
   }
 }
