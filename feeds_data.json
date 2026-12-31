@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-31 10:25 UTC",
+  "updated_utc": "2026-12-31 18:31 UTC",
   "items": [
     {
       "source": "The DFIR Report",
@@ -2651,6 +2651,38 @@
       "detected_utc": "2026-11-02T15:52:46.553531"
     },
     {
+      "source": "The Hacker News",
+      "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+      "link": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+      "score": 25,
+      "severity": "LOW",
+      "stack_hits": [],
+      "exploit_hits": [
+        "zero-day"
+      ],
+      "cves": [],
+      "in_kev": [],
+      "max_epss": 0.0,
+      "mitre": [],
+      "detected_utc": "2026-12-31T18:31:27.481533"
+    },
+    {
+      "source": "SecurityWeek",
+      "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
+      "link": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
+      "score": 25,
+      "severity": "LOW",
+      "stack_hits": [],
+      "exploit_hits": [
+        "zero-day"
+      ],
+      "cves": [],
+      "in_kev": [],
+      "max_epss": 0.0,
+      "mitre": [],
+      "detected_utc": "2026-12-31T18:31:29.913022"
+    },
+    {
       "source": "0day Fans",
       "title": "Exploiting LibreOffice once again: a dozen more logic bugs",
       "link": "https://codean.io/2026/12/libreoffice-attack-paths/",
@@ -3595,39 +3627,6 @@
       "max_epss": 0.0,
       "mitre": [],
       "detected_utc": "2026-12-04T08:54:18.965791"
-    },
-    {
-      "source": "SecurityWeek",
-      "title": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt",
-      "link": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/",
-      "score": 25,
-      "severity": "LOW",
-      "stack_hits": [],
-      "exploit_hits": [
-        "ransomware"
-      ],
-      "cves": [],
-      "in_kev": [],
-      "max_epss": 0.0,
-      "mitre": [],
-      "detected_utc": "2026-12-04T08:54:18.969470"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
-      "link": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
-      "score": 25,
-      "severity": "LOW",
-      "stack_hits": [],
-      "exploit_hits": [
-        "actively exploited",
-        "in the wild"
-      ],
-      "cves": [],
-      "in_kev": [],
-      "max_epss": 0.0,
-      "mitre": [],
-      "detected_utc": "2026-12-04T08:54:19.440914"
     }
   ]
 }

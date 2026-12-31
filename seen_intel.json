@@ -15827,5 +15827,86 @@
     "title": "Vim flaw lets a crafted text file run commands when opened",
     "cves": [],
     "seen_at": "2026-12-31T10:25:10.946630"
+  },
+  "0691a76a3431a5e7d4682b4117b9ee33a4cb90bf56b657e04774cfe8d08b454e": {
+    "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+    "cves": [],
+    "seen_at": "2026-12-31T18:31:27.481546"
+  },
+  "ed6069b15a026b227b7184f5c6c9b08c0d3cc71d84ecd548e83cda8d0df34f7a": {
+    "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+    "cves": [],
+    "seen_at": "2026-12-31T18:31:27.491939"
+  },
+  "4bc84dacf3abfc61252b48b693f774ed0fa315c85e7a1f18901353fa427c6d08": {
+    "title": "Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security",
+    "cves": [],
+    "seen_at": "2026-12-31T18:31:29.757617"
+  },
+  "275b28f35b79f3df8b67bc62c9acc5df69849d8d5c544ac66f976b5aff52bf77": {
+    "title": "The Good News: Cybersecurity's Bright Spots in 2026",
+    "cves": [],
+    "seen_at": "2026-12-31T18:31:29.767583"
+  },
+  "0b04125875fb90285cad1499d9b005701437113c2ef3d1d729fefa6fd13b1241": {
+    "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
+    "cves": [],
+    "seen_at": "2026-12-31T18:31:29.913036"
+  },
+  "19840ec4e221458761ccdf23a0c62ab8b47ed0e4a2e72b2c1eb5eb0566ce66fc": {
+    "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
+    "cves": [
+      "CVE-2026-149566"
+    ],
+    "seen_at": "2026-12-31T18:31:29.922970"
+  },
+  "9b156db4bccdc9e598d8e2dd02ea14c331f3711c2edea57c84e1e92b3470456f": {
+    "title": "Dutch Court Bans Meta Smart Glasses",
+    "cves": [],
+    "seen_at": "2026-12-31T18:31:30.171030"
+  },
+  "2bbda120e92056659cc76345d6c12164e7920d34ec4025f341981dae41cef212": {
+    "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+    "cves": [],
+    "seen_at": "2026-12-31T18:31:30.353315"
+  },
+  "53345272a8b5f350fa68c415c7f966a7aaa5e4f198c3093ac85c4eb6aecd5b6e": {
+    "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+    "cves": [],
+    "seen_at": "2026-12-31T18:31:30.363686"
+  },
+  "e57079e5511f622276bf15415782053f7e50ae75460eed37aae7471d9b842f59": {
+    "title": "Zoho confirms data breach after hackers compromise employee accounts",
+    "cves": [],
+    "seen_at": "2026-12-31T18:31:30.373889"
+  },
+  "22c0437d221fc2ee7c62fd48cd220a08ae2c2b60811340e7491fac313059e42a": {
+    "title": "New Vim flaw allows Linux, macOS command execution when opening files",
+    "cves": [],
+    "seen_at": "2026-12-31T18:31:30.383809"
+  },
+  "49387ffa29e8b068928a4244821491fe5f8c3674db2f663307b654ec3a554e0c": {
+    "title": "U.S. CISA adds Trellix, PaperCut, and VMware vCenter flaws to its Known Exploited Vulnerabilities catalog",
+    "cves": [
+      "CVE-2026-107101",
+      "CVE-2026-13403",
+      "CVE-2026-94182"
+    ],
+    "seen_at": "2026-12-31T18:31:31.267426"
+  },
+  "d272b85cad87b2fc0dccd34cb72235651edb5786b5ba740d14e0e32e296e077b": {
+    "title": "US Warns of New AI-Driven Risks to Encryption and Urges Faster Post-Quantum Migration",
+    "cves": [],
+    "seen_at": "2026-12-31T18:31:31.277613"
+  },
+  "52040f331982208aaa72750301fcaf6133201ab2bf95f5b84b2b0726d1c888fe": {
+    "title": "Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns",
+    "cves": [],
+    "seen_at": "2026-12-31T18:31:42.998050"
+  },
+  "9e19d19ceb5ec7b8a55269f124ca2e0259878868e5ff6c20830c832b85b6271d": {
+    "title": "SANS Wouldn't Fire Me, So I Fired Myself, (Thu, Dec 31st)",
+    "cves": [],
+    "seen_at": "2026-12-31T18:31:44.052456"
   }
 }
