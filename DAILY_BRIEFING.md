@@ -1,7 +1,7 @@
 # 🗞️ Daily Adversary Intelligence Briefing
-*Last Updated: 2026-12-31 18:31 UTC | TLP:AMBER*
+*Last Updated: 2027-01-01 07:58 UTC | TLP:AMBER*
 
 | Severity | Score | Source | Headline | CVEs / KEV | Stack Tags |
 |---|---|---|---|---|---|
-| **LOW** | `25` | The Hacker News | [ZeroTier Discloses Breach Linked to Suspected Zero-Day,...](https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html) | - | `Threat` |
-| **LOW** | `25` | SecurityWeek | [In Other News: Anthropic Foils Cyberattacks, $100K Star...](https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/) | - | `Threat` |
+| **MEDIUM** | `35` | The Hacker News | [Foxit Confirms Admin Console Breach, Urges Microsoft En...](https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html) | - | `ENTRA, SSO` |
+| **LOW** | `25` | The Hacker News | [ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-R...](https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html) | - | `Threat` |

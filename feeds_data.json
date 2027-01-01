@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2027-01-01 00:08 UTC",
+  "updated_utc": "2027-01-01 07:58 UTC",
   "items": [
     {
       "source": "The DFIR Report",
@@ -1609,6 +1609,23 @@
       "detected_utc": "2026-11-02T15:52:37.623396"
     },
     {
+      "source": "The Hacker News",
+      "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+      "link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+      "score": 35,
+      "severity": "MEDIUM",
+      "stack_hits": [
+        "entra",
+        "sso"
+      ],
+      "exploit_hits": [],
+      "cves": [],
+      "in_kev": [],
+      "max_epss": 0.0,
+      "mitre": [],
+      "detected_utc": "2027-01-01T07:58:11.003300"
+    },
+    {
       "source": "Doyensec Blog",
       "title": "Ten Years of Doyensec",
       "link": "https://blog.doyensec.com/2026/12/30/doyensec-ten-years.html",
@@ -2652,6 +2669,22 @@
     },
     {
       "source": "The Hacker News",
+      "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+      "link": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+      "score": 25,
+      "severity": "LOW",
+      "stack_hits": [],
+      "exploit_hits": [
+        "ransomware"
+      ],
+      "cves": [],
+      "in_kev": [],
+      "max_epss": 0.0,
+      "mitre": [],
+      "detected_utc": "2027-01-01T07:58:11.026051"
+    },
+    {
+      "source": "The Hacker News",
       "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
       "link": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
       "score": 25,
@@ -3595,38 +3628,6 @@
       "max_epss": 0.0,
       "mitre": [],
       "detected_utc": "2026-12-04T17:48:56.146279"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Hackers now exploiting critical Veeam flaws patched in August",
-      "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
-      "score": 25,
-      "severity": "LOW",
-      "stack_hits": [],
-      "exploit_hits": [
-        "actively exploited"
-      ],
-      "cves": [],
-      "in_kev": [],
-      "max_epss": 0.0,
-      "mitre": [],
-      "detected_utc": "2026-12-04T17:48:56.505117"
-    },
-    {
-      "source": "SecurityWeek",
-      "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
-      "link": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/",
-      "score": 25,
-      "severity": "LOW",
-      "stack_hits": [],
-      "exploit_hits": [
-        "zero-day"
-      ],
-      "cves": [],
-      "in_kev": [],
-      "max_epss": 0.0,
-      "mitre": [],
-      "detected_utc": "2026-12-04T08:54:18.965791"
     }
   ]
 }

@@ -15930,5 +15930,32 @@
     "title": "Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash",
     "cves": [],
     "seen_at": "2027-01-01T00:08:30.272731"
+  },
+  "8e2cb4a2bd82f8a1ee9e8dd789f76ef9e4717393b97e607fcc5f57ffa2ef37cd": {
+    "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+    "cves": [],
+    "seen_at": "2027-01-01T07:58:11.003309"
+  },
+  "a7d4f5feb19616ec01b7beaf360840c46c4248695f7f8cf416bceba16eaa2194": {
+    "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+    "cves": [],
+    "seen_at": "2027-01-01T07:58:11.010985"
+  },
+  "36cffa07be3d7be2fe076e58595943a9ba7a0f48820e58fed1099ae2a9d06bda": {
+    "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+    "cves": [
+      "CVE-2026-160777"
+    ],
+    "seen_at": "2027-01-01T07:58:11.018472"
+  },
+  "8813c9529c76d5d87fcde3fad0855b92d6304fe8dc04b2d603cd0f7e4495c5ed": {
+    "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+    "cves": [],
+    "seen_at": "2027-01-01T07:58:11.026055"
+  },
+  "87c237577e087b5e4270ada9ee4d9c9be27a108baa5ab72648f1a0a10ce3b60d": {
+    "title": "Becoming an AI Hacker and Breaking the Frontier",
+    "cves": [],
+    "seen_at": "2027-01-01T07:58:14.835055"
   }
 }
