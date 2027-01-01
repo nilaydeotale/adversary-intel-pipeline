@@ -15957,5 +15957,45 @@
     "title": "Becoming an AI Hacker and Breaking the Frontier",
     "cves": [],
     "seen_at": "2027-01-01T07:58:14.835055"
+  },
+  "87283e3e1b18ef582c7fe8d07d6f2aec8df2e682453ecc09eda963b81b5c1908": {
+    "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+    "cves": [],
+    "seen_at": "2027-01-01T16:32:27.277554"
+  },
+  "070f047fb82f9f10fd528e73b7608e4c0a91ad3e5a5c1d1192421c3c29b5852d": {
+    "title": "ProjectDiscovery\u2019s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+    "cves": [],
+    "seen_at": "2027-01-01T16:32:27.285857"
+  },
+  "da7956bb85d3ca29e0a572510800c05907396763a75b552e04a21283b6303cbb": {
+    "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+    "cves": [],
+    "seen_at": "2027-01-01T16:32:27.294122"
+  },
+  "d0e6ab46b5a6b6a90d5490fbb82957f310bfb1b0128f11a0993db9e88a24c4be": {
+    "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+    "cves": [],
+    "seen_at": "2027-01-01T16:32:28.855268"
+  },
+  "e382acc502accb321fcc4d5bd52b2f804add24d4862002d029fe3d21096a2e78": {
+    "title": "Anthropic Admits Sharing Claude Users\u2019 Chat Titles and Location Data With Fraud Detection Vendor",
+    "cves": [],
+    "seen_at": "2027-01-01T16:32:29.412486"
+  },
+  "39b4d01adaab0aa92fff077f210bb4fae395ce995728b9ae2c943d448d1f8834": {
+    "title": "Cyberattacks Disrupt Services of European Banks",
+    "cves": [],
+    "seen_at": "2027-01-01T16:32:29.419370"
+  },
+  "1afd2d97c53c854290361799580f6de6c68f4edc156766a60a77c0fbcce481c8": {
+    "title": "Overview of Content Published in December",
+    "cves": [],
+    "seen_at": "2027-01-01T16:32:29.660819"
+  },
+  "ada6f6fc6256c9aa5523f2da9854de1f050bc1cc0a8dc5f98caeda1e4347c808": {
+    "title": "Another site impersonating a legitimate software company to distribute malware, (Fri, Jan 1st)",
+    "cves": [],
+    "seen_at": "2027-01-01T16:32:38.654338"
   }
 }
