@@ -15908,5 +15908,27 @@
     "title": "SANS Wouldn't Fire Me, So I Fired Myself, (Thu, Dec 31st)",
     "cves": [],
     "seen_at": "2026-12-31T18:31:44.052456"
+  },
+  "c7aa623bb58ff670ae444e9cdf42e07864f738cbfdbec9b6fa2e5e08ccb9e375": {
+    "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+    "cves": [],
+    "seen_at": "2027-01-01T00:08:18.693121"
+  },
+  "93ba2d60dd0dbeba87a27693118a72c4eb28c229a45c1dadf3541e125f772ba6": {
+    "title": "AI Giants Under Attack: Google Suffers Data Theft, Anthropic Stops Intrusion",
+    "cves": [],
+    "seen_at": "2027-01-01T00:08:19.282676"
+  },
+  "8a24e06ada5ce1416345041197dfaabeea9199dbdc794e7f6618456f151787c1": {
+    "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+    "cves": [
+      "CVE-2026-160777"
+    ],
+    "seen_at": "2027-01-01T00:08:27.283924"
+  },
+  "6d0e917ecd1ef2494288896cb72cc8c5503b1733e2de108312294c22cef01d04": {
+    "title": "Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash",
+    "cves": [],
+    "seen_at": "2027-01-01T00:08:30.272731"
   }
 }
