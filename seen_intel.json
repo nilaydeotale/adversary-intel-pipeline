@@ -15997,5 +15997,32 @@
     "title": "Another site impersonating a legitimate software company to distribute malware, (Fri, Jan 1st)",
     "cves": [],
     "seen_at": "2027-01-01T16:32:38.654338"
+  },
+  "7f9e08163b223feb2762640fb59e8fdd6be022dfa1b1b611c156f7e3f8d34662": {
+    "title": "Friday Squid Blogging: New Information on Prehistoric Squid Ancestors",
+    "cves": [],
+    "seen_at": "2027-01-01T22:36:57.100156"
+  },
+  "40b66883499715e5dc552d0561f01a4c0cd69b5d8cdb789a28c9aaf29a6f5b2a": {
+    "title": "Zoho Confirms Employee Credentials Stolen in Social Engineering Attack",
+    "cves": [],
+    "seen_at": "2027-01-01T22:36:58.002274"
+  },
+  "220b707829a127c55a807ccd9b7dc002f664712628b7895b6e68a7787f38e1f5": {
+    "title": "Linux/VC2: A New IoT Botnet Combines DDoS Attacks, Proxy Abuse and Remote Control",
+    "cves": [],
+    "seen_at": "2027-01-01T22:36:58.013288"
+  },
+  "d908ccb06fc21fb85f00ab005bcace1c42318cb816745d92b10e8db66856cef9": {
+    "title": "U.S. CISA adds Halo Service Solutions HaloPSA\u00a0flaw to its Known Exploited Vulnerabilities catalog",
+    "cves": [
+      "CVE-2026-160777"
+    ],
+    "seen_at": "2027-01-01T22:36:58.014800"
+  },
+  "a7364e4887815cf36bc58d1233b1dd93701f36508a4cb49cc92c04ef76e5bf35": {
+    "title": "North Korea, Where Cybercrime Pays the State\u2019s Bills",
+    "cves": [],
+    "seen_at": "2027-01-01T22:36:58.025336"
   }
 }
