@@ -16024,5 +16024,17 @@
     "title": "North Korea, Where Cybercrime Pays the State\u2019s Bills",
     "cves": [],
     "seen_at": "2027-01-01T22:36:58.025336"
+  },
+  "3878aa13ad62159b842b693fe46df698edf91acb2aff4aa7deb572cbc330f610": {
+    "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+    "cves": [
+      "CVE-2026-132519"
+    ],
+    "seen_at": "2027-01-02T03:12:29.534746"
+  },
+  "ec1339eb56daead847dda36a7ca9f879a910d534411b4517f8912c86195405e8": {
+    "title": "Overview of Content Published in 2026",
+    "cves": [],
+    "seen_at": "2027-01-02T03:12:33.714653"
   }
 }
